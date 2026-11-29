@@ -1,0 +1,3248 @@
+{
+  "by_method": [
+    {
+      "decode_outcomes": {
+        "exact": 107,
+        "hard_failure": 0,
+        "soft_failure": 13
+      },
+      "hard_error_types": {},
+      "method_id": "adg",
+      "mismatch_position_1based": {
+        "max": 239,
+        "median": 184,
+        "min": 87,
+        "n": 13
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 239,
+          "median": 184,
+          "min": 87,
+          "n": 13
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9296875,
+        "median": 0.71484375,
+        "min": 0.3359375,
+        "n": 13
+      },
+      "n": 120,
+      "token_count_delta": {
+        "equal": 112,
+        "longer": 3,
+        "shorter": 5
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 107,
+          "hard_failure": 0,
+          "n": 107,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 13,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 13
+        }
+      },
+      "token_exact_count": 107,
+      "token_exact_rate": 0.8916666666666667,
+      "token_mismatch_count": 13
+    },
+    {
+      "decode_outcomes": {
+        "exact": 330,
+        "hard_failure": 2,
+        "soft_failure": 28
+      },
+      "hard_error_types": {
+        "MethodError": 2
+      },
+      "method_id": "arithmetic_coding",
+      "mismatch_position_1based": {
+        "max": 255,
+        "median": 163.0,
+        "min": 24,
+        "n": 30
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 242,
+          "median": 213.0,
+          "min": 184,
+          "n": 2
+        },
+        "soft_failure": {
+          "max": 255,
+          "median": 145.5,
+          "min": 24,
+          "n": 28
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9921875,
+        "median": 0.6328125,
+        "min": 0.08984375,
+        "n": 30
+      },
+      "n": 360,
+      "token_count_delta": {
+        "equal": 341,
+        "longer": 6,
+        "shorter": 13
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 330,
+          "hard_failure": 0,
+          "n": 330,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 2,
+          "n": 30,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 28
+        }
+      },
+      "token_exact_count": 330,
+      "token_exact_rate": 0.9166666666666666,
+      "token_mismatch_count": 30
+    },
+    {
+      "decode_outcomes": {
+        "exact": 223,
+        "hard_failure": 0,
+        "soft_failure": 137
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "mismatch_position_1based": {
+        "max": 254,
+        "median": 79.5,
+        "min": 1,
+        "n": 138
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": {
+          "max": 18,
+          "median": 18,
+          "min": 18,
+          "n": 1
+        },
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 254,
+          "median": 81,
+          "min": 1,
+          "n": 137
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.306640625,
+        "min": 0.0,
+        "n": 138
+      },
+      "n": 360,
+      "token_count_delta": {
+        "equal": 262,
+        "longer": 12,
+        "shorter": 86
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 222,
+          "hard_failure": 0,
+          "n": 222,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 1,
+          "hard_failure": 0,
+          "n": 138,
+          "secret_exact_rate_all": 0.007246376811594203,
+          "soft_failure": 137
+        }
+      },
+      "token_exact_count": 222,
+      "token_exact_rate": 0.6166666666666667,
+      "token_mismatch_count": 138
+    },
+    {
+      "decode_outcomes": {
+        "exact": 331,
+        "hard_failure": 29,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 29
+      },
+      "method_id": "dairstega",
+      "mismatch_position_1based": {
+        "max": 249,
+        "median": 97,
+        "min": 8,
+        "n": 29
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 249,
+          "median": 97,
+          "min": 8,
+          "n": 29
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.96875,
+        "median": 0.375,
+        "min": 0.02734375,
+        "n": 29
+      },
+      "n": 360,
+      "token_count_delta": {
+        "equal": 338,
+        "longer": 4,
+        "shorter": 18
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 331,
+          "hard_failure": 0,
+          "n": 331,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 29,
+          "n": 29,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 331,
+      "token_exact_rate": 0.9194444444444444,
+      "token_mismatch_count": 29
+    },
+    {
+      "decode_outcomes": {
+        "exact": 109,
+        "hard_failure": 10,
+        "soft_failure": 1
+      },
+      "hard_error_types": {
+        "MethodError": 10
+      },
+      "method_id": "discop",
+      "mismatch_position_1based": {
+        "max": 251,
+        "median": 91,
+        "min": 14,
+        "n": 11
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 207,
+          "median": 81.5,
+          "min": 14,
+          "n": 10
+        },
+        "soft_failure": {
+          "max": 251,
+          "median": 251,
+          "min": 251,
+          "n": 1
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9765625,
+        "median": 0.3515625,
+        "min": 0.05078125,
+        "n": 11
+      },
+      "n": 120,
+      "token_count_delta": {
+        "equal": 112,
+        "longer": 3,
+        "shorter": 5
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 109,
+          "hard_failure": 0,
+          "n": 109,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 10,
+          "n": 11,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 1
+        }
+      },
+      "token_exact_count": 109,
+      "token_exact_rate": 0.9083333333333333,
+      "token_mismatch_count": 11
+    },
+    {
+      "decode_outcomes": {
+        "exact": 273,
+        "hard_failure": 56,
+        "soft_failure": 31
+      },
+      "hard_error_types": {
+        "MethodError": 56
+      },
+      "method_id": "huffman",
+      "mismatch_position_1based": {
+        "max": 254,
+        "median": 118,
+        "min": 2,
+        "n": 87
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 254,
+          "median": 116.5,
+          "min": 2,
+          "n": 56
+        },
+        "soft_failure": {
+          "max": 242,
+          "median": 125,
+          "min": 8,
+          "n": 31
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.45703125,
+        "min": 0.00390625,
+        "n": 87
+      },
+      "n": 360,
+      "token_count_delta": {
+        "equal": 291,
+        "longer": 11,
+        "shorter": 58
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 273,
+          "hard_failure": 0,
+          "n": 273,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 56,
+          "n": 87,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 31
+        }
+      },
+      "token_exact_count": 273,
+      "token_exact_rate": 0.7583333333333333,
+      "token_mismatch_count": 87
+    },
+    {
+      "decode_outcomes": {
+        "exact": 109,
+        "hard_failure": 0,
+        "soft_failure": 11
+      },
+      "hard_error_types": {},
+      "method_id": "rrc",
+      "mismatch_position_1based": {
+        "max": 298,
+        "median": 146,
+        "min": 17,
+        "n": 11
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 298,
+          "median": 146,
+          "min": 17,
+          "n": 11
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.8381294964028777,
+        "median": 0.5390334572490706,
+        "min": 0.06374501992031872,
+        "n": 11
+      },
+      "n": 120,
+      "token_count_delta": {
+        "equal": 115,
+        "longer": 1,
+        "shorter": 4
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 109,
+          "hard_failure": 0,
+          "n": 109,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 11,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 11
+        }
+      },
+      "token_exact_count": 109,
+      "token_exact_rate": 0.9083333333333333,
+      "token_mismatch_count": 11
+    }
+  ],
+  "by_model": [
+    {
+      "decode_outcomes": {
+        "exact": 600,
+        "hard_failure": 39,
+        "soft_failure": 81
+      },
+      "hard_error_types": {
+        "MethodError": 39
+      },
+      "mismatch_position_1based": {
+        "max": 298,
+        "median": 109.0,
+        "min": 1,
+        "n": 120
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 242,
+          "median": 115,
+          "min": 3,
+          "n": 39
+        },
+        "soft_failure": {
+          "max": 298,
+          "median": 105,
+          "min": 1,
+          "n": 81
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.421875,
+        "min": 0.0,
+        "n": 120
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 720,
+      "token_count_delta": {
+        "equal": 629,
+        "longer": 14,
+        "shorter": 77
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 600,
+          "hard_failure": 0,
+          "n": 600,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 39,
+          "n": 120,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 81
+        }
+      },
+      "token_exact_count": 600,
+      "token_exact_rate": 0.8333333333333334,
+      "token_mismatch_count": 120
+    },
+    {
+      "decode_outcomes": {
+        "exact": 882,
+        "hard_failure": 58,
+        "soft_failure": 140
+      },
+      "hard_error_types": {
+        "MethodError": 58
+      },
+      "mismatch_position_1based": {
+        "max": 255,
+        "median": 104,
+        "min": 2,
+        "n": 199
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": {
+          "max": 18,
+          "median": 18,
+          "min": 18,
+          "n": 1
+        },
+        "hard_failure": {
+          "max": 254,
+          "median": 108.0,
+          "min": 2,
+          "n": 58
+        },
+        "soft_failure": {
+          "max": 255,
+          "median": 101.5,
+          "min": 2,
+          "n": 140
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9921875,
+        "median": 0.40625,
+        "min": 0.00390625,
+        "n": 199
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 1080,
+      "token_count_delta": {
+        "equal": 942,
+        "longer": 26,
+        "shorter": 112
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 881,
+          "hard_failure": 0,
+          "n": 881,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 1,
+          "hard_failure": 58,
+          "n": 199,
+          "secret_exact_rate_all": 0.005025125628140704,
+          "soft_failure": 140
+        }
+      },
+      "token_exact_count": 881,
+      "token_exact_rate": 0.8157407407407408,
+      "token_mismatch_count": 199
+    }
+  ],
+  "by_model_method": [
+    {
+      "decode_outcomes": {
+        "exact": 44,
+        "hard_failure": 0,
+        "soft_failure": 4
+      },
+      "hard_error_types": {},
+      "method_id": "adg",
+      "mismatch_position_1based": {
+        "max": 199,
+        "median": 152.0,
+        "min": 87,
+        "n": 4
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 199,
+          "median": 152.0,
+          "min": 87,
+          "n": 4
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.7734375,
+        "median": 0.58984375,
+        "min": 0.3359375,
+        "n": 4
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 45,
+        "longer": 1,
+        "shorter": 2
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 44,
+          "hard_failure": 0,
+          "n": 44,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 4,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 4
+        }
+      },
+      "token_exact_count": 44,
+      "token_exact_rate": 0.9166666666666666,
+      "token_mismatch_count": 4
+    },
+    {
+      "decode_outcomes": {
+        "exact": 137,
+        "hard_failure": 1,
+        "soft_failure": 6
+      },
+      "hard_error_types": {
+        "MethodError": 1
+      },
+      "method_id": "arithmetic_coding",
+      "mismatch_position_1based": {
+        "max": 242,
+        "median": 105,
+        "min": 24,
+        "n": 7
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 242,
+          "median": 242,
+          "min": 242,
+          "n": 1
+        },
+        "soft_failure": {
+          "max": 219,
+          "median": 80.5,
+          "min": 24,
+          "n": 6
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.94140625,
+        "median": 0.40625,
+        "min": 0.08984375,
+        "n": 7
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 144,
+      "token_count_delta": {
+        "equal": 139,
+        "longer": 1,
+        "shorter": 4
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 137,
+          "hard_failure": 0,
+          "n": 137,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 1,
+          "n": 7,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 6
+        }
+      },
+      "token_exact_count": 137,
+      "token_exact_rate": 0.9513888888888888,
+      "token_mismatch_count": 7
+    },
+    {
+      "decode_outcomes": {
+        "exact": 87,
+        "hard_failure": 0,
+        "soft_failure": 57
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "mismatch_position_1based": {
+        "max": 254,
+        "median": 92,
+        "min": 1,
+        "n": 57
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 254,
+          "median": 92,
+          "min": 1,
+          "n": 57
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.35546875,
+        "min": 0.0,
+        "n": 57
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 144,
+      "token_count_delta": {
+        "equal": 101,
+        "longer": 7,
+        "shorter": 36
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 87,
+          "hard_failure": 0,
+          "n": 87,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 57,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 57
+        }
+      },
+      "token_exact_count": 87,
+      "token_exact_rate": 0.6041666666666666,
+      "token_mismatch_count": 57
+    },
+    {
+      "decode_outcomes": {
+        "exact": 134,
+        "hard_failure": 10,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 10
+      },
+      "method_id": "dairstega",
+      "mismatch_position_1based": {
+        "max": 210,
+        "median": 105.5,
+        "min": 8,
+        "n": 10
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 210,
+          "median": 105.5,
+          "min": 8,
+          "n": 10
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.81640625,
+        "median": 0.408203125,
+        "min": 0.02734375,
+        "n": 10
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 144,
+      "token_count_delta": {
+        "equal": 136,
+        "longer": 1,
+        "shorter": 7
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 134,
+          "hard_failure": 0,
+          "n": 134,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 10,
+          "n": 10,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 134,
+      "token_exact_rate": 0.9305555555555556,
+      "token_mismatch_count": 10
+    },
+    {
+      "decode_outcomes": {
+        "exact": 46,
+        "hard_failure": 2,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 2
+      },
+      "method_id": "discop",
+      "mismatch_position_1based": {
+        "max": 111,
+        "median": 62.5,
+        "min": 14,
+        "n": 2
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 111,
+          "median": 62.5,
+          "min": 14,
+          "n": 2
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.4296875,
+        "median": 0.240234375,
+        "min": 0.05078125,
+        "n": 2
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 46,
+        "longer": 1,
+        "shorter": 1
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 46,
+          "hard_failure": 0,
+          "n": 46,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 2,
+          "n": 2,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 46,
+      "token_exact_rate": 0.9583333333333334,
+      "token_mismatch_count": 2
+    },
+    {
+      "decode_outcomes": {
+        "exact": 109,
+        "hard_failure": 26,
+        "soft_failure": 9
+      },
+      "hard_error_types": {
+        "MethodError": 26
+      },
+      "method_id": "huffman",
+      "mismatch_position_1based": {
+        "max": 242,
+        "median": 117,
+        "min": 3,
+        "n": 35
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 239,
+          "median": 115.5,
+          "min": 3,
+          "n": 26
+        },
+        "soft_failure": {
+          "max": 242,
+          "median": 184,
+          "min": 9,
+          "n": 9
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.94140625,
+        "median": 0.453125,
+        "min": 0.0078125,
+        "n": 35
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 144,
+      "token_count_delta": {
+        "equal": 116,
+        "longer": 3,
+        "shorter": 25
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 109,
+          "hard_failure": 0,
+          "n": 109,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 26,
+          "n": 35,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 9
+        }
+      },
+      "token_exact_count": 109,
+      "token_exact_rate": 0.7569444444444444,
+      "token_mismatch_count": 35
+    },
+    {
+      "decode_outcomes": {
+        "exact": 43,
+        "hard_failure": 0,
+        "soft_failure": 5
+      },
+      "hard_error_types": {},
+      "method_id": "rrc",
+      "mismatch_position_1based": {
+        "max": 298,
+        "median": 67,
+        "min": 17,
+        "n": 5
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 298,
+          "median": 67,
+          "min": 17,
+          "n": 5
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.8381294964028777,
+        "median": 0.22580645161290322,
+        "min": 0.06374501992031872,
+        "n": 5
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 46,
+        "longer": 0,
+        "shorter": 2
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 43,
+          "hard_failure": 0,
+          "n": 43,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 5,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 5
+        }
+      },
+      "token_exact_count": 43,
+      "token_exact_rate": 0.8958333333333334,
+      "token_mismatch_count": 5
+    },
+    {
+      "decode_outcomes": {
+        "exact": 63,
+        "hard_failure": 0,
+        "soft_failure": 9
+      },
+      "hard_error_types": {},
+      "method_id": "adg",
+      "mismatch_position_1based": {
+        "max": 239,
+        "median": 184,
+        "min": 100,
+        "n": 9
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 239,
+          "median": 184,
+          "min": 100,
+          "n": 9
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9296875,
+        "median": 0.71484375,
+        "min": 0.38671875,
+        "n": 9
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 67,
+        "longer": 2,
+        "shorter": 3
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 63,
+          "hard_failure": 0,
+          "n": 63,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 9,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 9
+        }
+      },
+      "token_exact_count": 63,
+      "token_exact_rate": 0.875,
+      "token_mismatch_count": 9
+    },
+    {
+      "decode_outcomes": {
+        "exact": 193,
+        "hard_failure": 1,
+        "soft_failure": 22
+      },
+      "hard_error_types": {
+        "MethodError": 1
+      },
+      "method_id": "arithmetic_coding",
+      "mismatch_position_1based": {
+        "max": 255,
+        "median": 173,
+        "min": 27,
+        "n": 23
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 184,
+          "median": 184,
+          "min": 184,
+          "n": 1
+        },
+        "soft_failure": {
+          "max": 255,
+          "median": 171.5,
+          "min": 27,
+          "n": 22
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9921875,
+        "median": 0.671875,
+        "min": 0.1015625,
+        "n": 23
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 216,
+      "token_count_delta": {
+        "equal": 202,
+        "longer": 5,
+        "shorter": 9
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 193,
+          "hard_failure": 0,
+          "n": 193,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 1,
+          "n": 23,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 22
+        }
+      },
+      "token_exact_count": 193,
+      "token_exact_rate": 0.8935185185185185,
+      "token_mismatch_count": 23
+    },
+    {
+      "decode_outcomes": {
+        "exact": 136,
+        "hard_failure": 0,
+        "soft_failure": 80
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "mismatch_position_1based": {
+        "max": 240,
+        "median": 75,
+        "min": 2,
+        "n": 81
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": {
+          "max": 18,
+          "median": 18,
+          "min": 18,
+          "n": 1
+        },
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 240,
+          "median": 75.0,
+          "min": 2,
+          "n": 80
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.93359375,
+        "median": 0.2890625,
+        "min": 0.00390625,
+        "n": 81
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 216,
+      "token_count_delta": {
+        "equal": 161,
+        "longer": 5,
+        "shorter": 50
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 135,
+          "hard_failure": 0,
+          "n": 135,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 1,
+          "hard_failure": 0,
+          "n": 81,
+          "secret_exact_rate_all": 0.012345679012345678,
+          "soft_failure": 80
+        }
+      },
+      "token_exact_count": 135,
+      "token_exact_rate": 0.625,
+      "token_mismatch_count": 81
+    },
+    {
+      "decode_outcomes": {
+        "exact": 197,
+        "hard_failure": 19,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 19
+      },
+      "method_id": "dairstega",
+      "mismatch_position_1based": {
+        "max": 249,
+        "median": 97,
+        "min": 11,
+        "n": 19
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 249,
+          "median": 97,
+          "min": 11,
+          "n": 19
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.96875,
+        "median": 0.375,
+        "min": 0.0390625,
+        "n": 19
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 216,
+      "token_count_delta": {
+        "equal": 202,
+        "longer": 3,
+        "shorter": 11
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 197,
+          "hard_failure": 0,
+          "n": 197,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 19,
+          "n": 19,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 197,
+      "token_exact_rate": 0.9120370370370371,
+      "token_mismatch_count": 19
+    },
+    {
+      "decode_outcomes": {
+        "exact": 63,
+        "hard_failure": 8,
+        "soft_failure": 1
+      },
+      "hard_error_types": {
+        "MethodError": 8
+      },
+      "method_id": "discop",
+      "mismatch_position_1based": {
+        "max": 251,
+        "median": 91,
+        "min": 19,
+        "n": 9
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 207,
+          "median": 81.5,
+          "min": 19,
+          "n": 8
+        },
+        "soft_failure": {
+          "max": 251,
+          "median": 251,
+          "min": 251,
+          "n": 1
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9765625,
+        "median": 0.3515625,
+        "min": 0.0703125,
+        "n": 9
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 66,
+        "longer": 2,
+        "shorter": 4
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 63,
+          "hard_failure": 0,
+          "n": 63,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 8,
+          "n": 9,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 1
+        }
+      },
+      "token_exact_count": 63,
+      "token_exact_rate": 0.875,
+      "token_mismatch_count": 9
+    },
+    {
+      "decode_outcomes": {
+        "exact": 164,
+        "hard_failure": 30,
+        "soft_failure": 22
+      },
+      "hard_error_types": {
+        "MethodError": 30
+      },
+      "method_id": "huffman",
+      "mismatch_position_1based": {
+        "max": 254,
+        "median": 119.5,
+        "min": 2,
+        "n": 52
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 254,
+          "median": 121.0,
+          "min": 2,
+          "n": 30
+        },
+        "soft_failure": {
+          "max": 239,
+          "median": 119.5,
+          "min": 8,
+          "n": 22
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.462890625,
+        "min": 0.00390625,
+        "n": 52
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 216,
+      "token_count_delta": {
+        "equal": 175,
+        "longer": 8,
+        "shorter": 33
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 164,
+          "hard_failure": 0,
+          "n": 164,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 30,
+          "n": 52,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 22
+        }
+      },
+      "token_exact_count": 164,
+      "token_exact_rate": 0.7592592592592593,
+      "token_mismatch_count": 52
+    },
+    {
+      "decode_outcomes": {
+        "exact": 66,
+        "hard_failure": 0,
+        "soft_failure": 6
+      },
+      "hard_error_types": {},
+      "method_id": "rrc",
+      "mismatch_position_1based": {
+        "max": 217,
+        "median": 162.0,
+        "min": 60,
+        "n": 6
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 217,
+          "median": 162.0,
+          "min": 60,
+          "n": 6
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.7567567567567568,
+        "median": 0.5495800197637758,
+        "min": 0.28095238095238095,
+        "n": 6
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 69,
+        "longer": 1,
+        "shorter": 2
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 66,
+          "hard_failure": 0,
+          "n": 66,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 6,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 6
+        }
+      },
+      "token_exact_count": 66,
+      "token_exact_rate": 0.9166666666666666,
+      "token_mismatch_count": 6
+    }
+  ],
+  "by_operating_point": [
+    {
+      "decode_outcomes": {
+        "exact": 44,
+        "hard_failure": 0,
+        "soft_failure": 4
+      },
+      "hard_error_types": {},
+      "method_id": "adg",
+      "method_point_id": "default",
+      "mismatch_position_1based": {
+        "max": 199,
+        "median": 152.0,
+        "min": 87,
+        "n": 4
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 199,
+          "median": 152.0,
+          "min": 87,
+          "n": 4
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.7734375,
+        "median": 0.58984375,
+        "min": 0.3359375,
+        "n": 4
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 45,
+        "longer": 1,
+        "shorter": 2
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 44,
+          "hard_failure": 0,
+          "n": 44,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 4,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 4
+        }
+      },
+      "token_exact_count": 44,
+      "token_exact_rate": 0.9166666666666666,
+      "token_mismatch_count": 4
+    },
+    {
+      "decode_outcomes": {
+        "exact": 48,
+        "hard_failure": 0,
+        "soft_failure": 0
+      },
+      "hard_error_types": {},
+      "method_id": "arithmetic_coding",
+      "method_point_id": "p32-k128",
+      "mismatch_position_1based": null,
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 48,
+        "longer": 0,
+        "shorter": 0
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 48,
+          "hard_failure": 0,
+          "n": 48,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 0,
+          "secret_exact_rate_all": null,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 48,
+      "token_exact_rate": 1.0,
+      "token_mismatch_count": 0
+    },
+    {
+      "decode_outcomes": {
+        "exact": 45,
+        "hard_failure": 1,
+        "soft_failure": 2
+      },
+      "hard_error_types": {
+        "MethodError": 1
+      },
+      "method_id": "arithmetic_coding",
+      "method_point_id": "p32-k2048",
+      "mismatch_position_1based": {
+        "max": 242,
+        "median": 219,
+        "min": 156,
+        "n": 3
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 242,
+          "median": 242,
+          "min": 242,
+          "n": 1
+        },
+        "soft_failure": {
+          "max": 219,
+          "median": 187.5,
+          "min": 156,
+          "n": 2
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.94140625,
+        "median": 0.8515625,
+        "min": 0.60546875,
+        "n": 3
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 45,
+        "longer": 0,
+        "shorter": 3
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 45,
+          "hard_failure": 0,
+          "n": 45,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 1,
+          "n": 3,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 2
+        }
+      },
+      "token_exact_count": 45,
+      "token_exact_rate": 0.9375,
+      "token_mismatch_count": 3
+    },
+    {
+      "decode_outcomes": {
+        "exact": 44,
+        "hard_failure": 0,
+        "soft_failure": 4
+      },
+      "hard_error_types": {},
+      "method_id": "arithmetic_coding",
+      "method_point_id": "p32-k50000",
+      "mismatch_position_1based": {
+        "max": 105,
+        "median": 50.0,
+        "min": 24,
+        "n": 4
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 105,
+          "median": 50.0,
+          "min": 24,
+          "n": 4
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.40625,
+        "median": 0.19140625,
+        "min": 0.08984375,
+        "n": 4
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 46,
+        "longer": 1,
+        "shorter": 1
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 44,
+          "hard_failure": 0,
+          "n": 44,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 4,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 4
+        }
+      },
+      "token_exact_count": 44,
+      "token_exact_rate": 0.9166666666666666,
+      "token_mismatch_count": 4
+    },
+    {
+      "decode_outcomes": {
+        "exact": 33,
+        "hard_failure": 0,
+        "soft_failure": 15
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "method_point_id": "b1",
+      "mismatch_position_1based": {
+        "max": 254,
+        "median": 111,
+        "min": 1,
+        "n": 15
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 254,
+          "median": 111,
+          "min": 1,
+          "n": 15
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.4296875,
+        "min": 0.0,
+        "n": 15
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 34,
+        "longer": 4,
+        "shorter": 10
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 33,
+          "hard_failure": 0,
+          "n": 33,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 15,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 15
+        }
+      },
+      "token_exact_count": 33,
+      "token_exact_rate": 0.6875,
+      "token_mismatch_count": 15
+    },
+    {
+      "decode_outcomes": {
+        "exact": 34,
+        "hard_failure": 0,
+        "soft_failure": 14
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "method_point_id": "b4",
+      "mismatch_position_1based": {
+        "max": 143,
+        "median": 25.0,
+        "min": 8,
+        "n": 14
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 143,
+          "median": 25.0,
+          "min": 8,
+          "n": 14
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.5546875,
+        "median": 0.09375,
+        "min": 0.02734375,
+        "n": 14
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 36,
+        "longer": 1,
+        "shorter": 11
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 34,
+          "hard_failure": 0,
+          "n": 34,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 14,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 14
+        }
+      },
+      "token_exact_count": 34,
+      "token_exact_rate": 0.7083333333333334,
+      "token_mismatch_count": 14
+    },
+    {
+      "decode_outcomes": {
+        "exact": 20,
+        "hard_failure": 0,
+        "soft_failure": 28
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "method_point_id": "b6",
+      "mismatch_position_1based": {
+        "max": 196,
+        "median": 121.5,
+        "min": 2,
+        "n": 28
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 196,
+          "median": 121.5,
+          "min": 2,
+          "n": 28
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.76171875,
+        "median": 0.470703125,
+        "min": 0.00390625,
+        "n": 28
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 31,
+        "longer": 2,
+        "shorter": 15
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 20,
+          "hard_failure": 0,
+          "n": 20,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 28,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 28
+        }
+      },
+      "token_exact_count": 20,
+      "token_exact_rate": 0.4166666666666667,
+      "token_mismatch_count": 28
+    },
+    {
+      "decode_outcomes": {
+        "exact": 48,
+        "hard_failure": 0,
+        "soft_failure": 0
+      },
+      "hard_error_types": {},
+      "method_id": "dairstega",
+      "method_point_id": "a16-b075-k100",
+      "mismatch_position_1based": null,
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 48,
+        "longer": 0,
+        "shorter": 0
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 48,
+          "hard_failure": 0,
+          "n": 48,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 0,
+          "secret_exact_rate_all": null,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 48,
+      "token_exact_rate": 1.0,
+      "token_mismatch_count": 0
+    },
+    {
+      "decode_outcomes": {
+        "exact": 38,
+        "hard_failure": 10,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 10
+      },
+      "method_id": "dairstega",
+      "method_point_id": "a32-b05-k100",
+      "mismatch_position_1based": {
+        "max": 210,
+        "median": 105.5,
+        "min": 8,
+        "n": 10
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 210,
+          "median": 105.5,
+          "min": 8,
+          "n": 10
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.81640625,
+        "median": 0.408203125,
+        "min": 0.02734375,
+        "n": 10
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 40,
+        "longer": 1,
+        "shorter": 7
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 38,
+          "hard_failure": 0,
+          "n": 38,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 10,
+          "n": 10,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 38,
+      "token_exact_rate": 0.7916666666666666,
+      "token_mismatch_count": 10
+    },
+    {
+      "decode_outcomes": {
+        "exact": 48,
+        "hard_failure": 0,
+        "soft_failure": 0
+      },
+      "hard_error_types": {},
+      "method_id": "dairstega",
+      "method_point_id": "a8-b1-k100",
+      "mismatch_position_1based": null,
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 48,
+        "longer": 0,
+        "shorter": 0
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 48,
+          "hard_failure": 0,
+          "n": 48,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 0,
+          "secret_exact_rate_all": null,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 48,
+      "token_exact_rate": 1.0,
+      "token_mismatch_count": 0
+    },
+    {
+      "decode_outcomes": {
+        "exact": 46,
+        "hard_failure": 2,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 2
+      },
+      "method_id": "discop",
+      "method_point_id": "default",
+      "mismatch_position_1based": {
+        "max": 111,
+        "median": 62.5,
+        "min": 14,
+        "n": 2
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 111,
+          "median": 62.5,
+          "min": 14,
+          "n": 2
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.4296875,
+        "median": 0.240234375,
+        "min": 0.05078125,
+        "n": 2
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 46,
+        "longer": 1,
+        "shorter": 1
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 46,
+          "hard_failure": 0,
+          "n": 46,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 2,
+          "n": 2,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 46,
+      "token_exact_rate": 0.9583333333333334,
+      "token_mismatch_count": 2
+    },
+    {
+      "decode_outcomes": {
+        "exact": 34,
+        "hard_failure": 13,
+        "soft_failure": 1
+      },
+      "hard_error_types": {
+        "MethodError": 13
+      },
+      "method_id": "huffman",
+      "method_point_id": "e2",
+      "mismatch_position_1based": {
+        "max": 212,
+        "median": 105.0,
+        "min": 4,
+        "n": 14
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 209,
+          "median": 95,
+          "min": 4,
+          "n": 13
+        },
+        "soft_failure": {
+          "max": 212,
+          "median": 212,
+          "min": 212,
+          "n": 1
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.82421875,
+        "median": 0.40625,
+        "min": 0.01171875,
+        "n": 14
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 37,
+        "longer": 2,
+        "shorter": 9
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 34,
+          "hard_failure": 0,
+          "n": 34,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 13,
+          "n": 14,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 1
+        }
+      },
+      "token_exact_count": 34,
+      "token_exact_rate": 0.7083333333333334,
+      "token_mismatch_count": 14
+    },
+    {
+      "decode_outcomes": {
+        "exact": 38,
+        "hard_failure": 10,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 10
+      },
+      "method_id": "huffman",
+      "method_point_id": "e4",
+      "mismatch_position_1based": {
+        "max": 221,
+        "median": 116.5,
+        "min": 3,
+        "n": 10
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 221,
+          "median": 116.5,
+          "min": 3,
+          "n": 10
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.859375,
+        "median": 0.451171875,
+        "min": 0.0078125,
+        "n": 10
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 39,
+        "longer": 0,
+        "shorter": 9
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 38,
+          "hard_failure": 0,
+          "n": 38,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 10,
+          "n": 10,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 38,
+      "token_exact_rate": 0.7916666666666666,
+      "token_mismatch_count": 10
+    },
+    {
+      "decode_outcomes": {
+        "exact": 37,
+        "hard_failure": 3,
+        "soft_failure": 8
+      },
+      "hard_error_types": {
+        "MethodError": 3
+      },
+      "method_id": "huffman",
+      "method_point_id": "e8",
+      "mismatch_position_1based": {
+        "max": 242,
+        "median": 184,
+        "min": 9,
+        "n": 11
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 239,
+          "median": 208,
+          "min": 74,
+          "n": 3
+        },
+        "soft_failure": {
+          "max": 242,
+          "median": 169.5,
+          "min": 9,
+          "n": 8
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.94140625,
+        "median": 0.71484375,
+        "min": 0.03125,
+        "n": 11
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 40,
+        "longer": 1,
+        "shorter": 7
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 37,
+          "hard_failure": 0,
+          "n": 37,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 3,
+          "n": 11,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 8
+        }
+      },
+      "token_exact_count": 37,
+      "token_exact_rate": 0.7708333333333334,
+      "token_mismatch_count": 11
+    },
+    {
+      "decode_outcomes": {
+        "exact": 43,
+        "hard_failure": 0,
+        "soft_failure": 5
+      },
+      "hard_error_types": {},
+      "method_id": "rrc",
+      "method_point_id": "payload1024-margin40",
+      "mismatch_position_1based": {
+        "max": 298,
+        "median": 67,
+        "min": 17,
+        "n": 5
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 298,
+          "median": 67,
+          "min": 17,
+          "n": 5
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.8381294964028777,
+        "median": 0.22580645161290322,
+        "min": 0.06374501992031872,
+        "n": 5
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n": 48,
+      "token_count_delta": {
+        "equal": 46,
+        "longer": 0,
+        "shorter": 2
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 43,
+          "hard_failure": 0,
+          "n": 43,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 5,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 5
+        }
+      },
+      "token_exact_count": 43,
+      "token_exact_rate": 0.8958333333333334,
+      "token_mismatch_count": 5
+    },
+    {
+      "decode_outcomes": {
+        "exact": 63,
+        "hard_failure": 0,
+        "soft_failure": 9
+      },
+      "hard_error_types": {},
+      "method_id": "adg",
+      "method_point_id": "default",
+      "mismatch_position_1based": {
+        "max": 239,
+        "median": 184,
+        "min": 100,
+        "n": 9
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 239,
+          "median": 184,
+          "min": 100,
+          "n": 9
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9296875,
+        "median": 0.71484375,
+        "min": 0.38671875,
+        "n": 9
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 67,
+        "longer": 2,
+        "shorter": 3
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 63,
+          "hard_failure": 0,
+          "n": 63,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 9,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 9
+        }
+      },
+      "token_exact_count": 63,
+      "token_exact_rate": 0.875,
+      "token_mismatch_count": 9
+    },
+    {
+      "decode_outcomes": {
+        "exact": 67,
+        "hard_failure": 0,
+        "soft_failure": 5
+      },
+      "hard_error_types": {},
+      "method_id": "arithmetic_coding",
+      "method_point_id": "p32-k128",
+      "mismatch_position_1based": {
+        "max": 241,
+        "median": 66,
+        "min": 27,
+        "n": 5
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 241,
+          "median": 66,
+          "min": 27,
+          "n": 5
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9375,
+        "median": 0.25390625,
+        "min": 0.1015625,
+        "n": 5
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 70,
+        "longer": 1,
+        "shorter": 1
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 67,
+          "hard_failure": 0,
+          "n": 67,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 5,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 5
+        }
+      },
+      "token_exact_count": 67,
+      "token_exact_rate": 0.9305555555555556,
+      "token_mismatch_count": 5
+    },
+    {
+      "decode_outcomes": {
+        "exact": 65,
+        "hard_failure": 1,
+        "soft_failure": 6
+      },
+      "hard_error_types": {
+        "MethodError": 1
+      },
+      "method_id": "arithmetic_coding",
+      "method_point_id": "p32-k2048",
+      "mismatch_position_1based": {
+        "max": 255,
+        "median": 131,
+        "min": 58,
+        "n": 7
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 184,
+          "median": 184,
+          "min": 184,
+          "n": 1
+        },
+        "soft_failure": {
+          "max": 255,
+          "median": 120.5,
+          "min": 58,
+          "n": 6
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9921875,
+        "median": 0.5078125,
+        "min": 0.22265625,
+        "n": 7
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 67,
+        "longer": 1,
+        "shorter": 4
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 65,
+          "hard_failure": 0,
+          "n": 65,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 1,
+          "n": 7,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 6
+        }
+      },
+      "token_exact_count": 65,
+      "token_exact_rate": 0.9027777777777778,
+      "token_mismatch_count": 7
+    },
+    {
+      "decode_outcomes": {
+        "exact": 61,
+        "hard_failure": 0,
+        "soft_failure": 11
+      },
+      "hard_error_types": {},
+      "method_id": "arithmetic_coding",
+      "method_point_id": "p32-k50000",
+      "mismatch_position_1based": {
+        "max": 247,
+        "median": 208,
+        "min": 42,
+        "n": 11
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 247,
+          "median": 208,
+          "min": 42,
+          "n": 11
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9609375,
+        "median": 0.80859375,
+        "min": 0.16015625,
+        "n": 11
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 65,
+        "longer": 3,
+        "shorter": 4
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 61,
+          "hard_failure": 0,
+          "n": 61,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 11,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 11
+        }
+      },
+      "token_exact_count": 61,
+      "token_exact_rate": 0.8472222222222222,
+      "token_mismatch_count": 11
+    },
+    {
+      "decode_outcomes": {
+        "exact": 65,
+        "hard_failure": 0,
+        "soft_failure": 7
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "method_point_id": "b1",
+      "mismatch_position_1based": {
+        "max": 77,
+        "median": 20.5,
+        "min": 2,
+        "n": 8
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": {
+          "max": 18,
+          "median": 18,
+          "min": 18,
+          "n": 1
+        },
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 77,
+          "median": 23,
+          "min": 2,
+          "n": 7
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.296875,
+        "median": 0.076171875,
+        "min": 0.00390625,
+        "n": 8
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 67,
+        "longer": 0,
+        "shorter": 5
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 64,
+          "hard_failure": 0,
+          "n": 64,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 1,
+          "hard_failure": 0,
+          "n": 8,
+          "secret_exact_rate_all": 0.125,
+          "soft_failure": 7
+        }
+      },
+      "token_exact_count": 64,
+      "token_exact_rate": 0.8888888888888888,
+      "token_mismatch_count": 8
+    },
+    {
+      "decode_outcomes": {
+        "exact": 36,
+        "hard_failure": 0,
+        "soft_failure": 36
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "method_point_id": "b4",
+      "mismatch_position_1based": {
+        "max": 240,
+        "median": 92.5,
+        "min": 5,
+        "n": 36
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 240,
+          "median": 92.5,
+          "min": 5,
+          "n": 36
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.93359375,
+        "median": 0.357421875,
+        "min": 0.015625,
+        "n": 36
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 48,
+        "longer": 4,
+        "shorter": 20
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 36,
+          "hard_failure": 0,
+          "n": 36,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 36,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 36
+        }
+      },
+      "token_exact_count": 36,
+      "token_exact_rate": 0.5,
+      "token_mismatch_count": 36
+    },
+    {
+      "decode_outcomes": {
+        "exact": 35,
+        "hard_failure": 0,
+        "soft_failure": 37
+      },
+      "hard_error_types": {},
+      "method_id": "bins",
+      "method_point_id": "b6",
+      "mismatch_position_1based": {
+        "max": 240,
+        "median": 64,
+        "min": 6,
+        "n": 37
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 240,
+          "median": 64,
+          "min": 6,
+          "n": 37
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.93359375,
+        "median": 0.24609375,
+        "min": 0.01953125,
+        "n": 37
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 46,
+        "longer": 1,
+        "shorter": 25
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 35,
+          "hard_failure": 0,
+          "n": 35,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 37,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 37
+        }
+      },
+      "token_exact_count": 35,
+      "token_exact_rate": 0.4861111111111111,
+      "token_mismatch_count": 37
+    },
+    {
+      "decode_outcomes": {
+        "exact": 68,
+        "hard_failure": 4,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 4
+      },
+      "method_id": "dairstega",
+      "method_point_id": "a16-b075-k100",
+      "mismatch_position_1based": {
+        "max": 199,
+        "median": 101.0,
+        "min": 71,
+        "n": 4
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 199,
+          "median": 101.0,
+          "min": 71,
+          "n": 4
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.7734375,
+        "median": 0.390625,
+        "min": 0.2734375,
+        "n": 4
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 71,
+        "longer": 0,
+        "shorter": 1
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 68,
+          "hard_failure": 0,
+          "n": 68,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 4,
+          "n": 4,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 68,
+      "token_exact_rate": 0.9444444444444444,
+      "token_mismatch_count": 4
+    },
+    {
+      "decode_outcomes": {
+        "exact": 57,
+        "hard_failure": 15,
+        "soft_failure": 0
+      },
+      "hard_error_types": {
+        "MethodError": 15
+      },
+      "method_id": "dairstega",
+      "method_point_id": "a32-b05-k100",
+      "mismatch_position_1based": {
+        "max": 249,
+        "median": 96,
+        "min": 11,
+        "n": 15
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 249,
+          "median": 96,
+          "min": 11,
+          "n": 15
+        },
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.96875,
+        "median": 0.37109375,
+        "min": 0.0390625,
+        "n": 15
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 59,
+        "longer": 3,
+        "shorter": 10
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 57,
+          "hard_failure": 0,
+          "n": 57,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 15,
+          "n": 15,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 57,
+      "token_exact_rate": 0.7916666666666666,
+      "token_mismatch_count": 15
+    },
+    {
+      "decode_outcomes": {
+        "exact": 72,
+        "hard_failure": 0,
+        "soft_failure": 0
+      },
+      "hard_error_types": {},
+      "method_id": "dairstega",
+      "method_point_id": "a8-b1-k100",
+      "mismatch_position_1based": null,
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": null
+      },
+      "mismatch_relative_to_sender": null,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 72,
+        "longer": 0,
+        "shorter": 0
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 72,
+          "hard_failure": 0,
+          "n": 72,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 0,
+          "secret_exact_rate_all": null,
+          "soft_failure": 0
+        }
+      },
+      "token_exact_count": 72,
+      "token_exact_rate": 1.0,
+      "token_mismatch_count": 0
+    },
+    {
+      "decode_outcomes": {
+        "exact": 63,
+        "hard_failure": 8,
+        "soft_failure": 1
+      },
+      "hard_error_types": {
+        "MethodError": 8
+      },
+      "method_id": "discop",
+      "method_point_id": "default",
+      "mismatch_position_1based": {
+        "max": 251,
+        "median": 91,
+        "min": 19,
+        "n": 9
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 207,
+          "median": 81.5,
+          "min": 19,
+          "n": 8
+        },
+        "soft_failure": {
+          "max": 251,
+          "median": 251,
+          "min": 251,
+          "n": 1
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9765625,
+        "median": 0.3515625,
+        "min": 0.0703125,
+        "n": 9
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 66,
+        "longer": 2,
+        "shorter": 4
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 63,
+          "hard_failure": 0,
+          "n": 63,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 8,
+          "n": 9,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 1
+        }
+      },
+      "token_exact_count": 63,
+      "token_exact_rate": 0.875,
+      "token_mismatch_count": 9
+    },
+    {
+      "decode_outcomes": {
+        "exact": 59,
+        "hard_failure": 10,
+        "soft_failure": 3
+      },
+      "hard_error_types": {
+        "MethodError": 10
+      },
+      "method_id": "huffman",
+      "method_point_id": "e2",
+      "mismatch_position_1based": {
+        "max": 239,
+        "median": 146,
+        "min": 3,
+        "n": 13
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 239,
+          "median": 157.0,
+          "min": 3,
+          "n": 10
+        },
+        "soft_failure": {
+          "max": 239,
+          "median": 109,
+          "min": 72,
+          "n": 3
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.9296875,
+        "median": 0.56640625,
+        "min": 0.0078125,
+        "n": 13
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 60,
+        "longer": 2,
+        "shorter": 10
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 59,
+          "hard_failure": 0,
+          "n": 59,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 10,
+          "n": 13,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 3
+        }
+      },
+      "token_exact_count": 59,
+      "token_exact_rate": 0.8194444444444444,
+      "token_mismatch_count": 13
+    },
+    {
+      "decode_outcomes": {
+        "exact": 55,
+        "hard_failure": 12,
+        "soft_failure": 5
+      },
+      "hard_error_types": {
+        "MethodError": 12
+      },
+      "method_id": "huffman",
+      "method_point_id": "e4",
+      "mismatch_position_1based": {
+        "max": 229,
+        "median": 124,
+        "min": 2,
+        "n": 17
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 229,
+          "median": 104.5,
+          "min": 2,
+          "n": 12
+        },
+        "soft_failure": {
+          "max": 166,
+          "median": 136,
+          "min": 45,
+          "n": 5
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.890625,
+        "median": 0.48046875,
+        "min": 0.00390625,
+        "n": 17
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 60,
+        "longer": 3,
+        "shorter": 9
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 55,
+          "hard_failure": 0,
+          "n": 55,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 12,
+          "n": 17,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 5
+        }
+      },
+      "token_exact_count": 55,
+      "token_exact_rate": 0.7638888888888888,
+      "token_mismatch_count": 17
+    },
+    {
+      "decode_outcomes": {
+        "exact": 50,
+        "hard_failure": 8,
+        "soft_failure": 14
+      },
+      "hard_error_types": {
+        "MethodError": 8
+      },
+      "method_id": "huffman",
+      "method_point_id": "e8",
+      "mismatch_position_1based": {
+        "max": 254,
+        "median": 108.0,
+        "min": 8,
+        "n": 22
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": {
+          "max": 254,
+          "median": 108.0,
+          "min": 24,
+          "n": 8
+        },
+        "soft_failure": {
+          "max": 211,
+          "median": 108.5,
+          "min": 8,
+          "n": 14
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.98828125,
+        "median": 0.41796875,
+        "min": 0.02734375,
+        "n": 22
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 55,
+        "longer": 3,
+        "shorter": 14
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 50,
+          "hard_failure": 0,
+          "n": 50,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 8,
+          "n": 22,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 14
+        }
+      },
+      "token_exact_count": 50,
+      "token_exact_rate": 0.6944444444444444,
+      "token_mismatch_count": 22
+    },
+    {
+      "decode_outcomes": {
+        "exact": 66,
+        "hard_failure": 0,
+        "soft_failure": 6
+      },
+      "hard_error_types": {},
+      "method_id": "rrc",
+      "method_point_id": "payload1024-margin40",
+      "mismatch_position_1based": {
+        "max": 217,
+        "median": 162.0,
+        "min": 60,
+        "n": 6
+      },
+      "mismatch_position_by_outcome_1based": {
+        "exact": null,
+        "hard_failure": null,
+        "soft_failure": {
+          "max": 217,
+          "median": 162.0,
+          "min": 60,
+          "n": 6
+        }
+      },
+      "mismatch_relative_to_sender": {
+        "max": 0.7567567567567568,
+        "median": 0.5495800197637758,
+        "min": 0.28095238095238095,
+        "n": 6
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n": 72,
+      "token_count_delta": {
+        "equal": 69,
+        "longer": 1,
+        "shorter": 2
+      },
+      "token_decode_cross_tab": {
+        "exact_tokens": {
+          "exact": 66,
+          "hard_failure": 0,
+          "n": 66,
+          "secret_exact_rate_all": 1.0,
+          "soft_failure": 0
+        },
+        "mismatched_tokens": {
+          "exact": 0,
+          "hard_failure": 0,
+          "n": 6,
+          "secret_exact_rate_all": 0.0,
+          "soft_failure": 6
+        }
+      },
+      "token_exact_count": 66,
+      "token_exact_rate": 0.9166666666666666,
+      "token_mismatch_count": 6
+    }
+  ],
+  "derived_sha256": {
+    "tokenization_runs.csv": "18d8c9b870609989a0ffa3eb503c308fae7e956073061c58141c734a1db8a479"
+  },
+  "inference_repeated": false,
+  "manifest_sha256": "4cc8e69c0c69513e23aabdf74e633de762e21ace7e59cc943bd531024dff4e1f",
+  "overall": {
+    "decode_outcomes": {
+      "exact": 1482,
+      "hard_failure": 97,
+      "soft_failure": 221
+    },
+    "hard_error_types": {
+      "MethodError": 97
+    },
+    "mismatch_position_1based": {
+      "max": 298,
+      "median": 105,
+      "min": 1,
+      "n": 319
+    },
+    "mismatch_position_by_outcome_1based": {
+      "exact": {
+        "max": 18,
+        "median": 18,
+        "min": 18,
+        "n": 1
+      },
+      "hard_failure": {
+        "max": 254,
+        "median": 110,
+        "min": 2,
+        "n": 97
+      },
+      "soft_failure": {
+        "max": 298,
+        "median": 102,
+        "min": 1,
+        "n": 221
+      }
+    },
+    "mismatch_relative_to_sender": {
+      "max": 0.9921875,
+      "median": 0.41015625,
+      "min": 0.0,
+      "n": 319
+    },
+    "n": 1800,
+    "token_count_delta": {
+      "equal": 1571,
+      "longer": 40,
+      "shorter": 189
+    },
+    "token_decode_cross_tab": {
+      "exact_tokens": {
+        "exact": 1481,
+        "hard_failure": 0,
+        "n": 1481,
+        "secret_exact_rate_all": 1.0,
+        "soft_failure": 0
+      },
+      "mismatched_tokens": {
+        "exact": 1,
+        "hard_failure": 97,
+        "n": 319,
+        "secret_exact_rate_all": 0.003134796238244514,
+        "soft_failure": 221
+      }
+    },
+    "token_exact_count": 1481,
+    "token_exact_rate": 0.8227777777777778,
+    "token_mismatch_count": 319
+  },
+  "retokenization_repeated": false,
+  "run_id_set_sha256": "dc87c8e877073c672a5c9c3e1ed540b42ba959818bdf40d23649ad1657afefe1",
+  "schema_version": "stage7.tokenization_study.v1",
+  "scope": "frozen Stage-6 reliability only; saved token IDs; no detector scores or inference",
+  "source_file_count": 7103,
+  "source_inventory_sha256": "cdd90f11598884bc9dfbdf826c6b0cfc4da94b9959cb75c8de8bb59545bc2f0e",
+  "stage6_index_sha256": "15db6aab960cfd730b318df25607134c9d0da1e73802e7ad7420fcdf1370a8bc",
+  "status": "verified",
+  "summary_membership": {
+    "canonical_rows": 1800,
+    "canonical_status_counts": {
+      "error": 97,
+      "ok": 1703
+    },
+    "missing_canonical_count": 0,
+    "noncanonical_rows": 908,
+    "noncanonical_run_id_set_sha256": "28f6160f8bf691d654af732c46c0cdd9db11f67b388e3bb1c4b904abc70aabce",
+    "total_rows": 2708
+  },
+  "summary_sha256": "ed37587856e95b9a36109b0f61d59da61bf055077bf56c8981d6a8e2986061df"
+}
