@@ -1,0 +1,2360 @@
+{
+  "ac_plan_sha256": "3bba2773c2e418bb1a718d06b48bd6b39ca0a7eb3af0a13839b3351a5e8f7b0e",
+  "article_groups": 16,
+  "comparisons_to_margin40": [
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 14,
+      "common_prefix_median": 256.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 13,
+          "mean": -0.00020926339285714285,
+          "median": 0.0,
+          "n": 14
+        },
+        "bits_per_token": {
+          "equal_count": 10,
+          "mean": 0.012663493842484806,
+          "median": 0.0,
+          "n": 14
+        },
+        "carrier_tokens": {
+          "equal_count": 10,
+          "mean": -0.7857142857142857,
+          "median": 0.0,
+          "n": 14
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.22537500488883108,
+          "median": 0.10691901821596872,
+          "n": 14
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.0824362471329861,
+          "median": -0.08237265503773017,
+          "n": 14
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 10,
+          "mean": 0.11416104469854003,
+          "median": 0.0,
+          "n": 14
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 10,
+          "mean": 3.060346753878991e-19,
+          "median": 0.0,
+          "n": 14
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 10,
+          "mean": 3.486664007126895e-21,
+          "median": 0.0,
+          "n": 14
+        },
+        "ppl_raw_lm": {
+          "equal_count": 6,
+          "mean": 0.1600892203822231,
+          "median": 0.0,
+          "n": 14
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 10,
+          "mean": 0.008848226504972618,
+          "median": 0.0,
+          "n": 14
+        },
+        "tvd_mean": {
+          "equal_count": 10,
+          "mean": 8.583995159994212e-20,
+          "median": 0.0,
+          "n": 14
+        }
+      },
+      "precision_margin": 0,
+      "receiver_exact_count": 6,
+      "secret_exact_flag_agreement": 14,
+      "sender_exact_count": 6,
+      "status_agreement": 14,
+      "status_transitions": [
+        {
+          "article_id": "24f53c358c6776a9a25b9dcbd60b33ca7bae5675",
+          "baseline": "ok",
+          "prompt_id": "s7p0079",
+          "variant": "encoder_precision_failure"
+        },
+        {
+          "article_id": "dda1b7351041877d62c6ccf9df2a34f8771e5fe5",
+          "baseline": "ok",
+          "prompt_id": "s7p0029",
+          "variant": "encoder_precision_failure"
+        }
+      ]
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 16,
+      "common_prefix_median": 263.5,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "equal_count": 16,
+          "mean": 0,
+          "median": 0.0,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.025898020200732397,
+          "median": 0.11711790016865109,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.05968037462912612,
+          "median": -0.04271020848026552,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "tvd_mean": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        }
+      },
+      "precision_margin": 10,
+      "receiver_exact_count": 16,
+      "secret_exact_flag_agreement": 16,
+      "sender_exact_count": 16,
+      "status_agreement": 16,
+      "status_transitions": []
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 16,
+      "common_prefix_median": 263.5,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "equal_count": 16,
+          "mean": 0,
+          "median": 0.0,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.25332359636450086,
+          "median": -0.009094979414527415,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.2614671576259644,
+          "median": 0.24230863001138658,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "tvd_mean": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        }
+      },
+      "precision_margin": 20,
+      "receiver_exact_count": 16,
+      "secret_exact_flag_agreement": 16,
+      "sender_exact_count": 16,
+      "status_agreement": 16,
+      "status_transitions": []
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 16,
+      "common_prefix_median": 263.5,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "equal_count": 16,
+          "mean": 0,
+          "median": 0.0,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.11007041012779073,
+          "median": 0.10498980557649418,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.5071468639516441,
+          "median": 0.12796807863528414,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        },
+        "tvd_mean": {
+          "equal_count": 16,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 16
+        }
+      },
+      "precision_margin": 60,
+      "receiver_exact_count": 16,
+      "secret_exact_flag_agreement": 16,
+      "sender_exact_count": 16,
+      "status_agreement": 16,
+      "status_transitions": []
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 14,
+      "common_prefix_median": 271.5,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 12,
+          "mean": -0.00020926339285714285,
+          "median": 0.0,
+          "n": 14
+        },
+        "bits_per_token": {
+          "equal_count": 8,
+          "mean": 0.000651625981070333,
+          "median": 0.0,
+          "n": 14
+        },
+        "carrier_tokens": {
+          "equal_count": 8,
+          "mean": -0.14285714285714285,
+          "median": 0.0,
+          "n": 14
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.16079550497156703,
+          "median": 0.11647618036946028,
+          "n": 14
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.15970343697481887,
+          "median": -0.13408433001796993,
+          "n": 14
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 8,
+          "mean": 0.0528400458476891,
+          "median": 0.0,
+          "n": 14
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 8,
+          "mean": -3.180116735875623e-20,
+          "median": 0.0,
+          "n": 14
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 8,
+          "mean": 1.4834614972827082e-19,
+          "median": 0.0,
+          "n": 14
+        },
+        "ppl_raw_lm": {
+          "equal_count": 2,
+          "mean": -0.021241445303388642,
+          "median": 0.0,
+          "n": 14
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 8,
+          "mean": -0.0005401349921203875,
+          "median": 0.0,
+          "n": 14
+        },
+        "tvd_mean": {
+          "equal_count": 8,
+          "mean": 3.6527501018086066e-20,
+          "median": 0.0,
+          "n": 14
+        }
+      },
+      "precision_margin": 0,
+      "receiver_exact_count": 1,
+      "secret_exact_flag_agreement": 14,
+      "sender_exact_count": 1,
+      "status_agreement": 15,
+      "status_transitions": [
+        {
+          "article_id": "24f53c358c6776a9a25b9dcbd60b33ca7bae5675",
+          "baseline": "ok",
+          "prompt_id": "s7p0079",
+          "variant": "encoder_precision_failure"
+        }
+      ]
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 15,
+      "common_prefix_median": 268,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "equal_count": 15,
+          "mean": 0,
+          "median": 0,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.11668697755999631,
+          "median": 0.23497550080452356,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.404785985665319,
+          "median": 0.0060507090147723375,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "tvd_mean": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        }
+      },
+      "precision_margin": 10,
+      "receiver_exact_count": 15,
+      "secret_exact_flag_agreement": 15,
+      "sender_exact_count": 15,
+      "status_agreement": 16,
+      "status_transitions": []
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 15,
+      "common_prefix_median": 268,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "equal_count": 15,
+          "mean": 0,
+          "median": 0,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.033982997503088086,
+          "median": -0.1441558682001869,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.23379053289889004,
+          "median": -0.17746086441658804,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "tvd_mean": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        }
+      },
+      "precision_margin": 20,
+      "receiver_exact_count": 15,
+      "secret_exact_flag_agreement": 15,
+      "sender_exact_count": 15,
+      "status_agreement": 16,
+      "status_transitions": []
+    },
+    {
+      "article_count": 16,
+      "baseline_margin": 40,
+      "both_completed": 15,
+      "common_prefix_median": 268,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "paired_deltas": {
+        "ber": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "equal_count": 15,
+          "mean": 0,
+          "median": 0,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "equal_count": 0,
+          "mean": 0.0184614756950045,
+          "median": -0.043571381148041155,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "equal_count": 0,
+          "mean": -0.09736308962505973,
+          "median": -0.05772590798426336,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        },
+        "tvd_mean": {
+          "equal_count": 15,
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 15
+        }
+      },
+      "precision_margin": 60,
+      "receiver_exact_count": 15,
+      "secret_exact_flag_agreement": 15,
+      "sender_exact_count": 15,
+      "status_agreement": 16,
+      "status_transitions": []
+    }
+  ],
+  "derived_sha256": {
+    "rrc_precision_margin_runs.csv": "3780777a3694318752ccc91a86e836a0b0ff0ec4c15bdceb842e6e01c0e4c310"
+  },
+  "failed_runs": [
+    {
+      "article_id": "24f53c358c6776a9a25b9dcbd60b33ca7bae5675",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "RRC rotation left the current interval; precision is exhausted",
+      "error_type": "RRCPrecisionError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": null,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "ppl_raw_lm": null,
+      "precision_digits": 309,
+      "precision_margin": 0,
+      "prompt_id": "s7p0079",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "20f4ed5506d3b21a",
+      "status": "encoder_precision_failure",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "dda1b7351041877d62c6ccf9df2a34f8771e5fe5",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "RRC rotation left the current interval; precision is exhausted",
+      "error_type": "RRCPrecisionError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": null,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "ppl_raw_lm": null,
+      "precision_digits": 309,
+      "precision_margin": 0,
+      "prompt_id": "s7p0029",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "d5f2fa614f22d8de",
+      "status": "encoder_precision_failure",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "19496d97273879cee7e2a41de48fa2d6f445459e",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "fixed-payload encoder did not terminate before max_carrier_tokens",
+      "error_type": "ContractError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": 2048,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "ppl_raw_lm": null,
+      "precision_digits": 309,
+      "precision_margin": 0,
+      "prompt_id": "s7p0082",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "520ba50e9f9f6af3",
+      "status": "nontermination",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "19496d97273879cee7e2a41de48fa2d6f445459e",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "fixed-payload encoder did not terminate before max_carrier_tokens",
+      "error_type": "ContractError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": 2048,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "ppl_raw_lm": null,
+      "precision_digits": 319,
+      "precision_margin": 10,
+      "prompt_id": "s7p0082",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "534aa7631efe366c",
+      "status": "nontermination",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "19496d97273879cee7e2a41de48fa2d6f445459e",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "fixed-payload encoder did not terminate before max_carrier_tokens",
+      "error_type": "ContractError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": 2048,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "ppl_raw_lm": null,
+      "precision_digits": 329,
+      "precision_margin": 20,
+      "prompt_id": "s7p0082",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "0f50f52fe0a98786",
+      "status": "nontermination",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "19496d97273879cee7e2a41de48fa2d6f445459e",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "fixed-payload encoder did not terminate before max_carrier_tokens",
+      "error_type": "ContractError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": 2048,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "ppl_raw_lm": null,
+      "precision_digits": 349,
+      "precision_margin": 40,
+      "prompt_id": "s7p0082",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "0b0e22af25613edb",
+      "status": "nontermination",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "19496d97273879cee7e2a41de48fa2d6f445459e",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "fixed-payload encoder did not terminate before max_carrier_tokens",
+      "error_type": "ContractError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": 2048,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "ppl_raw_lm": null,
+      "precision_digits": 369,
+      "precision_margin": 60,
+      "prompt_id": "s7p0082",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "1282af572529f7ad",
+      "status": "nontermination",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    },
+    {
+      "article_id": "24f53c358c6776a9a25b9dcbd60b33ca7bae5675",
+      "ber": null,
+      "bit_errors": null,
+      "bits_per_token": null,
+      "carrier_tokens": null,
+      "decode_ms_per_token": null,
+      "encode_ms_per_token": null,
+      "entropy_utilization_percent": null,
+      "error_message": "RRC rotation left the current interval; precision is exhausted",
+      "error_type": "RRCPrecisionError",
+      "first_token_mismatch": null,
+      "generated_carrier_tokens": null,
+      "kl_ref_to_stego_infinite_steps": null,
+      "kl_ref_to_stego_mean_bits": null,
+      "kl_stego_to_ref_infinite_steps": null,
+      "kl_stego_to_ref_mean_bits": null,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "ppl_raw_lm": null,
+      "precision_digits": 309,
+      "precision_margin": 0,
+      "prompt_id": "s7p0079",
+      "reference_entropy_mean_bits": null,
+      "roundtrip_exact": null,
+      "run_id": "aa046aa05b89fcf2",
+      "status": "encoder_precision_failure",
+      "termination_retries": null,
+      "token_sequence_roundtrip_exact": null,
+      "tvd_mean": null
+    }
+  ],
+  "groups": [
+    {
+      "completed_count": 14,
+      "completion_rate": 0.875,
+      "encoder_precision_failure_count": 2,
+      "exact_count": 12,
+      "exact_rate_all": 0.75,
+      "exact_rate_completed": 0.8571428571428571,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.04966517857142857,
+          "median": 0.0,
+          "n": 14
+        },
+        "bits_per_token": {
+          "mean": 3.912115879360476,
+          "median": 3.99258200833004,
+          "n": 14
+        },
+        "carrier_tokens": {
+          "mean": 265,
+          "median": 256.5,
+          "n": 14
+        },
+        "decode_ms_per_token": {
+          "mean": 111.08249728619555,
+          "median": 111.85252867113863,
+          "n": 14
+        },
+        "encode_ms_per_token": {
+          "mean": 111.1393588848299,
+          "median": 111.7728179941034,
+          "n": 14
+        },
+        "entropy_utilization_percent": {
+          "mean": 99.19470882198175,
+          "median": 99.52823516193226,
+          "n": 14
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.1807349315117362e-16,
+          "median": 1.1680432352031926e-16,
+          "n": 14
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.3943862075612513e-16,
+          "median": 1.3676013108794613e-16,
+          "n": 14
+        },
+        "ppl_raw_lm": {
+          "mean": 15.814226863494058,
+          "median": 16.123118763890403,
+          "n": 14
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.9471194053473315,
+          "median": 3.956600014477384,
+          "n": 14
+        },
+        "tvd_mean": {
+          "mean": 8.977439623314791e-17,
+          "median": 8.901857564956377e-17,
+          "n": 14
+        }
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "nontermination_count": 0,
+      "precision_margin": 0,
+      "run_count": 16,
+      "soft_failure_count": 2,
+      "token_mismatch_count": 2
+    },
+    {
+      "completed_count": 16,
+      "completion_rate": 1.0,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 13,
+      "exact_rate_all": 0.8125,
+      "exact_rate_completed": 0.8125,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.04974365234375,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "mean": 3.8578412707647747,
+          "median": 3.887841848938071,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "mean": 268.5625,
+          "median": 263.5,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "mean": 111.29494433466597,
+          "median": 112.05897363159707,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "mean": 111.38571261794569,
+          "median": 112.33090597565948,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "mean": 98.89041006606686,
+          "median": 98.84507425102643,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.179023199705095e-16,
+          "median": 1.147976299989975e-16,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.4016759094699444e-16,
+          "median": 1.377416751398064e-16,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "mean": 15.235458936947095,
+          "median": 14.818197770969062,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.902654621364774,
+          "median": 3.9083390200498167,
+          "n": 16
+        },
+        "tvd_mean": {
+          "mean": 8.989070072537831e-17,
+          "median": 8.901857564956377e-17,
+          "n": 16
+        }
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "nontermination_count": 0,
+      "precision_margin": 10,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 16,
+      "completion_rate": 1.0,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 13,
+      "exact_rate_all": 0.8125,
+      "exact_rate_completed": 0.8125,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.04974365234375,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "mean": 3.8578412707647747,
+          "median": 3.887841848938071,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "mean": 268.5625,
+          "median": 263.5,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "mean": 111.52236991082974,
+          "median": 111.99483693145147,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "mean": 111.58749940094252,
+          "median": 112.06549342279953,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "mean": 98.89041006606686,
+          "median": 98.84507425102643,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.179023199705095e-16,
+          "median": 1.147976299989975e-16,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.4016759094699444e-16,
+          "median": 1.377416751398064e-16,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "mean": 15.235458936947095,
+          "median": 14.818197770969062,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.902654621364774,
+          "median": 3.9083390200498167,
+          "n": 16
+        },
+        "tvd_mean": {
+          "mean": 8.989070072537831e-17,
+          "median": 8.901857564956377e-17,
+          "n": 16
+        }
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "nontermination_count": 0,
+      "precision_margin": 20,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 16,
+      "completion_rate": 1.0,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 13,
+      "exact_rate_all": 0.8125,
+      "exact_rate_completed": 0.8125,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.04974365234375,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "mean": 3.8578412707647747,
+          "median": 3.887841848938071,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "mean": 268.5625,
+          "median": 263.5,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "mean": 111.26904631446523,
+          "median": 112.10261203719148,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "mean": 111.32603224331656,
+          "median": 112.20202887751448,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "mean": 98.89041006606686,
+          "median": 98.84507425102643,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.179023199705095e-16,
+          "median": 1.147976299989975e-16,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.4016759094699444e-16,
+          "median": 1.377416751398064e-16,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "mean": 15.235458936947095,
+          "median": 14.818197770969062,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.902654621364774,
+          "median": 3.9083390200498167,
+          "n": 16
+        },
+        "tvd_mean": {
+          "mean": 8.989070072537831e-17,
+          "median": 8.901857564956377e-17,
+          "n": 16
+        }
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "nontermination_count": 0,
+      "precision_margin": 40,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 16,
+      "completion_rate": 1.0,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 13,
+      "exact_rate_all": 0.8125,
+      "exact_rate_completed": 0.8125,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.04974365234375,
+          "median": 0.0,
+          "n": 16
+        },
+        "bits_per_token": {
+          "mean": 3.8578412707647747,
+          "median": 3.887841848938071,
+          "n": 16
+        },
+        "carrier_tokens": {
+          "mean": 268.5625,
+          "median": 263.5,
+          "n": 16
+        },
+        "decode_ms_per_token": {
+          "mean": 111.37911672459302,
+          "median": 112.15903093256287,
+          "n": 16
+        },
+        "encode_ms_per_token": {
+          "mean": 111.83317910726821,
+          "median": 112.40150649784502,
+          "n": 16
+        },
+        "entropy_utilization_percent": {
+          "mean": 98.89041006606686,
+          "median": 98.84507425102643,
+          "n": 16
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.179023199705095e-16,
+          "median": 1.147976299989975e-16,
+          "n": 16
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.4016759094699444e-16,
+          "median": 1.377416751398064e-16,
+          "n": 16
+        },
+        "ppl_raw_lm": {
+          "mean": 15.235458936947095,
+          "median": 14.818197770969062,
+          "n": 16
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.902654621364774,
+          "median": 3.9083390200498167,
+          "n": 16
+        },
+        "tvd_mean": {
+          "mean": 8.989070072537831e-17,
+          "median": 8.901857564956377e-17,
+          "n": 16
+        }
+      },
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "nontermination_count": 0,
+      "precision_margin": 60,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 14,
+      "completion_rate": 0.875,
+      "encoder_precision_failure_count": 1,
+      "exact_count": 11,
+      "exact_rate_all": 0.6875,
+      "exact_rate_completed": 0.7857142857142857,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.03138950892857143,
+          "median": 0.0,
+          "n": 14
+        },
+        "bits_per_token": {
+          "mean": 3.678025296397228,
+          "median": 3.765520224962146,
+          "n": 14
+        },
+        "carrier_tokens": {
+          "mean": 307.92857142857144,
+          "median": 272.0,
+          "n": 14
+        },
+        "decode_ms_per_token": {
+          "mean": 131.15519650134775,
+          "median": 130.92908326861547,
+          "n": 14
+        },
+        "encode_ms_per_token": {
+          "mean": 131.32685806006702,
+          "median": 131.20093412253377,
+          "n": 14
+        },
+        "entropy_utilization_percent": {
+          "mean": 101.11148364508031,
+          "median": 101.33373257130887,
+          "n": 14
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.3465963029136503e-16,
+          "median": 1.371767851189371e-16,
+          "n": 14
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.4988635402389245e-16,
+          "median": 1.4847170416859424e-16,
+          "n": 14
+        },
+        "ppl_raw_lm": {
+          "mean": 16.74443561194587,
+          "median": 14.079730363086732,
+          "n": 14
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.6236879105477375,
+          "median": 3.673438772345456,
+          "n": 14
+        },
+        "tvd_mean": {
+          "mean": 9.95326143355756e-17,
+          "median": 9.991002748197014e-17,
+          "n": 14
+        }
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "nontermination_count": 1,
+      "precision_margin": 0,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 15,
+      "completion_rate": 0.9375,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 12,
+      "exact_rate_all": 0.75,
+      "exact_rate_completed": 0.8,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.0294921875,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "mean": 3.73163063040011,
+          "median": 3.8208955223880596,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "mean": 302.73333333333335,
+          "median": 268,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "mean": 131.51854871391728,
+          "median": 130.98461907750868,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "mean": 131.1392334191867,
+          "median": 130.77007945905825,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "mean": 100.4986454622337,
+          "median": 101.2714564500404,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.3351415122846907e-16,
+          "median": 1.361998462235387e-16,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.5030461239320685e-16,
+          "median": 1.5002367617590863e-16,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "mean": 17.15036661951472,
+          "median": 14.385770327342769,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.705750655391006,
+          "median": 3.7729244313505035,
+          "n": 15
+        },
+        "tvd_mean": {
+          "mean": 9.929544199448758e-17,
+          "median": 9.952763615674321e-17,
+          "n": 15
+        }
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "nontermination_count": 1,
+      "precision_margin": 10,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 15,
+      "completion_rate": 0.9375,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 12,
+      "exact_rate_all": 0.75,
+      "exact_rate_completed": 0.8,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.0294921875,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "mean": 3.73163063040011,
+          "median": 3.8208955223880596,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "mean": 302.73333333333335,
+          "median": 268,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "mean": 131.3678787388542,
+          "median": 130.6419686183081,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "mean": 131.31022887195311,
+          "median": 130.4740909999066,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "mean": 100.4986454622337,
+          "median": 101.2714564500404,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.3351415122846907e-16,
+          "median": 1.361998462235387e-16,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.5030461239320685e-16,
+          "median": 1.5002367617590863e-16,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "mean": 17.15036661951472,
+          "median": 14.385770327342769,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.705750655391006,
+          "median": 3.7729244313505035,
+          "n": 15
+        },
+        "tvd_mean": {
+          "mean": 9.929544199448758e-17,
+          "median": 9.952763615674321e-17,
+          "n": 15
+        }
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "nontermination_count": 1,
+      "precision_margin": 20,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 15,
+      "completion_rate": 0.9375,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 12,
+      "exact_rate_all": 0.75,
+      "exact_rate_completed": 0.8,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.0294921875,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "mean": 3.73163063040011,
+          "median": 3.8208955223880596,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "mean": 302.73333333333335,
+          "median": 268,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "mean": 131.4018617363573,
+          "median": 131.11031429849152,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "mean": 131.544019404852,
+          "median": 130.952656766582,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "mean": 100.4986454622337,
+          "median": 101.2714564500404,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.3351415122846907e-16,
+          "median": 1.361998462235387e-16,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.5030461239320685e-16,
+          "median": 1.5002367617590863e-16,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "mean": 17.15036661951472,
+          "median": 14.385770327342769,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.705750655391006,
+          "median": 3.7729244313505035,
+          "n": 15
+        },
+        "tvd_mean": {
+          "mean": 9.929544199448758e-17,
+          "median": 9.952763615674321e-17,
+          "n": 15
+        }
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "nontermination_count": 1,
+      "precision_margin": 40,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    },
+    {
+      "completed_count": 15,
+      "completion_rate": 0.9375,
+      "encoder_precision_failure_count": 0,
+      "exact_count": 12,
+      "exact_rate_all": 0.75,
+      "exact_rate_completed": 0.8,
+      "hard_failure_count": 0,
+      "metrics": {
+        "ber": {
+          "mean": 0.0294921875,
+          "median": 0.0,
+          "n": 15
+        },
+        "bits_per_token": {
+          "mean": 3.73163063040011,
+          "median": 3.8208955223880596,
+          "n": 15
+        },
+        "carrier_tokens": {
+          "mean": 302.73333333333335,
+          "median": 268,
+          "n": 15
+        },
+        "decode_ms_per_token": {
+          "mean": 131.4203232120523,
+          "median": 130.82889541061533,
+          "n": 15
+        },
+        "encode_ms_per_token": {
+          "mean": 131.44665631522696,
+          "median": 130.82491591735513,
+          "n": 15
+        },
+        "entropy_utilization_percent": {
+          "mean": 100.4986454622337,
+          "median": 101.2714564500404,
+          "n": 15
+        },
+        "kl_ref_to_stego_mean_bits": {
+          "mean": 1.3351415122846907e-16,
+          "median": 1.361998462235387e-16,
+          "n": 15
+        },
+        "kl_stego_to_ref_mean_bits": {
+          "mean": 1.5030461239320685e-16,
+          "median": 1.5002367617590863e-16,
+          "n": 15
+        },
+        "ppl_raw_lm": {
+          "mean": 17.15036661951472,
+          "median": 14.385770327342769,
+          "n": 15
+        },
+        "reference_entropy_mean_bits": {
+          "mean": 3.705750655391006,
+          "median": 3.7729244313505035,
+          "n": 15
+        },
+        "tvd_mean": {
+          "mean": 9.929544199448758e-17,
+          "median": 9.952763615674321e-17,
+          "n": 15
+        }
+      },
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "nontermination_count": 1,
+      "precision_margin": 60,
+      "run_count": 16,
+      "soft_failure_count": 3,
+      "token_mismatch_count": 3
+    }
+  ],
+  "inference_repeated": false,
+  "limitations": [
+    "Metrics conditional on successful completion; paired deltas on jointly completed runs.",
+    "No partial token sequences available for encoder failures.",
+    "Analytic Q independent of margin; KL/TVD do not measure actual Decimal rounding.",
+    "Timing is observational, not a randomized timing experiment.",
+    "No inference, direct-token decoding, or step-level metric recomputation."
+  ],
+  "overall": {
+    "completed_count": 152,
+    "completion_rate": 0.95,
+    "encoder_precision_failure_count": 3,
+    "exact_count": 123,
+    "exact_rate_all": 0.76875,
+    "exact_rate_completed": 0.8092105263157895,
+    "hard_failure_count": 0,
+    "metrics": {
+      "ber": {
+        "mean": 0.04005191200657895,
+        "median": 0.0,
+        "n": 152
+      },
+      "bits_per_token": {
+        "mean": 3.7964582606155264,
+        "median": 3.8208955223880596,
+        "n": 152
+      },
+      "carrier_tokens": {
+        "mean": 285.3486842105263,
+        "median": 268.0,
+        "n": 152
+      },
+      "decode_ms_per_token": {
+        "mean": 121.081608786817,
+        "median": 113.11050519178761,
+        "n": 152
+      },
+      "encode_ms_per_token": {
+        "mean": 121.14636764018688,
+        "median": 113.14950926933588,
+        "n": 152
+      },
+      "entropy_utilization_percent": {
+        "mean": 99.75783991119191,
+        "median": 99.94613414462627,
+        "n": 152
+      },
+      "kl_ref_to_stego_mean_bits": {
+        "mean": 1.2562408736852826e-16,
+        "median": 1.2676723579986595e-16,
+        "n": 152
+      },
+      "kl_stego_to_ref_mean_bits": {
+        "mean": 1.449970540205283e-16,
+        "median": 1.4401406053207241e-16,
+        "n": 152
+      },
+      "ppl_raw_lm": {
+        "mean": 16.183635814418793,
+        "median": 14.385770327342769,
+        "n": 152
+      },
+      "reference_entropy_mean_bits": {
+        "mean": 3.8033305099561634,
+        "median": 3.811543098610959,
+        "n": 152
+      },
+      "tvd_mean": {
+        "mean": 9.448045732931313e-17,
+        "median": 9.374228248891465e-17,
+        "n": 152
+      }
+    },
+    "nontermination_count": 5,
+    "run_count": 160,
+    "soft_failure_count": 29,
+    "token_mismatch_count": 29
+  },
+  "plan_sha256": "537a5b1d46ed23a2b18d1fcec0d91f2dae622e0fa7dc9ca225821dbe6825ca47",
+  "role": "validation_only_diagnostic",
+  "schema_version": "stage7.rrc_precision_margin_analysis.v1",
+  "source_file_count": 632,
+  "source_inventory": {
+    "022795d88bfe5e86/config.json": "022795d88bfe5e86c34365d991f22b48f134a090eb1cd796892eb261380ffe38",
+    "022795d88bfe5e86/margin_outcome.json": "e3ae6cac9697fdea85b9e1856089d6a014a7367037c11712988d20bedeb71c65",
+    "022795d88bfe5e86/result.json": "b52c37aab93c9d3a9fb1043bb427eca8d1a276fbee7c9cd66c8b09d8616a4d19",
+    "022795d88bfe5e86/token_ids.json": "767f043adcb790355275125e11e03770a5094659505da64c964f93f839bb1785",
+    "02a7a914c8700bae/config.json": "02a7a914c8700bae17dbbd1e38fae3465f80d53f729e5888c5a170604a899b61",
+    "02a7a914c8700bae/margin_outcome.json": "dd6af4a84d481b2ea0f05c8319a93010eafc93973a87946866ebc97038d084a8",
+    "02a7a914c8700bae/result.json": "17aa1f0a380645ac864acab763b01cca395e93fc570c51d8892bdf3d457005be",
+    "02a7a914c8700bae/token_ids.json": "a1202801e678ba1ce73db97b6f919ace201aee57a444951b3ab1aecdef192f20",
+    "03f3ff7960c239e2/config.json": "03f3ff7960c239e20854272442c408a9dc56c2cbdb34e9cb41d9f078734f8403",
+    "03f3ff7960c239e2/margin_outcome.json": "59199ecd87a153a5399cc16ece0d5e346e72f1a3914640b052bf941d6bd9cfdc",
+    "03f3ff7960c239e2/result.json": "5ae20e19a0a8c03fc223222ce33e844f845f7e93b21492395a57ca67bd019d7e",
+    "03f3ff7960c239e2/token_ids.json": "c56e0694331aed17221e57140d088657b5da988a4d38ccc466eb5ffc2634668a",
+    "03f5eb20b7c0d427/config.json": "03f5eb20b7c0d427a1404fe0af39d8c36df12ccaf3c7fd8e2058391114964425",
+    "03f5eb20b7c0d427/margin_outcome.json": "c4eb94ae85edfa4dcfe3e69548f4c3f0ffc1f807efd9bd9e6be0ea8b3995b3b5",
+    "03f5eb20b7c0d427/result.json": "e45bd56339a4c89fe92b593dd6dde34fc296a04a15f30db460be354652883efc",
+    "03f5eb20b7c0d427/token_ids.json": "cee1677de862da3828b4d8f9d6c78a5e0d4bf61209aa1783e734967769db03fd",
+    "071d99bc11932037/config.json": "071d99bc1193203786fe01569ce82fe95481c21fb9fd6093281f25702a59ebec",
+    "071d99bc11932037/margin_outcome.json": "06df7270e2e8951a74569397eb6ff018ba6e4771c78d6c0a7682ab9fb685f546",
+    "071d99bc11932037/result.json": "ddf1f711ae4ed0b79ccf21c1795a2b4fbefc0555b12ad4c8a3f6af7180cbef63",
+    "071d99bc11932037/token_ids.json": "67f8ac7850ce7ee4aeaa6d21163233e2e75be4eaee333e31b1b3cb0693445021",
+    "0909b83e1581fff5/config.json": "0909b83e1581fff5f7894baefc7f2d447ac6ef30e0d9e2184ec4f826c1dd4050",
+    "0909b83e1581fff5/margin_outcome.json": "724445478b2c884b0f242fe96b0cc842e91cd3a5a6b09ca3a2b9b8f267f12436",
+    "0909b83e1581fff5/result.json": "5fa3a80e3b219e36fc8adc01c131a159e26f2890b029a9b7ceb67f0187beecca",
+    "0909b83e1581fff5/token_ids.json": "767f043adcb790355275125e11e03770a5094659505da64c964f93f839bb1785",
+    "09447f62a5f02231/config.json": "09447f62a5f0223151184f93b182597c4eb6448ec734a96893b0d20b5771b83c",
+    "09447f62a5f02231/margin_outcome.json": "06c88bc5215c5136b2b36978ea7c0491f4834d38be25f5fbd66f335f1f697f63",
+    "09447f62a5f02231/result.json": "c5fb5c0ff8dd5ee38347b4eae213e70b449cd906780683f30f3a6259573dbbe6",
+    "09447f62a5f02231/token_ids.json": "9565d00282cbf999544a0ef73a4edb297f38da33708f3a92eb2a2c09a539677f",
+    "0986152afd4b7612/config.json": "0986152afd4b76129b0e6373678005a83b22d961c17fc1e304ba0ef1474af44e",
+    "0986152afd4b7612/margin_outcome.json": "501aa07283432ac5a0344173926e20765ce588f4830e68b6c67014bae65ff1ed",
+    "0986152afd4b7612/result.json": "d9f78d870cb7f569e36443008d1ac0c31ec95c6988179087af2a1e8cab6187f5",
+    "0986152afd4b7612/token_ids.json": "94925afb928d0ba0224b02d226d0c99fe644a6bd98c8696cbd244e450b28c321",
+    "0b0e22af25613edb/config.json": "0b0e22af25613edbb404140f0003db7d5d327fe39971d4dfb3d40a57ef902b79",
+    "0b0e22af25613edb/margin_outcome.json": "222dbe6b69b423447df2081b6ba615d20e5cb81185e0e692c24fadb6fca2d1b2",
+    "0b0e22af25613edb/result.json": "370f4d541ab51f50e0e8f8194f0c6b3d7253285a246aa1a6853632c72708a64e",
+    "0bd1bd1f242ac7a1/config.json": "0bd1bd1f242ac7a1c49cc522e0fe301b0797496e9d5b854e5dab430f88fc24f9",
+    "0bd1bd1f242ac7a1/margin_outcome.json": "cbd87a452aad6c835a62652d7339139979fa069d13b940afecc93e3c4296a0a3",
+    "0bd1bd1f242ac7a1/result.json": "f291d7709646460caf41179672b14354f6e409ba690b5840a6e8146365b0ed04",
+    "0bd1bd1f242ac7a1/token_ids.json": "0b4d27c227189b2d88209605f04f30a4d88e490bda98d26f93192bfe50aef9ea",
+    "0d6461d19cd1cce3/config.json": "0d6461d19cd1cce3bbefca88139add3b37c94373fd6a40aee1a052f4c22c49b4",
+    "0d6461d19cd1cce3/margin_outcome.json": "661178eb614f012feec2f1d9c3c937dcada0e56bc18aa957db6abf68478caef8",
+    "0d6461d19cd1cce3/result.json": "57383f9909699c47082512cb7a46d3d7943d9dba40e2e1474c56b93de7635fab",
+    "0d6461d19cd1cce3/token_ids.json": "a1202801e678ba1ce73db97b6f919ace201aee57a444951b3ab1aecdef192f20",
+    "0d71ac78ad666115/config.json": "0d71ac78ad6661152d4dcd062b6140e80b831f99a5337a240461bb5a51fae278",
+    "0d71ac78ad666115/margin_outcome.json": "02712471a60ea2a805b497e0244897ce1c65f7529b1a5adf9884df3d11ca6873",
+    "0d71ac78ad666115/result.json": "f4d63a92425b88dcbfa3cf4fc0d3cdce2f802a27813081a4924c827f03f333fa",
+    "0d71ac78ad666115/token_ids.json": "97fdf8645cbed3633841b1f277ee53f67b633e3fe450533d7362471aa59d3e01",
+    "0f0ac448a183022b/config.json": "0f0ac448a183022bc693d127e78aac2e6155d2b6fc9d4fa50648e6244de30a20",
+    "0f0ac448a183022b/margin_outcome.json": "2dfbc857df95e90cec6ef9fcf4724898a619227cd0f40109dfa1b28f066879a9",
+    "0f0ac448a183022b/result.json": "1a077a718a82c6a5365827a4a708df86a3e82533ebd1962bba653e9c335a18d0",
+    "0f0ac448a183022b/token_ids.json": "a1202801e678ba1ce73db97b6f919ace201aee57a444951b3ab1aecdef192f20",
+    "0f50f52fe0a98786/config.json": "0f50f52fe0a987862f0ff53a5863beede6e79d46152d11288771442fb32841a5",
+    "0f50f52fe0a98786/margin_outcome.json": "adce9d96a662d63fc87d2fa5cbb83eddc02148c074abe0c275ff20bf4f1943e9",
+    "0f50f52fe0a98786/result.json": "96b035c07f861462fe2f0bcd93e3f6c614c59a014acea623d78f4a54026f5fda",
+    "116c426e3091db7e/config.json": "116c426e3091db7e31a699a61ea9e9c702a0b630acc40e904c1129b1b6feb751",
+    "116c426e3091db7e/margin_outcome.json": "18ec4e9952920d5d60e1bac248d37b871e0f2338b7d94bb1e38a939ebaca28be",
+    "116c426e3091db7e/result.json": "35565b95cd3249d7413f9f9c14fa64dba103250fdcb1b43e2c23dbb93581ada7",
+    "116c426e3091db7e/token_ids.json": "dd22e76882b1abf30cbd1c685c395e98a6c4f4738310d7ddba4c81e0cbaa77c8",
+    "1282af572529f7ad/config.json": "1282af572529f7ad3bd946cda086974f11dfcfacd07eb7516fba42fe1b7549c3",
+    "1282af572529f7ad/margin_outcome.json": "aaba43b813a7c78fe0f3431433cf983c6bedd48b42421969ba0b98c58599b7ae",
+    "1282af572529f7ad/result.json": "90cedba1fa330c1f3bbe3905cb437dfeea5beb6b098c84b93b8a45981851a339",
+    "13aaebbdad198b31/config.json": "13aaebbdad198b31e3e364364b0e4f22e56a22c4537bd2bc085ca3c57d9c9834",
+    "13aaebbdad198b31/margin_outcome.json": "22c30416c847e8bda0380ea2be971ff22f455f4c7441d82bd20c3e525439bd5e",
+    "13aaebbdad198b31/result.json": "ecfc50fd78fc9ca8b45512af5b6bc05eb9c0d3f55b6f7009c58bfd3893358bee",
+    "13aaebbdad198b31/token_ids.json": "2686c3e931aa7470819d1a35a02b1c15cf3094ee07a8acebd87714688aee4aec",
+    "15a31a90f4d72f35/config.json": "15a31a90f4d72f35f325421ba2cc50f72c7e9d26a29614bd03c5c8a7a268fb2a",
+    "15a31a90f4d72f35/margin_outcome.json": "5dc8da12ed58901709c3bf197348b91b67aa784556783aecdf444b4a40d83f08",
+    "15a31a90f4d72f35/result.json": "e7dac62b9a19e3aa4bab8138c613d5c0e41b924b38ed2b04aa163c16262f4c29",
+    "15a31a90f4d72f35/token_ids.json": "f8b091c41601656300b63af05d5c2ea0cb09510dc2a40ca60ec8c5b751398e4e",
+    "15a41db769dea03f/config.json": "15a41db769dea03f2770b176efdfe3bdf18ce44a7b1d301393d1357c07f7f9a1",
+    "15a41db769dea03f/margin_outcome.json": "a632ddddfc4adf645df285f934d9c13ae57afcda7df679638f77098563b1c25f",
+    "15a41db769dea03f/result.json": "898ce82ad8e9534f07dcd0a7070a3730a287451278b7fcbf54bd940fabeaec57",
+    "15a41db769dea03f/token_ids.json": "e8891047d9b51248434ae249ebcc7f9eb104642012b53192d311975bccc6c825",
+    "19883f03896a2fd9/config.json": "19883f03896a2fd97b3f5c1ec2dca79b4a21f62a33f385d25bb9a7f55201859a",
+    "19883f03896a2fd9/margin_outcome.json": "92328c47e298c9964ac6d4b0e2df127b5a6a7567c6270142ba68c0929bb6b168",
+    "19883f03896a2fd9/result.json": "6a05541eb145efc5131cf966e8924a395c46d1dc7f61251d607452928da149eb",
+    "19883f03896a2fd9/token_ids.json": "fe8e23a094aefd9b0434024f9893968c2ee8e9010c5b84dcfb4cc811d7477a05",
+    "1a6304a9d183250b/config.json": "1a6304a9d183250ba9317a6490557861d264b170f3fdb81a687062e071020303",
+    "1a6304a9d183250b/margin_outcome.json": "d30e485fcc8354cb76ab7183fec08e92f83059daf0d5516aade723d72a5ea3c6",
+    "1a6304a9d183250b/result.json": "775650bfffb8c9084ea05c05b6460a85c343758e9a05b5965a5e3db7355f79e2",
+    "1a6304a9d183250b/token_ids.json": "97fdf8645cbed3633841b1f277ee53f67b633e3fe450533d7362471aa59d3e01",
+    "1ab873d34860af4b/config.json": "1ab873d34860af4be8704ba8f09ff44ad75bd1d80cf06b9ce93492fa597391d5",
+    "1ab873d34860af4b/margin_outcome.json": "b68f2204fc745468c444845dcfaa22f944475a036af114cf3c93541d3c9e7f37",
+    "1ab873d34860af4b/result.json": "15860298a1fb601fe48c56dd915837ab33404b3e94b1c00e78a053df5ae107a6",
+    "1ab873d34860af4b/token_ids.json": "f797b6dba3612d4471ed7002d49f261c557c7dda79527952f13e318526139d72",
+    "20f4ed5506d3b21a/config.json": "20f4ed5506d3b21a28acd45e56e6f9cb4157fea3accb983006e3e973ef72259a",
+    "20f4ed5506d3b21a/margin_outcome.json": "95774247c47d6972113cb445ae1616d1cb1778b8250904ae0f0cfc01688101cc",
+    "20f4ed5506d3b21a/result.json": "8c18ea7c3fa3fd9bb27142c2317828e81fb7ffcef7620f88b22e52f0d55a4771",
+    "229324b8f9b2e9c6/config.json": "229324b8f9b2e9c602344112971d5bb3bb3182785af6d73e01ea52f3f9cbb9a8",
+    "229324b8f9b2e9c6/margin_outcome.json": "9d658ffb52037248d5d1df0bb8a6eb5e171c175ff363e92afb85294548a4f5c4",
+    "229324b8f9b2e9c6/result.json": "d49501b755edeb06c6419a34a6a498f5ab7f5c99cdc56c3d4bbdcb0c481c34d3",
+    "229324b8f9b2e9c6/token_ids.json": "cee1677de862da3828b4d8f9d6c78a5e0d4bf61209aa1783e734967769db03fd",
+    "238c30529af99b9a/config.json": "238c30529af99b9aeff91dd9c7cf69c6e7b2a3a5c73e7243889f29b73d5f0fe1",
+    "238c30529af99b9a/margin_outcome.json": "cbb1ba813b251794737ddf504fe9f4b5bcbe285cb2808fc605f2c56ca4ad4f2c",
+    "238c30529af99b9a/result.json": "2afcc1f176dd55a9f53bab0dda270ec67b49c28a54a1436553d84a9cefb8c1fe",
+    "238c30529af99b9a/token_ids.json": "b94b43016a0476829a83cf6a062632f9d846352ce5eb6425001418c77088f9ad",
+    "26f6f2a6ece03a46/config.json": "26f6f2a6ece03a4638e8410420c231246e4be7c71feefa8153ebcd437c5d0175",
+    "26f6f2a6ece03a46/margin_outcome.json": "efd454e0cc8c9859182fd10cf9201bafe79b0e7f6e7944b13e2c698fd14a43e2",
+    "26f6f2a6ece03a46/result.json": "1f8fc46b85a887c143da83b838a15d4b0ed8d3056990e1ab215d7489f8fb08c5",
+    "26f6f2a6ece03a46/token_ids.json": "767f043adcb790355275125e11e03770a5094659505da64c964f93f839bb1785",
+    "297499a8b8a21791/config.json": "297499a8b8a217914db0d9f6f2c67f8876f548826cf8b567723190ad241bf29d",
+    "297499a8b8a21791/margin_outcome.json": "46fcf5930b44df4a2d37ed88a7b91243d5362a8b4165c8ab0fac3b58b4f83eed",
+    "297499a8b8a21791/result.json": "a8a574ebdf15d0be4302b201fd7f0fa342e3d82129ed822196c21d1f1fb2925d",
+    "297499a8b8a21791/token_ids.json": "c56e0694331aed17221e57140d088657b5da988a4d38ccc466eb5ffc2634668a",
+    "29b0934eb6e2b540/config.json": "29b0934eb6e2b540827da5186644161be210f50e36fa141238d295409b6562a3",
+    "29b0934eb6e2b540/margin_outcome.json": "348b4c070bcdbd8feddf0b1c86d78c87331b2c18d98af63a7e328666e65b4e70",
+    "29b0934eb6e2b540/result.json": "99cb3c64e983c78e81a3a093d881fc10d84359a4cbb4edf6037e5b54183d87bf",
+    "29b0934eb6e2b540/token_ids.json": "3a95ec29d1cc51883dfc87b8a5fa0214d436de24eb1b6b987beb5bb1bac2d765",
+    "2aa184e6afb68c70/config.json": "2aa184e6afb68c70e7690869167959ee5b03f1c4d619bf29f9f13caccd9c1876",
+    "2aa184e6afb68c70/margin_outcome.json": "59ffe622abe6999e2ebf392d7373f8b2475467f6aa39e3f098a35d5725d5105e",
+    "2aa184e6afb68c70/result.json": "63e0d5a7c38f33fbfdb62e2a602407acec9e85c7a0fdd51e443b7f7e0de4d5fe",
+    "2aa184e6afb68c70/token_ids.json": "c721bad6c4bf2b8de0491218b7a7fd345ef81126a59abc3c0d020463c248a918",
+    "2ef96b39676cdf08/config.json": "2ef96b39676cdf088a9711a1ff8a243b823e4332ffa768d588aa8cce86e8a233",
+    "2ef96b39676cdf08/margin_outcome.json": "caca11492e4e29f4e331002bc5e6f0cd569da75b59f5df903ce86c0a931514e1",
+    "2ef96b39676cdf08/result.json": "861ffa25a9cbe6deb1c0a0040a25cf4b0f77a07e099c7df1c5ec140f915190bf",
+    "2ef96b39676cdf08/token_ids.json": "3a95ec29d1cc51883dfc87b8a5fa0214d436de24eb1b6b987beb5bb1bac2d765",
+    "2ffe97db5c3ff90a/config.json": "2ffe97db5c3ff90aecd91422d1beb267b57f541dee86fb74829db28a07cfdcf8",
+    "2ffe97db5c3ff90a/margin_outcome.json": "f8e7955ced1a9d41634a367280246b1290c090db0b508f3406a7d2a61cde7d4e",
+    "2ffe97db5c3ff90a/result.json": "d4d167e5505cd5ea9d72349531f25fab772fb2e719e1433dd0b4039ac6d802af",
+    "2ffe97db5c3ff90a/token_ids.json": "dd22e76882b1abf30cbd1c685c395e98a6c4f4738310d7ddba4c81e0cbaa77c8",
+    "304b56ad9ed880ac/config.json": "304b56ad9ed880ac0a6f0eb600027f7cb71c3b3d8eece4281bec2392055e7674",
+    "304b56ad9ed880ac/margin_outcome.json": "e72a1b7670d149afa1d55c8079454eea76407bb648a920b1e5e3a9fcbce1330b",
+    "304b56ad9ed880ac/result.json": "14ffb3b06f191c179edd153bb2ff0d82278fb2bcb6ad23d2ac7236cd17070da6",
+    "304b56ad9ed880ac/token_ids.json": "e8891047d9b51248434ae249ebcc7f9eb104642012b53192d311975bccc6c825",
+    "31e9308803cdcbe8/config.json": "31e9308803cdcbe85063eee37bb51cab7750567425670382dd9674e3c6fb7ff6",
+    "31e9308803cdcbe8/margin_outcome.json": "2a1b7208c4ab5a419dd1cefbe5965f9962cd956a5cd765b90b5384c17242bbf9",
+    "31e9308803cdcbe8/result.json": "8573c6c6fd4b89740883e0aa9af103f4372b5db81b29605602868aae872a5d05",
+    "31e9308803cdcbe8/token_ids.json": "0b4d27c227189b2d88209605f04f30a4d88e490bda98d26f93192bfe50aef9ea",
+    "32a51736cb6cefe9/config.json": "32a51736cb6cefe94011386c306a0e815c535304a4275072b4e4f65210c7433b",
+    "32a51736cb6cefe9/margin_outcome.json": "4267021d1159bc0e52ea5f53748513c85f58efee6c3c00824fa098a17b3bacc5",
+    "32a51736cb6cefe9/result.json": "6e46e39b219598434ca748a1c7f2bbb6e22a19510e79b1e0d29d295469bae974",
+    "32a51736cb6cefe9/token_ids.json": "551407beea563fd0c21ff43f4c5d901cff0d767c1488f441d0a5cd7cc06e9daa",
+    "353ea9e2f1cdeeb4/config.json": "353ea9e2f1cdeeb4f90229c850595f0d230dba7956bbf6842bd9a2fcbcb8a16c",
+    "353ea9e2f1cdeeb4/margin_outcome.json": "9f73a16f25e77c7e6eaeeea35eda730a179938813cb16b3d10212753a25b8104",
+    "353ea9e2f1cdeeb4/result.json": "66cc50c92c389d7dd620f596e963470574999d40693da94993b2c3d23ae1aa15",
+    "353ea9e2f1cdeeb4/token_ids.json": "fdff35761732baefe1b655dfe11a06143f8ffc44c1dbaabeec68000fe02eab7a",
+    "354fdab36233f1f8/config.json": "354fdab36233f1f8f6d6701486b41e5b68aed437236dd214fdb651751fc7a3cd",
+    "354fdab36233f1f8/margin_outcome.json": "cc6281e4fecde4cc36c8ce7d5a9fe4725abb9dc34a9eb31f8cb36d36a603c65e",
+    "354fdab36233f1f8/result.json": "e2bc436d2726da1c2ec9257db8d2ff0829687c34b349e8f1de3ad31a70602e5e",
+    "354fdab36233f1f8/token_ids.json": "169c58913bf267532f6962462ab2092036f1890b78069fef6138e94b2d48ee4b",
+    "3751f7fc3dab8e6e/config.json": "3751f7fc3dab8e6e78d1054455d3d88f170599ff5682421f7fedd6c240d4d3d1",
+    "3751f7fc3dab8e6e/margin_outcome.json": "a78b37a9791011b799e2800c871c179bd245323d8e9c3a1fb2098ef2dd298889",
+    "3751f7fc3dab8e6e/result.json": "9816ab3ae11bbe05c747acdee337e7a07414ca8237fdb376352babade5fdaa52",
+    "3751f7fc3dab8e6e/token_ids.json": "dd22e76882b1abf30cbd1c685c395e98a6c4f4738310d7ddba4c81e0cbaa77c8",
+    "3831b3e0d07e6fc1/config.json": "3831b3e0d07e6fc1a9c288a9bcb293a29d3697967830fc44c4105275d99b5e65",
+    "3831b3e0d07e6fc1/margin_outcome.json": "decca60b87833561186071682875fa78bc72211028bb92d16836de21108171aa",
+    "3831b3e0d07e6fc1/result.json": "3bf6b4b835a602aa1b47af1d4386f5d2309bea349c9d86162a51f2cb2e616f82",
+    "3831b3e0d07e6fc1/token_ids.json": "0a397b8c935c1dd4bca569674b8e36402ece30f71281041e076418d2ce9ffc5d",
+    "383a9dd16cec0d43/config.json": "383a9dd16cec0d43312d34b769f6324e000cf5e4a2bc405a1a77b44280dd1e36",
+    "383a9dd16cec0d43/margin_outcome.json": "86b4fe523b2071bb70d8465caed9df7cd36b27308954e9be7f69e7c187436f49",
+    "383a9dd16cec0d43/result.json": "bab13cc8078e257cc0928edbaefbee1fcd7d2b48093df80359704f1e68043d3c",
+    "383a9dd16cec0d43/token_ids.json": "c721bad6c4bf2b8de0491218b7a7fd345ef81126a59abc3c0d020463c248a918",
+    "3a9748d417ae2a2e/config.json": "3a9748d417ae2a2ef21dadee0b7494c6760b7c4ca69ecb8759bffd5b98be7d71",
+    "3a9748d417ae2a2e/margin_outcome.json": "0dcad0a557fddfcf4a9413fef4a572dd9bef6c10d85d69ea69eec28b884bd832",
+    "3a9748d417ae2a2e/result.json": "7a52a09632d79ae9be7b865b4462e5df5adb6b50f1bc32931bc756c09f90230d",
+    "3a9748d417ae2a2e/token_ids.json": "e8891047d9b51248434ae249ebcc7f9eb104642012b53192d311975bccc6c825",
+    "3b1453eaf988338a/config.json": "3b1453eaf988338a3c612ec538f81bd4bc4085ecacc0fec74a6a1e7060c200bf",
+    "3b1453eaf988338a/margin_outcome.json": "794cbd84a5961e6e3670cf21b94b7c733aee3cfae67fbbb131d60decb0a362c9",
+    "3b1453eaf988338a/result.json": "1fd4f2e39b05930f2775db744301dbfbf94dc4c02134a57c7aab8fbecb7202e7",
+    "3b1453eaf988338a/token_ids.json": "0b4d27c227189b2d88209605f04f30a4d88e490bda98d26f93192bfe50aef9ea",
+    "3b574d896b55293b/config.json": "3b574d896b55293b20bd11d6e9519e63a471236846686b728df6597dd594f78f",
+    "3b574d896b55293b/margin_outcome.json": "fc7dbdf0475a2520867eeaab65158beca53b18f671eb789cc73307bd1d6239ef",
+    "3b574d896b55293b/result.json": "8498341a1eccd5a6bdb1894e32b216cbec9474e970b54c3122a19d39456499ae",
+    "3b574d896b55293b/token_ids.json": "af7b24206b13ff68d6d39a3560c0276fb88f1e5b5246b57fba1dc3f3fae74cb8",
+    "3c57d7c983e60749/config.json": "3c57d7c983e607490889821da0221700891def220037a78d53ebc8f0b7d7898a",
+    "3c57d7c983e60749/margin_outcome.json": "9310f079514bca5cba7e35354bc00339dc22e929591244f75c1def4c6a7f5faf",
+    "3c57d7c983e60749/result.json": "a64db67c4161f17d58a241fd95f3f358bc327c7aba6dcdf6a16a2d6d82e8835d",
+    "3c57d7c983e60749/token_ids.json": "2286ecd911643165aab6272e54d37557d19fe55cb85fff329643aa6761424d94",
+    "3cd2ddb565c681f3/config.json": "3cd2ddb565c681f399ee718c99a2f7ad90cdc69a7b304371b459b7e470cc0ee5",
+    "3cd2ddb565c681f3/margin_outcome.json": "34186241f0126fc4c2669b741170bc3a1f3873ddf0ed4c4fdadf76242fca8283",
+    "3cd2ddb565c681f3/result.json": "e6ddd30acd9dd0b5947f3aa9cfd4959e050c7ed05153b0a122c7391d81e27450",
+    "3cd2ddb565c681f3/token_ids.json": "74f298eca78aae87fbb45ab3f37d4497168b9e126b2c9261f8cebf409ea530be",
+    "3d3864906ae16d14/config.json": "3d3864906ae16d14578bd284e73f287124ab025ab1f203e756274fb292295318",
+    "3d3864906ae16d14/margin_outcome.json": "a293273ace1c45d51aa61c4a246d9bdcbfa825cf9023e25801a80992e971b986",
+    "3d3864906ae16d14/result.json": "c6dd388ad5c8b8582bfac69aba9d14bdf27f12c0ffc2f836adc3fff1c7af7144",
+    "3d3864906ae16d14/token_ids.json": "d6033e93edff4f7e47164c48f45906770ffb8b91e9b35361561f52717590b51d",
+    "3fa0ac4be999c790/config.json": "3fa0ac4be999c79093bb573c6bfac2b49419b4580256f580c0657354c1bd82b6",
+    "3fa0ac4be999c790/margin_outcome.json": "4c350775643d591e7a0ae7a0baa11404fad452c0ad66a6f2973367766c3ca356",
+    "3fa0ac4be999c790/result.json": "f652a588ed67e090e182ac22175dcbe8f7bd48f0edf624ce042569cffd2946dd",
+    "3fa0ac4be999c790/token_ids.json": "a1202801e678ba1ce73db97b6f919ace201aee57a444951b3ab1aecdef192f20",
+    "401e267a76a737da/config.json": "401e267a76a737da48dce72e8400fad66773832b31532c0f03f8afb76a008741",
+    "401e267a76a737da/margin_outcome.json": "de6e65c804ca364e723cbd9338132905137c25a9d9672c8a0842375abe9050a3",
+    "401e267a76a737da/result.json": "9fc6ddef7ca2f26ee6211d78d7c287458b963c5180ddd81c616043d3b0ef79d6",
+    "401e267a76a737da/token_ids.json": "74f298eca78aae87fbb45ab3f37d4497168b9e126b2c9261f8cebf409ea530be",
+    "417704a984f0a552/config.json": "417704a984f0a552228b08363a6f7ecc3e7a0e3c64f2eea4196d6e81e669df91",
+    "417704a984f0a552/margin_outcome.json": "a79f44acc296bd5a94d36470705e7664b83f6c4dfa116cb4ac03712b074ba0f4",
+    "417704a984f0a552/result.json": "46f4dd761f8fcd3a2ad61300d40e233963ea39de96f63bc914b6a64dbce15427",
+    "417704a984f0a552/token_ids.json": "9565d00282cbf999544a0ef73a4edb297f38da33708f3a92eb2a2c09a539677f",
+    "418418c97e5f3086/config.json": "418418c97e5f3086fadff0c7f2dcf77e2414adce33ee78f2ac9e5add13ba3344",
+    "418418c97e5f3086/margin_outcome.json": "552583b238f709afafc2caa68cc168203a3ec46ae9645635b34d16849a2764af",
+    "418418c97e5f3086/result.json": "e69dc53498f5a165f62a86e732541200e1f8524bdce51429944e40758878fa1b",
+    "418418c97e5f3086/token_ids.json": "3a95ec29d1cc51883dfc87b8a5fa0214d436de24eb1b6b987beb5bb1bac2d765",
+    "41e4e13261d39a87/config.json": "41e4e13261d39a876d5125257b74feb383c12eca2c646c0c81cfc1b18a582258",
+    "41e4e13261d39a87/margin_outcome.json": "b670619a3846e836553bedbcbd6bf05cfc561d1699ad1f8d50e280cf0a4f375c",
+    "41e4e13261d39a87/result.json": "2e49508074ef268b7b61580b3edad36a80bfb44b3503a9945ad9b2b30f3f7613",
+    "41e4e13261d39a87/token_ids.json": "767f043adcb790355275125e11e03770a5094659505da64c964f93f839bb1785",
+    "4267471235ccfd06/config.json": "4267471235ccfd064ac2d9731dc0e0b1b5d0f2cce7d192b80d710e3acb461623",
+    "4267471235ccfd06/margin_outcome.json": "6bebb16f5f42f258d9bc4767ddb49447d8193f9a217eeab2face1e02e92db8ff",
+    "4267471235ccfd06/result.json": "3e6baf0e6f5ca41c49c0bfca43bf34e7dc7013bba04b27d7aaf5a96cd6af600a",
+    "4267471235ccfd06/token_ids.json": "07a24be39dcc40517b040c84075c6f93a7c73c75bfad9f28cb089e87cb4e7eb0",
+    "43bccf5231861927/config.json": "43bccf5231861927df3a258ec28ff4b2db9a65214dbee6a89e2c46ec302a4536",
+    "43bccf5231861927/margin_outcome.json": "0c62e317a538da97041c1bb2107b33188e4a404a85cfe647ac278006bef60da0",
+    "43bccf5231861927/result.json": "d6b4acfd06202106cfcddaeef7626a44b81c5894e85e54904344eb57391725ca",
+    "43bccf5231861927/token_ids.json": "fdff35761732baefe1b655dfe11a06143f8ffc44c1dbaabeec68000fe02eab7a",
+    "43d366cfc60a38a6/config.json": "43d366cfc60a38a65ce6b4c423ab951a0881dc0e10bb5875c4961c76af8d5e89",
+    "43d366cfc60a38a6/margin_outcome.json": "cbf84d75247b698cd03afdce71ff03f8c286ad2cd930f305a65f058737d7280b",
+    "43d366cfc60a38a6/result.json": "422b966d431f9a300c2f32ed73b5dc8feaab5c23fc611238e542fb2d137786f1",
+    "43d366cfc60a38a6/token_ids.json": "9565d00282cbf999544a0ef73a4edb297f38da33708f3a92eb2a2c09a539677f",
+    "48d98a1e2b7fe417/config.json": "48d98a1e2b7fe41793ecd45109051a3813e5254bc6dcddbd3fdcac6b08e80c73",
+    "48d98a1e2b7fe417/margin_outcome.json": "a0123b6c7bafa3db332d09bcf5b8147acc0f1eb81a65a9310e59f554a3ef09eb",
+    "48d98a1e2b7fe417/result.json": "d31ced0c54533dbfd4a0e4d62294fa95d9b1bcd70e11ad8d8238de3352adfe69",
+    "48d98a1e2b7fe417/token_ids.json": "6954324f0cfb61ee36d84396dcab29b1ad4c48d71cd075abbf8c7d26e560168e",
+    "49b605276b991bb9/config.json": "49b605276b991bb9b85134527f43f979750c1e03d3ba61602e82e0c882c2689b",
+    "49b605276b991bb9/margin_outcome.json": "fe5a6f6bafb97aca582c0a9567009beac3f6a00d4973acd7b93806118422f6db",
+    "49b605276b991bb9/result.json": "b4e6641c3f3ba6601b54d64d15ff986061dfe07d34853e9250daa8451dc49997",
+    "49b605276b991bb9/token_ids.json": "78f24784962019aacad8aeb841df0ed90abd2aee2baa18c50b4122ecf113f477",
+    "49da0bb7a1b50c65/config.json": "49da0bb7a1b50c653e0cd038506d1f10121d58719d44e29c9987d0d294e437d7",
+    "49da0bb7a1b50c65/margin_outcome.json": "1f89f17f932babfd6d6a6bccec0c5b4f2ffb83972838008915be7a6037aa134d",
+    "49da0bb7a1b50c65/result.json": "cb7af33346380c150e6f2b4dfaa45494af6e69bb3a864d4972a0859791558875",
+    "49da0bb7a1b50c65/token_ids.json": "0b4d27c227189b2d88209605f04f30a4d88e490bda98d26f93192bfe50aef9ea",
+    "4bd6b60f0a77f9a7/config.json": "4bd6b60f0a77f9a785cc9cf57c56f70ea67b1e2d9d0a0962ed12103194410a69",
+    "4bd6b60f0a77f9a7/margin_outcome.json": "876b72a96d4be1e7421ef43c6d53b9afd73aa27597cd6a29b78a9b6e69fa9251",
+    "4bd6b60f0a77f9a7/result.json": "36822fd295d0ebabc1b31a7b6c2c2864429e30e1953f4f5c47ef1f3178964794",
+    "4bd6b60f0a77f9a7/token_ids.json": "5b5bda2fd1526712a06c090878e24eabb1d6b2c30252a9e92e615f48ce8e25ce",
+    "4f69db74eca71632/config.json": "4f69db74eca71632d58111f32b11bd8528b892729fb9d2ecf9a4af00a709879c",
+    "4f69db74eca71632/margin_outcome.json": "99e5c31528c4101b710f71445b63e85201905623dd7272de577f320a0e79d793",
+    "4f69db74eca71632/result.json": "7dd721440447bbbf06c2d3a5b7dd96ed0fa268fa90c137335dc544dbf80b4a0f",
+    "4f69db74eca71632/token_ids.json": "78f24784962019aacad8aeb841df0ed90abd2aee2baa18c50b4122ecf113f477",
+    "4f8f493fd8ce1542/config.json": "4f8f493fd8ce154236e87050415b3109ed43cdc6219771d1d0f1cacdc6f4b172",
+    "4f8f493fd8ce1542/margin_outcome.json": "77b5be147ceb49661c76834211bb7eab519a812c21abc976a29cc1e7305571c9",
+    "4f8f493fd8ce1542/result.json": "9ff7019480593579386b0e36b96cb5c1b9b76d6850a1dd33a9ad2527513fc479",
+    "4f8f493fd8ce1542/token_ids.json": "97fdf8645cbed3633841b1f277ee53f67b633e3fe450533d7362471aa59d3e01",
+    "520ba50e9f9f6af3/config.json": "520ba50e9f9f6af36b285e75c40b34f7b0f0bfb819f151e2f129c873eaf2ae7e",
+    "520ba50e9f9f6af3/margin_outcome.json": "e5446b2ac3429e5b142629697320f9681758ab650cdd8662cd25b3456b8bfeb4",
+    "520ba50e9f9f6af3/result.json": "dfb5d60d9bc3900a9745d6b45e4dfdc7f639f7fa1a1b407818b8aee8431fa5c6",
+    "52ad34dd551aa5bd/config.json": "52ad34dd551aa5bd3b57f906eb3b6829e4d5a56b3b630943d2dfd2d34e486002",
+    "52ad34dd551aa5bd/margin_outcome.json": "c88444eec9aa2ec330dad146af128644edf4d01cad5f28f4c4284ed4c7175a42",
+    "52ad34dd551aa5bd/result.json": "6dd91b534cea0f0763e7981fc60adb7b4e65f8c5cee287160b4efa731fc6be03",
+    "52ad34dd551aa5bd/token_ids.json": "74f298eca78aae87fbb45ab3f37d4497168b9e126b2c9261f8cebf409ea530be",
+    "534aa7631efe366c/config.json": "534aa7631efe366cb1739cf28bb01c570fdb14570ace44074614ba532c0069b4",
+    "534aa7631efe366c/margin_outcome.json": "7bcee974e19a3bdbca9a948d1ba4c33b0cf6d7be2ff867b39398983285e7b606",
+    "534aa7631efe366c/result.json": "db905abd121f03e227397f366c65b2c246729d9e44fc2141870ad4ceeefcc2f0",
+    "53a2ad1e85777d34/config.json": "53a2ad1e85777d34584cc172cfadfb239d6baccf593a0c62e14afe9f43425fe7",
+    "53a2ad1e85777d34/margin_outcome.json": "dd607f298c19a3f08cfcc249a651c9eaaa5cc31057c9e353173bd4e654c5047d",
+    "53a2ad1e85777d34/result.json": "71a495be99fd0f6340e90d19e7f4f2b7623581484e6d5fb456af018849cd9336",
+    "53a2ad1e85777d34/token_ids.json": "4cf4be3a97e01adbae533e9516d15525395410b6d4c8c8ab221d92e69e2b7a2b",
+    "545f0cb4a35bd638/config.json": "545f0cb4a35bd6386e53d77f9426cb6a305340cc93530afd4b6eb7a53771ecf4",
+    "545f0cb4a35bd638/margin_outcome.json": "95e148d5ec1adbb32b78e4eac77e6a8e7daff45cda98ee5c44cfeaafee4b2eec",
+    "545f0cb4a35bd638/result.json": "9153135d232b2226b07ed0b7b555ff87a8fe1dd9ccd34e645058dc9fa80f23f1",
+    "545f0cb4a35bd638/token_ids.json": "cee1677de862da3828b4d8f9d6c78a5e0d4bf61209aa1783e734967769db03fd",
+    "57148b9989e61733/config.json": "57148b9989e61733b7d9529cbd0734a0b92973bea99a6c303c5466cf68e6291c",
+    "57148b9989e61733/margin_outcome.json": "c4c96237d081db1f1aef173acd4a382f733e16812c9b038efc8e3df233b30456",
+    "57148b9989e61733/result.json": "711496781ba201e4d40283f095dedf668a013a713dee1ddb7392456ae49ca0b2",
+    "57148b9989e61733/token_ids.json": "753152d524c1275efb715cbb6a5640e0fe838595e35cd4fe29795ec614570ead",
+    "595528d5a644e462/config.json": "595528d5a644e462173675c1074bf5edf4f670a5608258789e2b698409199ed2",
+    "595528d5a644e462/margin_outcome.json": "1651077802314c7d0f37c813faa159f3bb5be2603f5921bc4a61838d98eb8ada",
+    "595528d5a644e462/result.json": "d6d9aeb17421524ecb090b73fea364382ce3a8f29255a01a95f1215dbb64cf8f",
+    "595528d5a644e462/token_ids.json": "78f24784962019aacad8aeb841df0ed90abd2aee2baa18c50b4122ecf113f477",
+    "5abd182632359703/config.json": "5abd182632359703f2f08aeddd861be85831dc35e22653a9bf24be99885c4a57",
+    "5abd182632359703/margin_outcome.json": "fd6427c05ad39956e1b7589f39fc077e3952a0ec0f9b645b7eb7291f202804f0",
+    "5abd182632359703/result.json": "350bb03f3ba09e4612eda7310b37381ad0b04309679f0b74fa967bebbc463338",
+    "5abd182632359703/token_ids.json": "e6aeffe1e6d8904aba1269c6ae5260f697b96ddde765d5a236bc7c3cdb7e24f3",
+    "5c180230889db41c/config.json": "5c180230889db41c81311bf2613b7cc73ba118e8db7dad32345be53bcb49c6db",
+    "5c180230889db41c/margin_outcome.json": "383e0bad2c939e54ce89da9ce1172f9ae7acdaa49864e504d8b4c729ffe96e53",
+    "5c180230889db41c/result.json": "4b0d18ec7a518f16ada9f1738a7368a2e678c8ce3d37c2a16f81989d281ef099",
+    "5c180230889db41c/token_ids.json": "8941271de802c2ff6f70b3b7bf9102a6b48dd38da1700368937d068f701b7af7",
+    "5cd23eda44fa2c74/config.json": "5cd23eda44fa2c74d253cdc4d962e7233d5280f2e118f363a03f32a5ac5fc60e",
+    "5cd23eda44fa2c74/margin_outcome.json": "b799ac50cec03975fceef2031a276bdb10be19a2f6808cce717c742262e97697",
+    "5cd23eda44fa2c74/result.json": "b71d699963835b136045611ddc6cd706f0e65e2ce8beaefaba1305b472332e02",
+    "5cd23eda44fa2c74/token_ids.json": "2773afea22bfb0cdc81fdaf094796112cd23eb72ed22843f90116d23a707636e",
+    "5d675853db03e74c/config.json": "5d675853db03e74c2729a74850743bf3b0a2353aa9f6e8a5d40f51dc8faef6a5",
+    "5d675853db03e74c/margin_outcome.json": "7fb1e071e581d355de389c5dc37a9461f49d1f220b7dd3c14e70bec0e88696cc",
+    "5d675853db03e74c/result.json": "ace4a19df05ae6398da162b1db96b6e008e61e84138137c7890dbb37d4b3907d",
+    "5d675853db03e74c/token_ids.json": "20f2019e4e5b498d033966e3fc8c98d0f6e8aabb01c02cec93528a770c559844",
+    "5edb1e9901acdb5d/config.json": "5edb1e9901acdb5da3b6afd1b4d75d35407b4d8c6a7c66bdbb0e273ffa4bcda2",
+    "5edb1e9901acdb5d/margin_outcome.json": "e23eb1502fba50054b2e956abeb1c56b67e94bca125c7e6ba0dd6ad1c1fa393c",
+    "5edb1e9901acdb5d/result.json": "6bdf94d73b353e15ff438cb17d32a990b1e7305bfa257d57d6fe216132530a82",
+    "5edb1e9901acdb5d/token_ids.json": "f8b091c41601656300b63af05d5c2ea0cb09510dc2a40ca60ec8c5b751398e4e",
+    "64ae07f6570b9662/config.json": "64ae07f6570b9662d0895f032ea0580ecee28543f35e7d28a8b9ee3a826dfdc6",
+    "64ae07f6570b9662/margin_outcome.json": "ae10cfe68cb50e294244eba6523d5ca094cc8e926d3545cb4a47281c3dcdb105",
+    "64ae07f6570b9662/result.json": "0f233b553f29fb8c4ec840b7233dc6bf0206319c37e4d6cadd8f5425f26372a8",
+    "64ae07f6570b9662/token_ids.json": "f797b6dba3612d4471ed7002d49f261c557c7dda79527952f13e318526139d72",
+    "64e4f5b6ee61a768/config.json": "64e4f5b6ee61a768a71d4c2fbc1558b958d4bdec1a97c7fa48c4315b6edbc8c3",
+    "64e4f5b6ee61a768/margin_outcome.json": "dab121549dee5720076d78abe934d1db6cd0e5d7726b3489b3bb35e6e4218b67",
+    "64e4f5b6ee61a768/result.json": "6272f6f3f5c378731a73fc3e97a0cb916a47b5b709b7ec70f7f776f2a118f683",
+    "64e4f5b6ee61a768/token_ids.json": "9f1f18cb71121b05948c4cd13bc1d0f0ff12616512c4878f040b55553a64dcde",
+    "6802cff620209392/config.json": "6802cff620209392d18164e31bccdaf9156aaa86e730017bc8d3cd4ef27346a3",
+    "6802cff620209392/margin_outcome.json": "d125bd37612ba6838e70b1a4a6d3f986c6d3494811dbbf85174c8264506a1731",
+    "6802cff620209392/result.json": "616e3e3c428021a2d370b81672f91e9672959563a35ff0dea514414eb9c25b0c",
+    "6802cff620209392/token_ids.json": "551407beea563fd0c21ff43f4c5d901cff0d767c1488f441d0a5cd7cc06e9daa",
+    "6970f325f5c20944/config.json": "6970f325f5c209445641f14fdbb277829798e898984dfe01237f43bbb58407d4",
+    "6970f325f5c20944/margin_outcome.json": "5d8a480d71bb6cfc370146aadd2fc5068d2e1d395ed91b70130d03cb5dc8bb8a",
+    "6970f325f5c20944/result.json": "85a8f381d8b9d262eb1734473112db344f58974dcfd759e624c7c8b03107b7f6",
+    "6970f325f5c20944/token_ids.json": "c721bad6c4bf2b8de0491218b7a7fd345ef81126a59abc3c0d020463c248a918",
+    "6fa26b9b2870fe3a/config.json": "6fa26b9b2870fe3aad27d7f61edf07e906ac8e3202bea6bf33d43234e8cc7d7b",
+    "6fa26b9b2870fe3a/margin_outcome.json": "c056b2c60fc18905fcdd7ba4bdd8c4829269c094976514e49897822cefd0218b",
+    "6fa26b9b2870fe3a/result.json": "c62b0bc5fb5ea5773edaf6f07685acdbc4ebf7e72ed8706657f83114b5ed9c56",
+    "6fa26b9b2870fe3a/token_ids.json": "af7b24206b13ff68d6d39a3560c0276fb88f1e5b5246b57fba1dc3f3fae74cb8",
+    "717f3c626599bc1a/config.json": "717f3c626599bc1abb33ee54615b0522cd15c0ac8cc8f3cc9ed19ca3d9bbd815",
+    "717f3c626599bc1a/margin_outcome.json": "66213bcd3a710dd801f296b15ba224d117783e1fc62b9aa54cdce42493aa296e",
+    "717f3c626599bc1a/result.json": "e9e0e7a8c291b7adc9017c4e09a9a72c299444ebd5304e4fc85b83bbca6e85fc",
+    "717f3c626599bc1a/token_ids.json": "753152d524c1275efb715cbb6a5640e0fe838595e35cd4fe29795ec614570ead",
+    "72277dcaaf455f90/config.json": "72277dcaaf455f9010fb5df3b8735dd8e87f5e0f5b6cd49a82a66dd8db01e2df",
+    "72277dcaaf455f90/margin_outcome.json": "ae7acfb756cba504462454844c49b7827301e635a8c6535e4c60935ee6f6399d",
+    "72277dcaaf455f90/result.json": "c9273ce9be37f13f352645d336804c98f7fc7c6bd8f5fee60eed2275687e4baf",
+    "72277dcaaf455f90/token_ids.json": "c56e0694331aed17221e57140d088657b5da988a4d38ccc466eb5ffc2634668a",
+    "72997ca7cc345085/config.json": "72997ca7cc345085899556a7098cf041b7d583fda3fdcf274e841e73cb33c7b9",
+    "72997ca7cc345085/margin_outcome.json": "3ea1e3e2763045c366519f9842609d780d273089f4bad894858915e3d0c7a604",
+    "72997ca7cc345085/result.json": "771d8ab1204f3f57c11a69db6e0092c59f434e3b99c24b84c36b5c048430c763",
+    "72997ca7cc345085/token_ids.json": "08a09fa595abb0fd37b778e4014e82fdf65f30fafa72f13b520cba473e119779",
+    "7600d618d1d75caf/config.json": "7600d618d1d75caf41c0b0d97bfcfb2844a7b5348d460bd690c229e50e4d20bc",
+    "7600d618d1d75caf/margin_outcome.json": "5e1054932bf121cc1a63c6617c59bfd3c7b1348cc38f74233a93e903d8505087",
+    "7600d618d1d75caf/result.json": "3ba3ee45486695f64ec48b78adef6d7ae1b43df36294a36c9808d0106b132322",
+    "7600d618d1d75caf/token_ids.json": "67f8ac7850ce7ee4aeaa6d21163233e2e75be4eaee333e31b1b3cb0693445021",
+    "7651b804453c8f1e/config.json": "7651b804453c8f1e2439e7105dc1b089f93ef0d5d0cbaee78b2a6c3ab03de30d",
+    "7651b804453c8f1e/margin_outcome.json": "1da01f7ba35ec7c0e879b7eece3e89f5f15d9e7baea9326a710de4333d08c745",
+    "7651b804453c8f1e/result.json": "c71d7b76eb1e77ea28386927e826d939646a954eaaf365941559c23b10ddcef1",
+    "7651b804453c8f1e/token_ids.json": "d6033e93edff4f7e47164c48f45906770ffb8b91e9b35361561f52717590b51d",
+    "76b0f1ac8c693f6b/config.json": "76b0f1ac8c693f6b9affa5939de667ccf8514abf55f699b1c6cef15ba6603b80",
+    "76b0f1ac8c693f6b/margin_outcome.json": "32719b058bae3e53306147ca57c22e5f55b0a21caef89664d597849c973b9abb",
+    "76b0f1ac8c693f6b/result.json": "589c9b59b7823174463c00f0f154fe990e5d61cfe468dbefaa7ff25b4039eb24",
+    "76b0f1ac8c693f6b/token_ids.json": "fe8e23a094aefd9b0434024f9893968c2ee8e9010c5b84dcfb4cc811d7477a05",
+    "784c563dce9f2874/config.json": "784c563dce9f2874409974fc9bad8ec093e4f818a96273b451f11a4a3975aba4",
+    "784c563dce9f2874/margin_outcome.json": "a0bef5b3b05e4ede503c55666b790dd82bd7aa8c3f1929d7cbf57226fdc312a5",
+    "784c563dce9f2874/result.json": "37a1471ee53d54a5d4b847be3ea0530f73e92123a0ec33f2135833558a9e478f",
+    "784c563dce9f2874/token_ids.json": "6954324f0cfb61ee36d84396dcab29b1ad4c48d71cd075abbf8c7d26e560168e",
+    "7928b0a0e1cfac19/config.json": "7928b0a0e1cfac193f4dfbc34033ae815064cafd9b061f2f44beccc923565374",
+    "7928b0a0e1cfac19/margin_outcome.json": "e7c1d8410b80f848d61d1c9a51c66b98c4656279a6be21e7591358e412d4f6ed",
+    "7928b0a0e1cfac19/result.json": "872c9ce07fd91b0610efc1470a13d434cc0660e0614b50172b7d532643edf5b9",
+    "7928b0a0e1cfac19/token_ids.json": "f8b091c41601656300b63af05d5c2ea0cb09510dc2a40ca60ec8c5b751398e4e",
+    "7a2eec72bebc3b7e/config.json": "7a2eec72bebc3b7ef424c16fc45f2713d61b631c5104634256a4e02a96c2438f",
+    "7a2eec72bebc3b7e/margin_outcome.json": "bdf9d194505a8af7df7d8e98a416bdde71002c5b267270dba6cc7ba6bd5d8935",
+    "7a2eec72bebc3b7e/result.json": "5dc49d185fb76c206d43f17237a2d034abd4e34b23678f55002df37d2b0cc300",
+    "7a2eec72bebc3b7e/token_ids.json": "8941271de802c2ff6f70b3b7bf9102a6b48dd38da1700368937d068f701b7af7",
+    "7abce091fb7c6e69/config.json": "7abce091fb7c6e69f64c16a2a63ae579fd7ed4a56546bc88f17e004aaf847600",
+    "7abce091fb7c6e69/margin_outcome.json": "b6be0251cccc5528a0780a3017cbf9120c8cb0ec71bd1b92edc09260a420b9fe",
+    "7abce091fb7c6e69/result.json": "6054c57f5a14c06e2c847d5a05d67aa81f9ef106ef120366eb9b55542d66c9a1",
+    "7abce091fb7c6e69/token_ids.json": "4330fb5b83da5db1ae4f4fb018347fc4e000c8a5e666e9863e2ccd76fdf54807",
+    "7d5fd70117d9a940/config.json": "7d5fd70117d9a9402c3c059252a315f05b9d02b9d524fb927c40c380209f7c5d",
+    "7d5fd70117d9a940/margin_outcome.json": "5787843c1249826afcd3a157bc8b6b1be825bf55005fd6e9013b41937b362fd8",
+    "7d5fd70117d9a940/result.json": "55f70e2f7f4afbbf38a9b91d7e55ed04c8ad7c0daeb81982be36157615dd5e3a",
+    "7d5fd70117d9a940/token_ids.json": "0b4d27c227189b2d88209605f04f30a4d88e490bda98d26f93192bfe50aef9ea",
+    "800aa5cebd80770f/config.json": "800aa5cebd80770f27672a56cfe47e5c94283213e59b1f6ade38801a38ac6b21",
+    "800aa5cebd80770f/margin_outcome.json": "f2e389fd24b9402fbde9bfb7db211ef1b65e81b104a7b7897c8d38f0c27b84ad",
+    "800aa5cebd80770f/result.json": "ec462f544da9b74d1d13243083d2167ca6ad53a7f390e2717269da1aeb464678",
+    "800aa5cebd80770f/token_ids.json": "78815c8a74b1612a5d8f827a211b0137217bb9c3fe13262a4ef2af2051f07284",
+    "80a272bee913038b/config.json": "80a272bee913038b6dedbff5ed68ec09dbb1d13a60bb6a82988a5d4c633e6198",
+    "80a272bee913038b/margin_outcome.json": "87f4561d4f37d5f388cf56494ab8df277a381435a24344a01d07030fee2d0872",
+    "80a272bee913038b/result.json": "8340946ae9957ec11faebbe065a30da37630c59444e6035a0a012b1fbc8bd35b",
+    "80a272bee913038b/token_ids.json": "97fdf8645cbed3633841b1f277ee53f67b633e3fe450533d7362471aa59d3e01",
+    "8396ed5fd5510c8e/config.json": "8396ed5fd5510c8ed891cab621ffa74fca5ad95ca75371f20ace97b462cc9748",
+    "8396ed5fd5510c8e/margin_outcome.json": "bcb93d80644dbe90553278f28ca53fddf5332b8815cb99ae0ebdfd4a0cc2b849",
+    "8396ed5fd5510c8e/result.json": "b5f8887eadb2b9a3650cfd7b6dc4bc20f94ada44ce6192f4bd49534d76e3d171",
+    "8396ed5fd5510c8e/token_ids.json": "f8b091c41601656300b63af05d5c2ea0cb09510dc2a40ca60ec8c5b751398e4e",
+    "84f33ecc51bc43ea/config.json": "84f33ecc51bc43ea1b1b7d6c24ad857549fc9c2260fa7c6b12349023338486c9",
+    "84f33ecc51bc43ea/margin_outcome.json": "f5b5cf10d273dec4a8edeae25ff51bfff936ea01f2ca7051fa531026cd7c9cef",
+    "84f33ecc51bc43ea/result.json": "b613003d4185a2a99530c7d2611ec9527e1bf61360965a5f02f263b0e9166b45",
+    "84f33ecc51bc43ea/token_ids.json": "d6033e93edff4f7e47164c48f45906770ffb8b91e9b35361561f52717590b51d",
+    "86c90458c50fa71a/config.json": "86c90458c50fa71a5569922a7fe83ff58bcfc8215c5ee88ff45564e05296b5ee",
+    "86c90458c50fa71a/margin_outcome.json": "f032ceb5b504f43e50483c575fff3ab272edc25f0f8c264430f6195972604663",
+    "86c90458c50fa71a/result.json": "32581ca893dbdf55ccfcb5a957ec676a8b9bc387363283238b29642c2fab8458",
+    "86c90458c50fa71a/token_ids.json": "cfbe3dc65e7ffea770079d7ef4e47ef5b39f4dca3e513bb8ae996f9edc5ffe7c",
+    "877a30fcded95330/config.json": "877a30fcded95330eba2318a4e7e041f688f38265e5894a554c0db98f3f90d9d",
+    "877a30fcded95330/margin_outcome.json": "d0a3a534f4711a91b7ccd3f8a135572e9f1501cb5fbf06861f3ba4e8d7c1ee44",
+    "877a30fcded95330/result.json": "747e72866856cb6bc5abdaeb43e22e506576a32db0e47c8089248e6d4e0a939e",
+    "877a30fcded95330/token_ids.json": "cfa32c93d159cf57b259d42606bc958ea52224defc549dc06a9619620fa7b611",
+    "88ad06ff17b434a5/config.json": "88ad06ff17b434a594b67ced6a962af7e5a115158a9c32d4aa2f7fb30ed3946c",
+    "88ad06ff17b434a5/margin_outcome.json": "a86757a69382eb18676a0b17e32fcc7331f6f3b39870dfe1215baeecbea2f86c",
+    "88ad06ff17b434a5/result.json": "c7f616ffa166e8c242f764eed44846669cda425b9365cfdc2b04f8f8bdf35ca7",
+    "88ad06ff17b434a5/token_ids.json": "a6b20dd221de757d33093d0674ce75fde367e1c39df60721de1a6d138ac3cad3",
+    "89fc2f4e38fe637d/config.json": "89fc2f4e38fe637dead348195905df6977865f164e03d040fa435ccf1350c466",
+    "89fc2f4e38fe637d/margin_outcome.json": "7dd4c021962a86df4ade7b56533d0edc9a909e83626d7ef22a737f4f162935d0",
+    "89fc2f4e38fe637d/result.json": "f703bdcfa8b25a07831ff571ff7ffac67744cf55ad0370123942a5b2a0c41183",
+    "89fc2f4e38fe637d/token_ids.json": "8066cb8357bf0d14d275604335c9473e4cc744284986bf81af360313f0f819c9",
+    "8acb39b09d9f8cb3/config.json": "8acb39b09d9f8cb30f385c1504ceef780a0425e7cfaa1192b81f2cc5bcb5ff95",
+    "8acb39b09d9f8cb3/margin_outcome.json": "0e40872c1b06510c84a70b489bfec607d09a2ab0b3acf00b6623569fd909a93c",
+    "8acb39b09d9f8cb3/result.json": "50207ee4c034e3c1e1dcf8b79f7e77c45ed11f788fbe9df668b866d3e7c75176",
+    "8acb39b09d9f8cb3/token_ids.json": "4cf4be3a97e01adbae533e9516d15525395410b6d4c8c8ab221d92e69e2b7a2b",
+    "8b3e35f34661b367/config.json": "8b3e35f34661b36769aee827f2742fbc22e46c57eae83505333c21d010bbcc41",
+    "8b3e35f34661b367/margin_outcome.json": "1ec58c7db9c4ffc6842de8871f564660d446495229f4ab17fbe49f04ca1413c5",
+    "8b3e35f34661b367/result.json": "0243f6bf56fe22575a3e3af27a0ff1af7f105a6f195f399bc44307e37879e392",
+    "8b3e35f34661b367/token_ids.json": "af7b24206b13ff68d6d39a3560c0276fb88f1e5b5246b57fba1dc3f3fae74cb8",
+    "8b6ad1c3e78d7999/config.json": "8b6ad1c3e78d7999403823735ff2e6334d4b32fda7079ac059443d316a19d34a",
+    "8b6ad1c3e78d7999/margin_outcome.json": "0dbcc56fbf2a5451fcfa0aef9c5349ad9de212473a7d8222e5ea768f225d6375",
+    "8b6ad1c3e78d7999/result.json": "55a595502821455761edd7b90cb5503a3198469b3a7f4bb36035d75ddfda9102",
+    "8b6ad1c3e78d7999/token_ids.json": "854cbb43f61e74706e8a906ea4850a81d956287352e217087d699bdee2ba7715",
+    "8c0950c438b69797/config.json": "8c0950c438b69797985e94423426da96b00fe3064aedf959c2ba79953985317e",
+    "8c0950c438b69797/margin_outcome.json": "6ad7267cd7ed7c08fcf14e874782953f10cd893154a5d631eae70f45e23a79b4",
+    "8c0950c438b69797/result.json": "38d01c64215ad8ac34e635bc83ce2afb607317668a2ba3c2dc52298c0ac51bbb",
+    "8c0950c438b69797/token_ids.json": "854cbb43f61e74706e8a906ea4850a81d956287352e217087d699bdee2ba7715",
+    "91baf57dd9bc7ab0/config.json": "91baf57dd9bc7ab0bd59a98a5296b92b236dd415fff72a2241b38f927b055638",
+    "91baf57dd9bc7ab0/margin_outcome.json": "662f915711a75dd4414bde4172769acf8aae9753d150dce0d2894b47a5c01051",
+    "91baf57dd9bc7ab0/result.json": "db0645e9de02a454109888dc5cbbe34fe4b573741559f898b6aff4e18ab64272",
+    "91baf57dd9bc7ab0/token_ids.json": "9565d00282cbf999544a0ef73a4edb297f38da33708f3a92eb2a2c09a539677f",
+    "9264b12a59a34617/config.json": "9264b12a59a34617481ec17a0d2705c56d7ff0c4a3020f2ac6b52bc8ce694d1a",
+    "9264b12a59a34617/margin_outcome.json": "c2da7d76d34859c08053a1db38f4485b12ade00efd15aebb5d24e5fa2f65caf1",
+    "9264b12a59a34617/result.json": "44f196534edea9a38cfa043844d9167c70fd7711a79c60bbcbd6863049549e46",
+    "9264b12a59a34617/token_ids.json": "551407beea563fd0c21ff43f4c5d901cff0d767c1488f441d0a5cd7cc06e9daa",
+    "939c49dedfe0f35a/config.json": "939c49dedfe0f35a57cb54a257faddcad2423c3eb5bc9a4043365ba304307e5c",
+    "939c49dedfe0f35a/margin_outcome.json": "98c3d30608d5c1a23a7757a5f061d850881d1cf51d8693d8c8671ac19d1b92a4",
+    "939c49dedfe0f35a/result.json": "7a1e9e34024268589eeeb3648e04409c3e80d90ef0658738b6ca3e0f52c9b184",
+    "939c49dedfe0f35a/token_ids.json": "fe8e23a094aefd9b0434024f9893968c2ee8e9010c5b84dcfb4cc811d7477a05",
+    "93ef43b24e0cb7cf/config.json": "93ef43b24e0cb7cfdaf5c495c071a66b714521ae1801e47a2d935193b29640c4",
+    "93ef43b24e0cb7cf/margin_outcome.json": "eebeabda830c770c87bb7438abbb57708971438c1b10bfc7975770eb8429bbc1",
+    "93ef43b24e0cb7cf/result.json": "aff321d95bb6a9b8e8ce13f664abf89eabc9d859ed05fe856b3bbec5f068cfad",
+    "93ef43b24e0cb7cf/token_ids.json": "f797b6dba3612d4471ed7002d49f261c557c7dda79527952f13e318526139d72",
+    "95d13747b9a12e2a/config.json": "95d13747b9a12e2aa12b649e409eb0623505a86516901971455c4d166dacf5b5",
+    "95d13747b9a12e2a/margin_outcome.json": "073eebf8254217215bc1be6dc66f09268ac8a1617f0697961a0df629528c88e4",
+    "95d13747b9a12e2a/result.json": "367199fccdaa63494d27ffa8ec77895e0793e063dc600c9aea9059819aa11895",
+    "95d13747b9a12e2a/token_ids.json": "fdff35761732baefe1b655dfe11a06143f8ffc44c1dbaabeec68000fe02eab7a",
+    "95d5b85dddda0bac/config.json": "95d5b85dddda0bac4598b5b77b5ca6b2b108f6c3d8e759588c582c2ee1aaad7c",
+    "95d5b85dddda0bac/margin_outcome.json": "9b6e3e34f6c410b84e98dc9717025170a8e2f6f7969b6a436f52a12d989f56b0",
+    "95d5b85dddda0bac/result.json": "294d03595edc279d8ffae97b333eeb0c4b9f9b2283121d0e50979352f3fab0fc",
+    "95d5b85dddda0bac/token_ids.json": "08a09fa595abb0fd37b778e4014e82fdf65f30fafa72f13b520cba473e119779",
+    "98dd8281c53433b1/config.json": "98dd8281c53433b18fa81c1b9c1bc5ef56b73676b11bc2b34bc20b4fcb880a4b",
+    "98dd8281c53433b1/margin_outcome.json": "b151f377a142a781d3e975d246a102d62e87cc11f6163ce0e6e7a6e4814a82fe",
+    "98dd8281c53433b1/result.json": "f59c6a179024bf2a1c623f4b2dc9522d80f246df943e89837174f3f2bb6c3a74",
+    "98dd8281c53433b1/token_ids.json": "9f1f18cb71121b05948c4cd13bc1d0f0ff12616512c4878f040b55553a64dcde",
+    "99925e9cc16f72d1/config.json": "99925e9cc16f72d11ed31dea8da47199186b4055387fbd2fa62b9b5f18c9753b",
+    "99925e9cc16f72d1/margin_outcome.json": "ad8e44d4fa717f90a669999667fd2ffcce8c9d83cbca3705bd104d1c973a7d98",
+    "99925e9cc16f72d1/result.json": "486b50b2b21705956103e9144122327ceb04e3e5fcaa42a861360c006d676379",
+    "99925e9cc16f72d1/token_ids.json": "78f24784962019aacad8aeb841df0ed90abd2aee2baa18c50b4122ecf113f477",
+    "99d697302053d812/config.json": "99d697302053d812ab78ea7d6bb8f98ce9f0988f75db5970a12232c2a9f96229",
+    "99d697302053d812/margin_outcome.json": "940bc1fbecda6d94e2f311ef29b257e84fa30ef108264f8c531aa40daa468b12",
+    "99d697302053d812/result.json": "efd36774b4a9645aeee58c5d7da9a4c50183522badae23a5d1b4d601eea0c135",
+    "99d697302053d812/token_ids.json": "753152d524c1275efb715cbb6a5640e0fe838595e35cd4fe29795ec614570ead",
+    "9b1341c92437a93f/config.json": "9b1341c92437a93fc0b426dfd2438256f44b23c269f57ec99659b1521b01eb69",
+    "9b1341c92437a93f/margin_outcome.json": "5e0568bc098071465ced906d7266c2b657fbbd4e1413d2130a395b4e25ffdefa",
+    "9b1341c92437a93f/result.json": "481efea0180524daf78281f5bc8ae9948d50a0d5c5dbadcc862939594d8fd944",
+    "9b1341c92437a93f/token_ids.json": "4cf4be3a97e01adbae533e9516d15525395410b6d4c8c8ab221d92e69e2b7a2b",
+    "9cac904da1d9ad74/config.json": "9cac904da1d9ad74ee5210885524511550f1b14516675dc81bfa4c08c31d0569",
+    "9cac904da1d9ad74/margin_outcome.json": "79d56cac97fb1a7dc750d3b492304f8f39a2d32750e7883a7cb72849c2b1efe4",
+    "9cac904da1d9ad74/result.json": "ac011dd7a91a26c2a2c67a93b3aa826563b7d29d7a5608e3b379172b1a8f8a9b",
+    "9cac904da1d9ad74/token_ids.json": "854cbb43f61e74706e8a906ea4850a81d956287352e217087d699bdee2ba7715",
+    "9e0a167afe9d1053/config.json": "9e0a167afe9d10533a6584fc20517433bf50c5fd4577e5efdbfbc8061c493bbf",
+    "9e0a167afe9d1053/margin_outcome.json": "f88742442f5a17eece76295ef82fe0b43fddf853e1c0c15a326de7ba6e783205",
+    "9e0a167afe9d1053/result.json": "d85436525bfbe95bea0054843b3f2fb51a120781567447366dd47acd72ed4b3a",
+    "9e0a167afe9d1053/token_ids.json": "74f298eca78aae87fbb45ab3f37d4497168b9e126b2c9261f8cebf409ea530be",
+    "9f221fed02de9b19/config.json": "9f221fed02de9b19aa81d8764e49b815a1c5cb31f121f949a863376c6bda4cbc",
+    "9f221fed02de9b19/margin_outcome.json": "17b397e4cbb69e568eabad2863c679bd4080715c9924f2a95af5128551d9ed20",
+    "9f221fed02de9b19/result.json": "ac7c1ca8fa9e099b39fb2ec40e11768e7a82714a98c5fe01b3f9b2c4fd6a7730",
+    "9f221fed02de9b19/token_ids.json": "af7b24206b13ff68d6d39a3560c0276fb88f1e5b5246b57fba1dc3f3fae74cb8",
+    "a34afa2c848e45b9/config.json": "a34afa2c848e45b9987795e2c904a098e7abc3f7cbf2aa57141d781c6f05e17b",
+    "a34afa2c848e45b9/margin_outcome.json": "60914c58d4ac2cca15166d864674066fec681f57a78568991f555e44d352645e",
+    "a34afa2c848e45b9/result.json": "dbcbb88181777c026222a223086cc9df61f687640969dfb0a475963fe28f1b91",
+    "a34afa2c848e45b9/token_ids.json": "8941271de802c2ff6f70b3b7bf9102a6b48dd38da1700368937d068f701b7af7",
+    "a89756225413ccf0/config.json": "a89756225413ccf0005be3a51f29af6dd5fd91de72c39d5764e6f1fb2d32fb04",
+    "a89756225413ccf0/margin_outcome.json": "8c72980bc7f0801c3e3a8f6e4a32315762c219fd18f685ef72755d05fc32a80e",
+    "a89756225413ccf0/result.json": "05cc11ddb3b1418e8a89eb88898cf9da1d4e76c904b3e0bac64afaf7ba506f06",
+    "a89756225413ccf0/token_ids.json": "c56e0694331aed17221e57140d088657b5da988a4d38ccc466eb5ffc2634668a",
+    "aa046aa05b89fcf2/config.json": "aa046aa05b89fcf26aaa566ca244e3656a88399470f07f56b5349d831a036c9a",
+    "aa046aa05b89fcf2/margin_outcome.json": "27d82d3b1d64b6fac6055432eefb3392340d30125a5c3bfb8717c23507833764",
+    "aa046aa05b89fcf2/result.json": "f45207e67ee003ddace94082b864fbfd9d36e019dfe2639ab38f9edb04b8a7da",
+    "abf456ceb36161e0/config.json": "abf456ceb36161e050ce6d0e460e99cb24b30002f7aa4721b3ee55c9f54283e4",
+    "abf456ceb36161e0/margin_outcome.json": "37428bbad1c2129263d6a5cef3fc9150241ee7b458f6d558727e0ed252e786e4",
+    "abf456ceb36161e0/result.json": "ea2d13d42f9a4644cffc77cb4de50161e1ce6fcd31558921ce7a8f718475e6db",
+    "abf456ceb36161e0/token_ids.json": "95e704389467c84d10133ea1c7c2cfbad9e325be4891e48ea0e0794a35b713ed",
+    "b0539fa7fd6db76d/config.json": "b0539fa7fd6db76d3821b76b288b5d4568fb65c8223c4a2984a156182b3e4491",
+    "b0539fa7fd6db76d/margin_outcome.json": "0fecd49a0931785880baef35a322ffe923a376067d5d3e7841e7b79a9ab4034b",
+    "b0539fa7fd6db76d/result.json": "c9d3e06cd7596c660a3766c2e1f4a3f9d366e79a200b53f348c7aee5d0c61d78",
+    "b0539fa7fd6db76d/token_ids.json": "08a09fa595abb0fd37b778e4014e82fdf65f30fafa72f13b520cba473e119779",
+    "b3910f11e36785fa/config.json": "b3910f11e36785fa82d21a801308676274f29ea61d1ed0266846656cd9928cef",
+    "b3910f11e36785fa/margin_outcome.json": "d16a60bff52a7095bc0915f34a9cb1db8dca7e8e3085a67c690cd746e84e8f25",
+    "b3910f11e36785fa/result.json": "8d2ea99dd8429e52ad38b5040cb557d9f516c10a7b81f4239ebcd5d49c5eb18c",
+    "b3910f11e36785fa/token_ids.json": "753152d524c1275efb715cbb6a5640e0fe838595e35cd4fe29795ec614570ead",
+    "b75dede3e7662e9c/config.json": "b75dede3e7662e9c8d424a753ab84454fb421f02eb8ae39759282c55c6f5e3d8",
+    "b75dede3e7662e9c/margin_outcome.json": "06d4b050b7c6956f3fcc206d5e32bdc41e9f0bbd3e9c38718a1a9412d885b877",
+    "b75dede3e7662e9c/result.json": "040ec22e9b52a1ffe7dfc96ef9146fcd980d99a13673409e8a6891f5547bcc24",
+    "b75dede3e7662e9c/token_ids.json": "2d6e4bff2766828e16a9c95ea4158e738f44ba4fa26c8786a7f89fd64b9b8e7a",
+    "b9a91fb222fb8f59/config.json": "b9a91fb222fb8f594964f3817e1b1c19e9337d692661282ec8a8cdc0946566f1",
+    "b9a91fb222fb8f59/margin_outcome.json": "09982e4935e01532607e37d9e9da09dcc91e7422e4056f336e50373e89389a3b",
+    "b9a91fb222fb8f59/result.json": "4cfbe3f30b17546004574d8b4eee832957b95797c8b95d96ee840375275db586",
+    "b9a91fb222fb8f59/token_ids.json": "8941271de802c2ff6f70b3b7bf9102a6b48dd38da1700368937d068f701b7af7",
+    "bac870460bbf7eb3/config.json": "bac870460bbf7eb3465fbb8acf120478c34e706e0fe84e039816c2b1ec25ddb9",
+    "bac870460bbf7eb3/margin_outcome.json": "d3ecefcd84f21a2ea62ead87663e47517903fb9fb24dafeb60cfd6c4a0ba5cc4",
+    "bac870460bbf7eb3/result.json": "1054afac7cc683d98acba43149df746f0962fab04026d70317da0879cedec739",
+    "bac870460bbf7eb3/token_ids.json": "07a24be39dcc40517b040c84075c6f93a7c73c75bfad9f28cb089e87cb4e7eb0",
+    "bd23deed46739ff6/config.json": "bd23deed46739ff623329c92b63f17268baa5366c45ab63025bfcdce725ce545",
+    "bd23deed46739ff6/margin_outcome.json": "4be1703b670f0266c4e892a7d8e698aacc61727202f5c0c0e697731ef90f65cb",
+    "bd23deed46739ff6/result.json": "8d72d922259c1070c483531ba90bb19c9bb277224aad021c71e171c083b6c17f",
+    "bd23deed46739ff6/token_ids.json": "13fe798cbc7f3323e3c4ad29d0fa987fb8bde5ad35b335623a2f4986b3d44cd2",
+    "c806d57457a5b488/config.json": "c806d57457a5b4882bfc2bd762b1dbda21c3c522d6cc28a07c1b18047b58a5ae",
+    "c806d57457a5b488/margin_outcome.json": "4799fbcbb8313b5ba3a96432ada1516731adac7803cce10a71b98ec13d8d38ce",
+    "c806d57457a5b488/result.json": "c423c70b24831f4001080609f4dd93a34a2d8c3cf67e5375ce642895aaf510f0",
+    "c806d57457a5b488/token_ids.json": "2773afea22bfb0cdc81fdaf094796112cd23eb72ed22843f90116d23a707636e",
+    "c9078e4f2bbf4b8b/config.json": "c9078e4f2bbf4b8b34302a8e9cb0709ccec0ac81664e554d6da1d414be0643ec",
+    "c9078e4f2bbf4b8b/margin_outcome.json": "6765ee774309d361622afdb451b922d63d3c4ffa0dddfcd577b4bd5e5fec9b8e",
+    "c9078e4f2bbf4b8b/result.json": "5f5b7c4386c36219154401cdacd84b229ba98e555507c07400e177b677d5f24d",
+    "c9078e4f2bbf4b8b/token_ids.json": "4cf4be3a97e01adbae533e9516d15525395410b6d4c8c8ab221d92e69e2b7a2b",
+    "c915f795bc5abf38/config.json": "c915f795bc5abf3819025de0784ea70e7e2901fb44836811fc69c575193aaca3",
+    "c915f795bc5abf38/margin_outcome.json": "1f1533b594c1f996d91db3ce04f45528c173ec80ae98ffd95cd4f8b16f0ef788",
+    "c915f795bc5abf38/result.json": "10e075acd9bc62122e5603c1c92eeeafafcea4de77341877a7812c22d6fc7dee",
+    "c915f795bc5abf38/token_ids.json": "6954324f0cfb61ee36d84396dcab29b1ad4c48d71cd075abbf8c7d26e560168e",
+    "cbd45d2e4810761c/config.json": "cbd45d2e4810761c5de946c6c1bca48c8d6727228753bbfb31061afcd8849117",
+    "cbd45d2e4810761c/margin_outcome.json": "501c27a51d6498f0f60e61c0ad7b7cd847f7ce049770ea4bfef35165ff7b90e1",
+    "cbd45d2e4810761c/result.json": "d3adfd829cad93ca68d9d31da73f95988aea8d2d43c8a5698348f60388d080c3",
+    "cbd45d2e4810761c/token_ids.json": "07a24be39dcc40517b040c84075c6f93a7c73c75bfad9f28cb089e87cb4e7eb0",
+    "cc5c62f44864c479/config.json": "cc5c62f44864c47942441f106aaebffedc6a8165ceec606645f2762664a8690e",
+    "cc5c62f44864c479/margin_outcome.json": "fcd7c7d08d6ef8a3232c009e074aa42c62523d4b0e58a2cb151daaad2358a1fd",
+    "cc5c62f44864c479/result.json": "97b40052a85e10f043011e4c6d3ba0953d842eca59d73e7472ece4b70d903cc5",
+    "cc5c62f44864c479/token_ids.json": "e8327f424d7479704c8856b74860ee1f9eedefab43daa7d9de4074ba6be52fc7",
+    "cdf82c0ef1dfb235/config.json": "cdf82c0ef1dfb235c314e21e2372af1161dee889db7761e20f6f905b120e7211",
+    "cdf82c0ef1dfb235/margin_outcome.json": "a2d4d246a3a6bb494d23fee63ec3618cb3be0dc3e0f82a9a877a8306bcb71ba1",
+    "cdf82c0ef1dfb235/result.json": "d9e58c14746e5f94513261cc4c4f7b2f7bb8f443265b823d26746abd7daa2759",
+    "cdf82c0ef1dfb235/token_ids.json": "dd22e76882b1abf30cbd1c685c395e98a6c4f4738310d7ddba4c81e0cbaa77c8",
+    "cfbf1becf4b8b247/config.json": "cfbf1becf4b8b24703fb88ac75eead57c2ec394e0b5f42e26ab300eedb86016a",
+    "cfbf1becf4b8b247/margin_outcome.json": "02a709b6e6f773affa7b9d31c735a4049034c905b16d70d295ff3e991cc0c88d",
+    "cfbf1becf4b8b247/result.json": "85b142cc9e736be9adab7a7a3e938f00fc813b664315bf85bdc7c1a71cf53d4e",
+    "cfbf1becf4b8b247/token_ids.json": "8941271de802c2ff6f70b3b7bf9102a6b48dd38da1700368937d068f701b7af7",
+    "d096a966cb6f32a6/config.json": "d096a966cb6f32a6a6c9fd87b509a1da0decf8a57c91a37251065f80aca22528",
+    "d096a966cb6f32a6/margin_outcome.json": "72d43d4aff851f0dd6b7159ab7f727e19a942671c09cf5b5af25f5b3e8dadb5a",
+    "d096a966cb6f32a6/result.json": "5ca78cd53fb511e911cf41005d9df52077d341de814fade971d206c74490a770",
+    "d096a966cb6f32a6/token_ids.json": "07a24be39dcc40517b040c84075c6f93a7c73c75bfad9f28cb089e87cb4e7eb0",
+    "d0a07225684ce20c/config.json": "d0a07225684ce20c2571ea201cbad9df90e01ab8e3be28554ffe91f105aefd65",
+    "d0a07225684ce20c/margin_outcome.json": "e166f491defb60ae9e9e88a1ba87b0cbe21c01133ec1aeef925aea8c1e03c633",
+    "d0a07225684ce20c/result.json": "f106e4d23b5d920af2a9024209dece086d82e52a3ae575cfa774f54479a6a72c",
+    "d0a07225684ce20c/token_ids.json": "67f8ac7850ce7ee4aeaa6d21163233e2e75be4eaee333e31b1b3cb0693445021",
+    "d48418374a619948/config.json": "d48418374a6199484ec8362c9c89181c8eff84f6c1f6563b6bd085afb979a6f4",
+    "d48418374a619948/margin_outcome.json": "59158d2799d710ea72873a6f6d9b8b0d57691da9ca58bd0eca08a325c9645e0c",
+    "d48418374a619948/result.json": "0e9dde88982285bb3bd18c43f381616a4d5914e6e19f4314b4829a9e929de43a",
+    "d48418374a619948/token_ids.json": "cee1677de862da3828b4d8f9d6c78a5e0d4bf61209aa1783e734967769db03fd",
+    "d5f2fa614f22d8de/config.json": "d5f2fa614f22d8dec9eb3fc8a8cbb80adc1dba6e0185c67f157b30f6cae8f688",
+    "d5f2fa614f22d8de/margin_outcome.json": "c14d0ea45c5fd4202f3666d8a9b03175cd5ca642ab16fa4ff24b4c8f86a9e9e4",
+    "d5f2fa614f22d8de/result.json": "2ef707e95c4dd82a40c20ff2cdd788b2fbc23bf030167095ac9f7d581442ef63",
+    "d6d33fc99ef9e44e/config.json": "d6d33fc99ef9e44e99bb194ccf63fe48a4e374fcd72dbcff1a27b61e30800e54",
+    "d6d33fc99ef9e44e/margin_outcome.json": "1db245d38b64b0d5ac1206526eb2eeb8acabeda8b698c394292edeed24aa7c18",
+    "d6d33fc99ef9e44e/result.json": "8975bebbcffa162e70fc486d562bfd6bc7c5c9b76ec0ecac182bdd8f161ec7a0",
+    "d6d33fc99ef9e44e/token_ids.json": "e8891047d9b51248434ae249ebcc7f9eb104642012b53192d311975bccc6c825",
+    "d7c5cbf1c5dffbd6/config.json": "d7c5cbf1c5dffbd63d3e665fe12da5af7876cea9a0bcda588def754bf3aedfbf",
+    "d7c5cbf1c5dffbd6/margin_outcome.json": "3d812cea29221627f01377c36cb51e700e1920818b1651eb2f1d21017ceb6429",
+    "d7c5cbf1c5dffbd6/result.json": "e2579614d3fc0361589119c7d1c516127d101ebab58315640484ccdca54cf1fe",
+    "d7c5cbf1c5dffbd6/token_ids.json": "78f24784962019aacad8aeb841df0ed90abd2aee2baa18c50b4122ecf113f477",
+    "dcffe1bdaa4c8baa/config.json": "dcffe1bdaa4c8baa99c9123e456bb8d606bc78a1127db7e07be41806d6d053d8",
+    "dcffe1bdaa4c8baa/margin_outcome.json": "e856b2d8618f0985850f504f53537cafadd2723949cd0c67cae94cc0defc8718",
+    "dcffe1bdaa4c8baa/result.json": "291b4491008482b4c33a3165ca18ba4da79a7e2f1b4b49d3b8da9e68a88861b7",
+    "dcffe1bdaa4c8baa/token_ids.json": "fe8e23a094aefd9b0434024f9893968c2ee8e9010c5b84dcfb4cc811d7477a05",
+    "dd8b538c19f94d33/config.json": "dd8b538c19f94d330b4beb4c7316525fc61a00012166aacd943ed3cd31d67a69",
+    "dd8b538c19f94d33/margin_outcome.json": "98ae2e8b98a4e784630ff40c2fc80dc0169d30fcc62395612f8c83021494a098",
+    "dd8b538c19f94d33/result.json": "c69dbff6d84e04a23cc46f7b2c5d23452881102da44a486d3f131b51ff8da16d",
+    "dd8b538c19f94d33/token_ids.json": "6954324f0cfb61ee36d84396dcab29b1ad4c48d71cd075abbf8c7d26e560168e",
+    "df889c704d054fab/config.json": "df889c704d054fab9dfadcfabf4d4f7020dc1910336a0359d5034d04b484ca4c",
+    "df889c704d054fab/margin_outcome.json": "c70240243027940e5f0b1b3a0cfb439954091a9cbcad280c734f0896bd46c989",
+    "df889c704d054fab/result.json": "c889d956840b67bdddf9c8335d292160a8673d9410b410dae7fb78f1b3f842e8",
+    "df889c704d054fab/token_ids.json": "c721bad6c4bf2b8de0491218b7a7fd345ef81126a59abc3c0d020463c248a918",
+    "e111eb05df59711f/config.json": "e111eb05df59711f06cf0298e5c8beff92abe6b2d49120dd61c54cb572a82666",
+    "e111eb05df59711f/margin_outcome.json": "30108bf3569e222787070400ab238387ac3bbfc9373c2d6be66c0b65ef305b0c",
+    "e111eb05df59711f/result.json": "86870865d0056d29fe57f81fe1a191ac21cc05b0d85d8221369dfc5bf861bce8",
+    "e111eb05df59711f/token_ids.json": "2773afea22bfb0cdc81fdaf094796112cd23eb72ed22843f90116d23a707636e",
+    "e1ae1b66df120055/config.json": "e1ae1b66df120055384fd9d7b503a787e0def0f45160c443dd70acb2f97dbfcc",
+    "e1ae1b66df120055/margin_outcome.json": "b160190b17d712f36fc94ef30a9082ffab84161f8a4fdc6ae44d24d76312deab",
+    "e1ae1b66df120055/result.json": "41887646eff49f17b6d3163e9f1819bff03f5e39fa4c38e6c24955fb4cfcb9a0",
+    "e1ae1b66df120055/token_ids.json": "e6aeffe1e6d8904aba1269c6ae5260f697b96ddde765d5a236bc7c3cdb7e24f3",
+    "e1c48b81bda4a9dc/config.json": "e1c48b81bda4a9dc33a743c1d7cceebafe9d6718096edb9a7b96b61ccf7a1465",
+    "e1c48b81bda4a9dc/margin_outcome.json": "bda6ef6874d63e58cdd6b8cc7445358a3cfcc73075e833d47eeba135ab6f7dbd",
+    "e1c48b81bda4a9dc/result.json": "cf8a1760d2f8cea7c551c0c9eba5b4faa14947632366d26fc4138b7b53ba2930",
+    "e1c48b81bda4a9dc/token_ids.json": "4cf4be3a97e01adbae533e9516d15525395410b6d4c8c8ab221d92e69e2b7a2b",
+    "e364cdcd28d4ca93/config.json": "e364cdcd28d4ca937aa59c8f763bc78f5222bdc7c96d7767f66154c8c09757a5",
+    "e364cdcd28d4ca93/margin_outcome.json": "965d99ac801077d353aa8db9b5d183f06d9b91ec3aa0ff4b492a35d9162fa24c",
+    "e364cdcd28d4ca93/result.json": "1a99aa4f10f1b8c82c242d4c3329bd6fbf04635ec782c7e152f28691ac60037b",
+    "e364cdcd28d4ca93/token_ids.json": "9f1f18cb71121b05948c4cd13bc1d0f0ff12616512c4878f040b55553a64dcde",
+    "e759bbe2ff3de9ed/config.json": "e759bbe2ff3de9ed2dada0e38c51015fe2c89c6ebe78c77d3c3a9b8dbaabfffc",
+    "e759bbe2ff3de9ed/margin_outcome.json": "dd2fa9d829387709ef343b0de2dccfa1a5c055e6a79321b2aada5cc8ca5d0e05",
+    "e759bbe2ff3de9ed/result.json": "1a56d6d04e2c57498085e1526f6a1efce5113a26d3d36d937677a8392b7eca93",
+    "e759bbe2ff3de9ed/token_ids.json": "e6aeffe1e6d8904aba1269c6ae5260f697b96ddde765d5a236bc7c3cdb7e24f3",
+    "ed7d8bd15c70e415/config.json": "ed7d8bd15c70e415dd26f82da8875a2a2539cac3b8cd3e75466871e84f6e3213",
+    "ed7d8bd15c70e415/margin_outcome.json": "df42a1bc04a88208757827e0f90345f74cac69790e936efc79878c78bb7cdc03",
+    "ed7d8bd15c70e415/result.json": "6fd6de814589dc97bf07efde372b269061f378f36051cc0581c394b9c0be9628",
+    "ed7d8bd15c70e415/token_ids.json": "767f043adcb790355275125e11e03770a5094659505da64c964f93f839bb1785",
+    "f110347a39c818c8/config.json": "f110347a39c818c82c43c140285099aa5b94629427157b01fcb9b7d0478bd1e5",
+    "f110347a39c818c8/margin_outcome.json": "6d847154cd24c03d1d905fbfeaa15f46eb85ffaec84f312f199ddf9404613df5",
+    "f110347a39c818c8/result.json": "0412b581c336557a70395711abecd995adf9b36184aa6b3d8204dc3c5ea3056b",
+    "f110347a39c818c8/token_ids.json": "9f1f18cb71121b05948c4cd13bc1d0f0ff12616512c4878f040b55553a64dcde",
+    "f18dd7c46795f8d7/config.json": "f18dd7c46795f8d737841b9e43b0f5c6962020bc916997e740f9a69de4513260",
+    "f18dd7c46795f8d7/margin_outcome.json": "2dc13d9ce9e86dc0a28907d6f624c23ce28a42dc5999853447e48d87c2f814c1",
+    "f18dd7c46795f8d7/result.json": "6aa789b46c33eb68c9a1988f6484d2ffecb2c2dbd2f2e8da9ce515a4ed4b6344",
+    "f18dd7c46795f8d7/token_ids.json": "e6aeffe1e6d8904aba1269c6ae5260f697b96ddde765d5a236bc7c3cdb7e24f3",
+    "f2c0522b834fdd76/config.json": "f2c0522b834fdd76e54c5dc677a7bb95bd7fbbecab4b1cb83b093d0c5a8edb17",
+    "f2c0522b834fdd76/margin_outcome.json": "4fb66cc3bfc18a660ff512afe36f1c63e5a7f8196f86d0db0372794db39cc3f8",
+    "f2c0522b834fdd76/result.json": "f7416d2fbc30f059072b8fb4ae87a61dd652d464b2ce391571b7e99d7f693542",
+    "f2c0522b834fdd76/token_ids.json": "fdff35761732baefe1b655dfe11a06143f8ffc44c1dbaabeec68000fe02eab7a",
+    "f36baf08f5fe58a0/config.json": "f36baf08f5fe58a040500dadfeb2b71cc97980d65e5e9e9311f53ff0a9145b86",
+    "f36baf08f5fe58a0/margin_outcome.json": "169dffa76e562f5ba84c1aae0757c8dea9203c2f254686fbee49f18d3f53d5af",
+    "f36baf08f5fe58a0/result.json": "162344f3ba94636cdfe686cf39a98a9e35dd0ad342998fafc90b5eb54a38ce89",
+    "f36baf08f5fe58a0/token_ids.json": "fad54b09d759f8bb317a16311cfecd044b37a0dfc15c7b22a618456c3119586f",
+    "f62c3c461d3a3cbc/config.json": "f62c3c461d3a3cbc8b767339375bbbd44f544e81e86bdffe01ca87a6bd2bef96",
+    "f62c3c461d3a3cbc/margin_outcome.json": "2cdb9afc0d057b8f053648deb128ae2cd3d38b23a72e823c19c4aa4800898e12",
+    "f62c3c461d3a3cbc/result.json": "41b0a66a1c9097487b13db3ccb7d85f5e09b4811eade6dd9a612c77e6bee02bc",
+    "f62c3c461d3a3cbc/token_ids.json": "0782a373fbb0d4f89cff75d19ce585db971dc80bf91c74c4674a218643f25a5f",
+    "f6445b081329f18f/config.json": "f6445b081329f18fa3ec74421ec331ea484ef8dc74dc6f6dbc25b38c15c8ccc4",
+    "f6445b081329f18f/margin_outcome.json": "e98164e2cb12ff4ff127a5f91af91f14ad49a53f5fdf337dcb32470aa418ca02",
+    "f6445b081329f18f/result.json": "d5d163dd130ecafda41f96f6e5d8fc96b6780252b8022a8ee72de16837d4579e",
+    "f6445b081329f18f/token_ids.json": "08a09fa595abb0fd37b778e4014e82fdf65f30fafa72f13b520cba473e119779",
+    "f89dc1bc520edd40/config.json": "f89dc1bc520edd40eb05a2b2acd9ea17c601d99a921feab6127aa5416c964db0",
+    "f89dc1bc520edd40/margin_outcome.json": "dfc0b8d23f94f947deb8f351c86705c5c24d52f74fd8938c8d47ad46c6880f16",
+    "f89dc1bc520edd40/result.json": "6b6d753aea6d4b5bffa91b5d0dec19621140b3d6b1ec1cf3fff8f222321238e4",
+    "f89dc1bc520edd40/token_ids.json": "dd22e76882b1abf30cbd1c685c395e98a6c4f4738310d7ddba4c81e0cbaa77c8",
+    "f96513619d0eac06/config.json": "f96513619d0eac06c2397e7d485f0b62e2f600738fe25d51fa10a0f0afa8f264",
+    "f96513619d0eac06/margin_outcome.json": "2f26f7e6fffca1c3c642f90b0a898ae3c240a2b3b5de666dd10a5123993171d0",
+    "f96513619d0eac06/result.json": "c03d6fdd49ed2e90bba24d37655acd4acc37aedac0175d444d33787522186ff2",
+    "f96513619d0eac06/token_ids.json": "2773afea22bfb0cdc81fdaf094796112cd23eb72ed22843f90116d23a707636e",
+    "fa247e63a0b17180/config.json": "fa247e63a0b171800bc09ca2e3983c620f4e30a3b01b7d1f1ef3fb469517c8a6",
+    "fa247e63a0b17180/margin_outcome.json": "96ea4d9c033ded9744a6e2f90468a7957e483cc722c6ced4ded8e3142b916515",
+    "fa247e63a0b17180/result.json": "5ec949876ee271842b9c26f937ab4b7181dbd5edfa729814201346a57b32fdc7",
+    "fa247e63a0b17180/token_ids.json": "854cbb43f61e74706e8a906ea4850a81d956287352e217087d699bdee2ba7715",
+    "fbccc8893bf223da/config.json": "fbccc8893bf223dacf3481cee742b9c2fd60d82372d5b7be4f81439a7b8ae0e1",
+    "fbccc8893bf223da/margin_outcome.json": "5d2b11d140cf403567e970ae4563842be7fdd1381046d93a70f053945adba635",
+    "fbccc8893bf223da/result.json": "8e97a2a6c65db907d88f53d5821399a7c39e4efa705212c62199e13fac559de5",
+    "fbccc8893bf223da/token_ids.json": "551407beea563fd0c21ff43f4c5d901cff0d767c1488f441d0a5cd7cc06e9daa",
+    "fc2f0b31303f81ad/config.json": "fc2f0b31303f81ad7116084e6f018b43ed47b74d438a54e560efbdb0b1267ce7",
+    "fc2f0b31303f81ad/margin_outcome.json": "617617f54cc0f05420fcb7161b5b8e51c5178af7b6ce604b6d0dc79760d89e07",
+    "fc2f0b31303f81ad/result.json": "691a93c470d939a127523f4f2ef88cbc2278132a62db0239947cbf8a2bc18b8b",
+    "fc2f0b31303f81ad/token_ids.json": "67f8ac7850ce7ee4aeaa6d21163233e2e75be4eaee333e31b1b3cb0693445021",
+    "fe463f3e6ce6be2d/config.json": "fe463f3e6ce6be2d1b832dbc520f1c854c8ad79e77947d436ef7e1b82da98a85",
+    "fe463f3e6ce6be2d/margin_outcome.json": "fd2feb52df5e7bd7a0ee6ad2c5734e41d27c256d72fc5a9aa3f9740643274cd8",
+    "fe463f3e6ce6be2d/result.json": "bc10980977728dc53cce5e2bd3b0d4164a0c467ff187ac088dab42ef4f6df491",
+    "fe463f3e6ce6be2d/token_ids.json": "d6033e93edff4f7e47164c48f45906770ffb8b91e9b35361561f52717590b51d",
+    "fe49ab8dc5141d0c/config.json": "fe49ab8dc5141d0c6259c16a9cf7ba0f9b9190f00fc0e01ac8f26a5ec6afa5aa",
+    "fe49ab8dc5141d0c/margin_outcome.json": "95d916bce90b4c1d4ae0d1cb093f0b92972f2851e7281453483953147f94bdd9",
+    "fe49ab8dc5141d0c/result.json": "fbe2239f5a4e2197e089e4198950ad89c91a8094ce48304caa1f197faa8c6a8e",
+    "fe49ab8dc5141d0c/token_ids.json": "564e6e72ac4aff47ddd74299f9521e5f61d1492c4af35e4cbdf574d1f0f488d0",
+    "febce25ec8493804/config.json": "febce25ec8493804e1a1f95896870daf0b5f6862469b1de5cc174f71d59f2fdf",
+    "febce25ec8493804/margin_outcome.json": "724bc77b4d72031eea3cfe362f39edff8128847c89a144c5ed3803d5b69bb2c5",
+    "febce25ec8493804/result.json": "99fdec94eb8c752be123f16570c8eaea1ff3e9c7dd9c08d8af9974ede880f709",
+    "febce25ec8493804/token_ids.json": "f797b6dba3612d4471ed7002d49f261c557c7dda79527952f13e318526139d72",
+    "ff11a95eb54e0f10/config.json": "ff11a95eb54e0f10a9728f3dca19737c6ec7873420d1f4fccdebbc1ea63164f5",
+    "ff11a95eb54e0f10/margin_outcome.json": "676d4c8d3afd157118075bdf7eba33778b1a35be9f2795630803e99bd9ffe99d",
+    "ff11a95eb54e0f10/result.json": "efa125ae38b83a3052d7d1a97dc78d8e65e6a0b2fb90fbecbce2e2e0de845c92",
+    "ff11a95eb54e0f10/token_ids.json": "9565d00282cbf999544a0ef73a4edb297f38da33708f3a92eb2a2c09a539677f",
+    "ff24432980b9c711/config.json": "ff24432980b9c7117416a0faae969e62ec12ebbc617ab6aa401f5a44def0ecd6",
+    "ff24432980b9c711/margin_outcome.json": "687d370a5389ee318c182194b813e4e228e6e4908b23f747079c94b233f8132f",
+    "ff24432980b9c711/result.json": "ad04d9014d1ebe58316bbacd97ab7fb091957118dbcefc7ad10b97d08518714d",
+    "ff24432980b9c711/token_ids.json": "3a95ec29d1cc51883dfc87b8a5fa0214d436de24eb1b6b987beb5bb1bac2d765"
+  },
+  "source_inventory_sha256": "bd1bd96158080a61e41780bd1d04feb18da53feee5182a1493b49049b8fd1986",
+  "status": "verified",
+  "test_access": "none"
+}
