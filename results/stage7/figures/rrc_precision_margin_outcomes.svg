@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-label="RRC precision margin outcomes">
+<rect x="0" y="0" width="1000" height="650" fill="#ffffff"/>
+<text x="35.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#111827">RRC precision margin outcomes</text>
+<text x="35.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#6b7280">16 validation article groups per LM and margin; failures are not dropped</text>
+<text x="290.00" y="96.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#111827">Llama-3.2-3B</text>
+<rect x="80.00" y="110.00" width="420.00" height="390.00" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="0" opacity="1.0"/>
+<line x1="80.00" y1="500.00" x2="500.00" y2="500.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="72.00" y="505.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">0</text>
+<line x1="80.00" y1="402.50" x2="500.00" y2="402.50" stroke="#e5e7eb" stroke-width="1"/>
+<text x="72.00" y="407.50" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">4</text>
+<line x1="80.00" y1="305.00" x2="500.00" y2="305.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="72.00" y="310.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">8</text>
+<line x1="80.00" y1="207.50" x2="500.00" y2="207.50" stroke="#e5e7eb" stroke-width="1"/>
+<text x="72.00" y="212.50" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">12</text>
+<line x1="80.00" y1="110.00" x2="500.00" y2="110.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="72.00" y="115.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">16</text>
+<rect x="106.67" y="207.50" width="52.00" height="292.50" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="106.67" y="158.75" width="52.00" height="48.75" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="106.67" y="158.75" width="52.00" height="0.00" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="106.67" y="110.00" width="52.00" height="48.75" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="132.67" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">0</text>
+<rect x="185.33" y="183.12" width="52.00" height="316.88" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="185.33" y="110.00" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="185.33" y="110.00" width="52.00" height="0.00" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="185.33" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="211.33" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">10</text>
+<rect x="264.00" y="183.12" width="52.00" height="316.88" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="264.00" y="110.00" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="264.00" y="110.00" width="52.00" height="0.00" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="264.00" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="290.00" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">20</text>
+<rect x="342.67" y="183.12" width="52.00" height="316.88" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="342.67" y="110.00" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="342.67" y="110.00" width="52.00" height="0.00" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="342.67" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="368.67" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">40</text>
+<rect x="421.33" y="183.12" width="52.00" height="316.88" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="421.33" y="110.00" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="421.33" y="110.00" width="52.00" height="0.00" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="421.33" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="447.33" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">60</text>
+<text x="290.00" y="547.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">precision_margin</text>
+<text x="770.00" y="96.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#111827">Qwen3-4B-Base</text>
+<rect x="560.00" y="110.00" width="420.00" height="390.00" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="0" opacity="1.0"/>
+<line x1="560.00" y1="500.00" x2="980.00" y2="500.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="552.00" y="505.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">0</text>
+<line x1="560.00" y1="402.50" x2="980.00" y2="402.50" stroke="#e5e7eb" stroke-width="1"/>
+<text x="552.00" y="407.50" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">4</text>
+<line x1="560.00" y1="305.00" x2="980.00" y2="305.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="552.00" y="310.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">8</text>
+<line x1="560.00" y1="207.50" x2="980.00" y2="207.50" stroke="#e5e7eb" stroke-width="1"/>
+<text x="552.00" y="212.50" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">12</text>
+<line x1="560.00" y1="110.00" x2="980.00" y2="110.00" stroke="#e5e7eb" stroke-width="1"/>
+<text x="552.00" y="115.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#6b7280">16</text>
+<rect x="586.67" y="231.88" width="52.00" height="268.12" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="586.67" y="158.75" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="586.67" y="134.38" width="52.00" height="24.38" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="586.67" y="110.00" width="52.00" height="24.38" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="612.67" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">0</text>
+<rect x="665.33" y="207.50" width="52.00" height="292.50" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="665.33" y="134.38" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="665.33" y="110.00" width="52.00" height="24.38" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="665.33" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="691.33" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">10</text>
+<rect x="744.00" y="207.50" width="52.00" height="292.50" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="744.00" y="134.38" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="744.00" y="110.00" width="52.00" height="24.38" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="744.00" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="770.00" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">20</text>
+<rect x="822.67" y="207.50" width="52.00" height="292.50" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="822.67" y="134.38" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="822.67" y="110.00" width="52.00" height="24.38" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="822.67" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="848.67" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">40</text>
+<rect x="901.33" y="207.50" width="52.00" height="292.50" fill="#059669" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="901.33" y="134.38" width="52.00" height="73.12" fill="#d97706" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="901.33" y="110.00" width="52.00" height="24.38" fill="#dc2626" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<rect x="901.33" y="110.00" width="52.00" height="0.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="0" opacity="0.85"/>
+<text x="927.33" y="522.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">60</text>
+<text x="770.00" y="547.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">precision_margin</text>
+<rect x="130.00" y="590.00" width="16.00" height="16.00" fill="#059669" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="154.00" y="603.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Exact</text>
+<rect x="335.00" y="590.00" width="16.00" height="16.00" fill="#d97706" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="359.00" y="603.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Soft</text>
+<rect x="540.00" y="590.00" width="16.00" height="16.00" fill="#dc2626" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="564.00" y="603.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Nontermination</text>
+<rect x="745.00" y="590.00" width="16.00" height="16.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="769.00" y="603.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Precision failure</text>
+</svg>

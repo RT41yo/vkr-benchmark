@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-label="RoBERTa training Qwen3-4B-Base">
+<rect x="0" y="0" width="1000" height="720" fill="#ffffff"/>
+<text x="40.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#111827">RoBERTa training — Qwen3-4B-Base</text>
+<text x="40.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#6b7280">Primary 4-epoch runs; seed 713 is the frozen selected checkpoint</text>
+<rect x="105.00" y="90.00" width="820.00" height="235.00" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="0" opacity="1.0"/>
+<line x1="105.00" y1="305.48" x2="925.00" y2="305.48" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="310.48" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.40</text>
+<line x1="105.00" y1="228.55" x2="925.00" y2="228.55" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="233.55" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.50</text>
+<line x1="105.00" y1="151.62" x2="925.00" y2="151.62" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="156.62" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.60</text>
+<line x1="105.00" y1="74.70" x2="925.00" y2="74.70" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="79.70" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.70</text>
+<line x1="105.00" y1="325.00" x2="105.00" y2="330.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="105.00" y="347.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">1</text>
+<line x1="378.33" y1="325.00" x2="378.33" y2="330.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="378.33" y="347.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">2</text>
+<line x1="651.67" y1="325.00" x2="651.67" y2="330.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="651.67" y="347.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">3</text>
+<line x1="925.00" y1="325.00" x2="925.00" y2="330.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="925.00" y="347.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">4</text>
+<text x="51.00" y="207.50" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#6b7280" transform="rotate(-90 51 207.5)">Mean batch loss</text>
+<rect x="105.00" y="405.00" width="820.00" height="235.00" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="0" opacity="1.0"/>
+<line x1="105.00" y1="626.09" x2="925.00" y2="626.09" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="631.09" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.700</text>
+<line x1="105.00" y1="530.09" x2="925.00" y2="530.09" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="535.09" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.750</text>
+<line x1="105.00" y1="434.09" x2="925.00" y2="434.09" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="439.09" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.800</text>
+<line x1="105.00" y1="640.00" x2="105.00" y2="645.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="105.00" y="662.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">1</text>
+<line x1="378.33" y1="640.00" x2="378.33" y2="645.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="378.33" y="662.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">2</text>
+<line x1="651.67" y1="640.00" x2="651.67" y2="645.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="651.67" y="662.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">3</text>
+<line x1="925.00" y1="640.00" x2="925.00" y2="645.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="925.00" y="662.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#6b7280">4</text>
+<text x="515.00" y="684.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#6b7280">Epoch</text>
+<text x="51.00" y="522.50" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#6b7280" transform="rotate(-90 51 522.5)">Validation ROC-AUC</text>
+<polyline points="105.00,105.39 378.33,158.89 651.67,219.91 925.00,272.67" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="105.39" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="378.33" cy="158.89" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="651.67" cy="219.91" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="925.00" cy="272.67" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<polyline points="105.00,592.00 378.33,494.62 651.67,460.50 925.00,455.85" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="592.00" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="378.33" cy="494.62" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="651.67" cy="460.50" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="925.00" cy="455.85" r="3.2" fill="#2563eb" stroke="none" stroke-width="1"/>
+<polyline points="105.00,120.61 378.33,193.60 651.67,245.66 925.00,308.22" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="120.61" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<circle cx="378.33" cy="193.60" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<circle cx="651.67" cy="245.66" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<circle cx="925.00" cy="308.22" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<polyline points="105.00,491.14 378.33,467.72 651.67,468.99 925.00,466.92" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="491.14" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<circle cx="378.33" cy="467.72" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<circle cx="651.67" cy="468.99" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<circle cx="925.00" cy="466.92" r="3.2" fill="#dc2626" stroke="none" stroke-width="1"/>
+<polyline points="105.00,115.96 378.33,169.93 651.67,240.49 925.00,309.61" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="115.96" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<circle cx="378.33" cy="169.93" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<circle cx="651.67" cy="240.49" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<circle cx="925.00" cy="309.61" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<polyline points="105.00,549.63 378.33,490.01 651.67,456.06 925.00,453.00" fill="none" stroke="#059669" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="549.63" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<circle cx="378.33" cy="490.01" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<circle cx="651.67" cy="456.06" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<circle cx="925.00" cy="453.00" r="4.0" fill="#059669" stroke="none" stroke-width="1"/>
+<line x1="650.00" y1="55.00" x2="678.00" y2="55.00" stroke="#2563eb" stroke-width="2.2"/>
+<text x="685.00" y="60.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">seed 711</text>
+<line x1="755.00" y1="55.00" x2="783.00" y2="55.00" stroke="#dc2626" stroke-width="2.2"/>
+<text x="790.00" y="60.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">seed 712</text>
+<line x1="860.00" y1="55.00" x2="888.00" y2="55.00" stroke="#059669" stroke-width="4"/>
+<text x="895.00" y="60.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#111827">seed 713</text>
+</svg>

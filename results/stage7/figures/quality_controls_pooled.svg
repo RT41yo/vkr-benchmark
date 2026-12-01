@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-label="Stage 7 pooled detector and quality control ROC-AUC">
+<rect x="0" y="0" width="1000" height="620" fill="#ffffff"/>
+<text x="35.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#111827">Stage 7 pooled detector and quality-control ROC-AUC</text>
+<text x="35.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#6b7280">95% article-cluster bootstrap CI; shuffled-label is a negative control</text>
+<rect x="100.00" y="90.00" width="830.00" height="400.00" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="0" opacity="1.0"/>
+<line x1="100.00" y1="490.00" x2="930.00" y2="490.00" stroke="#e5e7eb" stroke-width="1.3"/>
+<text x="90.00" y="495.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.4</text>
+<line x1="100.00" y1="423.33" x2="930.00" y2="423.33" stroke="#9ca3af" stroke-width="1.3" stroke-dasharray="5 5"/>
+<text x="90.00" y="428.33" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.5</text>
+<line x1="100.00" y1="356.67" x2="930.00" y2="356.67" stroke="#e5e7eb" stroke-width="1.3"/>
+<text x="90.00" y="361.67" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.6</text>
+<line x1="100.00" y1="290.00" x2="930.00" y2="290.00" stroke="#e5e7eb" stroke-width="1.3"/>
+<text x="90.00" y="295.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.7</text>
+<line x1="100.00" y1="223.33" x2="930.00" y2="223.33" stroke="#e5e7eb" stroke-width="1.3"/>
+<text x="90.00" y="228.33" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.8</text>
+<line x1="100.00" y1="156.67" x2="930.00" y2="156.67" stroke="#e5e7eb" stroke-width="1.3"/>
+<text x="90.00" y="161.67" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.9</text>
+<line x1="100.00" y1="90.00" x2="930.00" y2="90.00" stroke="#e5e7eb" stroke-width="1.3"/>
+<text x="90.00" y="95.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">1.0</text>
+<rect x="198.40" y="222.41" width="58.00" height="267.59" fill="#2563eb" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="227.40" y1="231.27" x2="227.40" y2="212.86" stroke="#111827" stroke-width="1.5"/>
+<line x1="221.40" y1="231.27" x2="233.40" y2="231.27" stroke="#111827" stroke-width="1.5"/>
+<line x1="221.40" y1="212.86" x2="233.40" y2="212.86" stroke="#111827" stroke-width="1.5"/>
+<text x="227.40" y="214.41" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.801</text>
+<rect x="268.40" y="291.08" width="58.00" height="198.92" fill="#dc2626" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="297.40" y1="305.15" x2="297.40" y2="275.56" stroke="#111827" stroke-width="1.5"/>
+<line x1="291.40" y1="305.15" x2="303.40" y2="305.15" stroke="#111827" stroke-width="1.5"/>
+<line x1="291.40" y1="275.56" x2="303.40" y2="275.56" stroke="#111827" stroke-width="1.5"/>
+<text x="297.40" y="283.08" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.698</text>
+<rect x="338.40" y="337.00" width="58.00" height="153.00" fill="#059669" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="367.40" y1="350.22" x2="367.40" y2="322.49" stroke="#111827" stroke-width="1.5"/>
+<line x1="361.40" y1="350.22" x2="373.40" y2="350.22" stroke="#111827" stroke-width="1.5"/>
+<line x1="361.40" y1="322.49" x2="373.40" y2="322.49" stroke="#111827" stroke-width="1.5"/>
+<text x="367.40" y="329.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.630</text>
+<rect x="408.40" y="439.01" width="58.00" height="50.99" fill="#7c3aed" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="437.40" y1="453.24" x2="437.40" y2="425.19" stroke="#111827" stroke-width="1.5"/>
+<line x1="431.40" y1="453.24" x2="443.40" y2="453.24" stroke="#111827" stroke-width="1.5"/>
+<line x1="431.40" y1="425.19" x2="443.40" y2="425.19" stroke="#111827" stroke-width="1.5"/>
+<text x="437.40" y="431.01" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.476</text>
+<text x="332.40" y="518.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">Llama-3.2-3B</text>
+<rect x="563.60" y="234.64" width="58.00" height="255.36" fill="#2563eb" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="592.60" y1="245.44" x2="592.60" y2="223.03" stroke="#111827" stroke-width="1.5"/>
+<line x1="586.60" y1="245.44" x2="598.60" y2="245.44" stroke="#111827" stroke-width="1.5"/>
+<line x1="586.60" y1="223.03" x2="598.60" y2="223.03" stroke="#111827" stroke-width="1.5"/>
+<text x="592.60" y="226.64" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.783</text>
+<rect x="633.60" y="283.74" width="58.00" height="206.26" fill="#dc2626" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="662.60" y1="299.92" x2="662.60" y2="267.05" stroke="#111827" stroke-width="1.5"/>
+<line x1="656.60" y1="299.92" x2="668.60" y2="299.92" stroke="#111827" stroke-width="1.5"/>
+<line x1="656.60" y1="267.05" x2="668.60" y2="267.05" stroke="#111827" stroke-width="1.5"/>
+<text x="662.60" y="275.74" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.709</text>
+<rect x="703.60" y="345.80" width="58.00" height="144.20" fill="#059669" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="732.60" y1="366.61" x2="732.60" y2="323.78" stroke="#111827" stroke-width="1.5"/>
+<line x1="726.60" y1="366.61" x2="738.60" y2="366.61" stroke="#111827" stroke-width="1.5"/>
+<line x1="726.60" y1="323.78" x2="738.60" y2="323.78" stroke="#111827" stroke-width="1.5"/>
+<text x="732.60" y="337.80" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.616</text>
+<rect x="773.60" y="413.26" width="58.00" height="76.74" fill="#7c3aed" stroke="none" stroke-width="1" rx="3" opacity="0.82"/>
+<line x1="802.60" y1="432.44" x2="802.60" y2="394.23" stroke="#111827" stroke-width="1.5"/>
+<line x1="796.60" y1="432.44" x2="808.60" y2="432.44" stroke="#111827" stroke-width="1.5"/>
+<line x1="796.60" y1="394.23" x2="808.60" y2="394.23" stroke="#111827" stroke-width="1.5"/>
+<text x="802.60" y="405.26" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#111827">0.515</text>
+<text x="697.60" y="518.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">Qwen3-4B-Base</text>
+<rect x="140.00" y="548.00" width="16.00" height="16.00" fill="#2563eb" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="164.00" y="561.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">RoBERTa E4</text>
+<rect x="345.00" y="548.00" width="16.00" height="16.00" fill="#dc2626" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="369.00" y="561.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">TF-IDF + LR</text>
+<rect x="550.00" y="548.00" width="16.00" height="16.00" fill="#059669" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="574.00" y="561.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Length-only</text>
+<rect x="755.00" y="548.00" width="16.00" height="16.00" fill="#7c3aed" stroke="none" stroke-width="1" rx="2" opacity="1.0"/>
+<text x="779.00" y="561.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Shuffled-label</text>
+<text x="35.00" y="512.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#6b7280">Chance reference: ROC-AUC = 0.5</text>
+</svg>

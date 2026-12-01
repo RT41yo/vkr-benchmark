@@ -1,0 +1,51 @@
+{
+  "figure_count": 11,
+  "figure_sha256": {
+    "confusion_matrix_roberta_llama-3.2-3b.svg": "1694d78b03e4f07c000ae2b1c05beb3846a05479833d808a46f9ffe3e98c8295",
+    "confusion_matrix_roberta_qwen3-4b-base.svg": "bb9be5a0971ba012b8802b3d47467a9531da5d863c410aaa8cb9ff361e8806ba",
+    "quality_controls_pooled.svg": "07ddc33f7b854cfd24446e5aed5f0f7c39a6dff5ba30eca3c33e4e42f8b5e1f6",
+    "roberta_e4_vs_e8_validation.svg": "179f25faf7fa06d1e186a5cbd05b5f18923fd90cb16c764bc96031b5cede2dc0",
+    "roberta_training_llama-3.2-3b.svg": "f90577352d76ebc7554ccca2be8c5627dc37c532189e792de976f302569a4096",
+    "roberta_training_qwen3-4b-base.svg": "66978c7ef3ac3e9ec61530054ef5b78f35aafeb69b885e25a4218704b7fa095e",
+    "roc_curve_llama-3.2-3b.svg": "abff595607fefcef322e7924383f8d5b6979797a69620e749e5b5222014bc177",
+    "roc_curve_qwen3-4b-base.svg": "411b14aa779a11054e48cb3a3f8b8da819089565375f100992f6bafaddf53829",
+    "rrc_interval_width_diagnostic.svg": "fbe3aed86abda635bb527af28f980b40b69f18c6e786a362a6acab5d3d88aadc",
+    "rrc_precision_margin_outcomes.svg": "f9f60c1b829033aefc17fb75cf31f58a99f953722bbc0a71ab6779245f274d88",
+    "tokenization_decode_cross_tab.svg": "92a3234bb251f189cad0964d22c84748b123c81b55b3fcb90e3b85edb45c2675"
+  },
+  "input_sha256": {
+    "results/stage7/analysis/ac_precision_analysis.json": "0e0d1122685a944cb3bb053406b6665b068a970d852c6e63a48df8260a983445",
+    "results/stage7/analysis/rrc_numerical_llama-3.2-3b.json": "3dcfaca97ad94a0acda56c3dd090b858067d208e2f3a0f2733a2f263e8252e1d",
+    "results/stage7/analysis/rrc_numerical_qwen3-4b-base.json": "b2b802fbea0d87e57ab950126c9b9a3b095032889d4ae8edb10cc87257d00d10",
+    "results/stage7/analysis/rrc_precision_margin_analysis.json": "25d03c7a5932181a4e4659ad5e1a61e3147b526738e8edd9a78d6c09629fb20f",
+    "results/stage7/analysis/rrc_unmatched_length.json": "93d8160b046a421b9191a3917856b99fb86dbd8916939bf2aa66f859fca6c000",
+    "results/stage7/analysis/tokenization_analysis.json": "90328040c06ac195d1f308224ca67e1819a47dc8e6dfb60bbdc2ac68ef76fd02",
+    "results/stage7/checkpoints/roberta/llama-3.2-3b/seed-711/summary.json": "8380b66e2c7118e23796705c90f2fee737840b2cc568799653b200a5d41156d1",
+    "results/stage7/checkpoints/roberta/llama-3.2-3b/seed-712/summary.json": "20d031faa26ccdabf5c40fc56788535cbbf7b2f721131b6452ce7987ed461f29",
+    "results/stage7/checkpoints/roberta/llama-3.2-3b/seed-713/summary.json": "ee51f03275ea328a6ca2b9ee7798d894b2121ec21ab40822e4a9c279c3091f4c",
+    "results/stage7/checkpoints/roberta/qwen3-4b-base/seed-711/summary.json": "ed142586782f09a6c226330541c8d4ce6c32cc2f285c4d8c3df7b47249d12826",
+    "results/stage7/checkpoints/roberta/qwen3-4b-base/seed-712/summary.json": "1a04484a2e8d1004d099a6c03c70540fe729b18dab0261669f602fc3fa6ae5d2",
+    "results/stage7/checkpoints/roberta/qwen3-4b-base/seed-713/summary.json": "2cbc250a3f04f56e71c7797a1a473c406ff18d4eb95cbb0c675465e82e74d61d",
+    "results/stage7/checkpoints/roberta_epochs8/llama-3.2-3b/seed-711/summary.json": "c3478fe5898f04166f687e89ffb7c81d09f4ec5ad9d5f56ee21acffe6bf5be08",
+    "results/stage7/checkpoints/roberta_epochs8/llama-3.2-3b/seed-712/summary.json": "319e6b83baae9dba4918dff129b29a8cf07d8785ae2f38f02e256384d9cba8ba",
+    "results/stage7/checkpoints/roberta_epochs8/llama-3.2-3b/seed-713/summary.json": "f45bbd689c0c136a6f48757a0ec7b66ac2f65c75c0696ac46313dba456effe48",
+    "results/stage7/checkpoints/roberta_epochs8/qwen3-4b-base/seed-711/summary.json": "38a24a8548008c5e5f2cfe5c67b201a4d1d6d58838a3bd9416ac05b0267185e4",
+    "results/stage7/checkpoints/roberta_epochs8/qwen3-4b-base/seed-712/summary.json": "891174e6f8a80fdf64d705259d348c29b174a19106eea67bf49bb17f8c82c3fe",
+    "results/stage7/checkpoints/roberta_epochs8/qwen3-4b-base/seed-713/summary.json": "0177359459e153fd0431910017b63cf547d88c458a20d3de6731d3027436c75a",
+    "results/stage7/final_evaluation_lock.json": "ba88ee49f92d7c12b64c7baad7329e10f6af463ab8b0857d2f27e900ed2654ce",
+    "results/stage7/final_evaluation_report.json": "9249515e6a4d2e49a71d0d7a50acbbfc0065a98f57533990f0c86d157e6987b9",
+    "results/stage7/predictions/raw/final_test_predictions.jsonl": "fc321b9f0d1dd2d7ad2c15376e19e6f872764beb20c426b58e39a83ed622f521",
+    "results/stage7/quality_controls_report.json": "20963abc38b30bac4d4c9fa54f8ca370e517b4ff804f7b95a9db13b6a5a56035",
+    "results/stage7/roberta_epochs8_comparison.json": "f63797ffd2c1180a159230f22f31ab80012e57bff7a771bc446984f325016c89",
+    "results/stage7/roberta_primary_audit.json": "bdcdd4443418e2d6b529d1cdea334ba23c08523c6e5e12614fb2aea6e54d37f5"
+  },
+  "notes": [
+    "Training curves use frozen local summary.json histories verified against the primary audit and E8 comparison.",
+    "ROC curves use the frozen final_test_predictions.jsonl scores; no score inversion or threshold tuning is performed.",
+    "Confusion matrices use thresholds selected on pooled validation in the frozen final evaluation report.",
+    "RRC interval width is a targeted validation diagnostic and is not the termination predicate itself."
+  ],
+  "schema_version": "stage7.visualization_manifest.v1",
+  "scope": "derived figures only; no inference/training/test selection",
+  "status": "verified"
+}
