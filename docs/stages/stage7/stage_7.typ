@@ -66,7 +66,7 @@
 #align(center)[
   #text(size: 23pt, weight: "bold", fill: accent)[Этап 7 ВКР] \
   #v(5pt)
-  #text(size: 16pt, weight: "bold")[Эмпирический стегоанализ и особенности реализации]
+  #text(size: 16pt, weight: "bold")[Эмпирический стегоанализ и особенности программной реализации]
   #v(14pt)
   #text(size: 12pt)[RoBERTa + TF-IDF · 15 рабочих точек · 2 языковые модели]
   #v(22pt)
@@ -79,51 +79,49 @@
 // ===================================
 // 1
 // ===================================
-#slide-title[Экспериментальный дизайн и изоляция test]
+#slide-title[Экспериментальный дизайн]
 
-#grid(columns: (1.03fr, 0.97fr), gutter: 12pt,
+#grid(columns: (1fr, 1fr), gutter: 12pt,
   card("Что проверяем")[
     Stage 7 отвечает на два вопроса:
 
-    #v(4pt)
-    *1. Обнаружимость.* Можно ли по одному только транспортируемому тексту отличить stegotext от обычной генерации той же LM?
+    #v(5pt)
+    *1. Обнаружимость:* можно ли обнаружить наличие скрытого сообщения, анализируя только передаваемый текст?
 
     #v(5pt)
-    *2. Реализационные факторы.* Насколько на распределение и надежность влияют precision, tokenization, text-channel roundtrip, политика длины и численная арифметика RRC?
+    *2. Программная реализация:* насколько результаты стеганографических методов зависят от особенностей их программной реализации?
+    - вычислительная точность Arithmetic Coding;
+    - точность интервальной арифметики RRC;
+    - влияние повторной токенизации текста;
+    - влияние длины текста на обнаружимость и др.
 
-    #v(7pt)
-    Детектор — *passive, text-only, prompt-unaware*: без prompt, token IDs, method ID, secret/key, KL/PPL/BER и статуса декодирования.
+    #v(5pt)
+    Детектор анализирует только сам сгенерированный текст. Ему не передаются промпт, идентификаторы токенов, название стегометода, секретный ключ, значения метрик KL/PPL/BER или информация о том, удалось ли восстановить секрет.
   ],
 
   card("Данные и split")[
-    *External test = frozen Stage 6*:
-
-    #v(2pt)
-    1800 stegotexts + matched ordinary covers. \
-    Все 97 hard failures сохранены в test.
+    *Итоговая (тестовая) проверка проводилась на полностью зафиксированной выборке Stage 6, которая не использовалась при обучении детектора*:
 
     #v(5pt)
-    *Train:* 2880 пар. \
+    Тестовая выборка содержит 1800 стеготекстов и соответствующие им обычные тексты, сгенерированные в тех же условиях (в том числе в тестовую выборку включены все 97 случаев, где извлечение секрета завершилось ошибкой - чтобы оценка обнаружимости отражала реальное поведение методов, включая неудачные запуски).
+
+    #v(5pt)
+    *Train:* 2880 пар (стеготекст - обычный текст). \
     *Validation:* 959 пар. \
     *External test:* 1800 пар. \
-    *Всего:* 5639 matched pairs / 11278 texts.
+    *Всего:* 5639 пар / 11278 текстов.
 
     #v(5pt)
-    Разделение выполнено по article groups; test не использовался ни для обучения, ни для выбора seed/epoch/threshold.
+    Выборки были разделены по группам статей, чтобы тексты из одной статьи не попадали одновременно в обучение и тестирование.
   ],
 )
 
-#v(8pt)
 #grid(columns: (1fr, 1fr, 1fr), gutter: 8pt,
-  goodbox[#align(center)[#text(size: 18pt, weight: "bold", fill: good)[15] #small[ рабочих точек]]],
-  goodbox[#align(center)[#text(size: 18pt, weight: "bold", fill: good)[2] #small[ языковые модели]]],
-  goodbox[#align(center)[#text(size: 18pt, weight: "bold", fill: good)[24] #small[ test article groups]]],
+  goodbox[#align(center)[#text(size: 18pt, weight: "bold", fill: good)[15] \ #small[ рабочих точек]]],
+  goodbox[#align(center)[#text(size: 18pt, weight: "bold", fill: good)[2] \ #small[ языковые модели]]],
+  goodbox[#align(center)[#text(size: 18pt, weight: "bold", fill: good)[152] #small[ статьи CNN/DailyMail \ 96 train · 32 validation · 24 test]]],
 )
 
-#v(7pt)
-#note[
-  #small[*Pre-test lock:* frozen checkpoint и все правила финальной оценки были зафиксированы до открытия external Stage-6 test.]
-]
 #pagebreak()
 
 
@@ -132,74 +130,65 @@
 // ===================================
 #slide-title[Обучение основного RoBERTa-детектора]
 
-#grid(columns: (1fr, 1fr), gutter: 10pt,
+#grid(columns: (1fr, 1fr), gutter: 1pt,
   [
-    #fig("../../../results/stage7/figures/roberta_training_llama-3.2-3b.svg", h: 225pt)
+    #fig("roberta_training_llama-3.2-3b.svg", h: 265pt)
     #align(center)[#tiny[Llama-3.2-3B: mean batch loss и validation ROC-AUC по seeds 711/712/713]]
   ],
   [
-    #fig("../../../results/stage7/figures/roberta_training_qwen3-4b-base.svg", h: 225pt)
+    #fig("roberta_training_qwen3-4b-base.svg", h: 265pt)
     #align(center)[#tiny[Qwen3-4B-Base: mean batch loss и validation ROC-AUC по seeds 711/712/713]]
   ],
 )
 
-#v(5pt)
-#grid(columns: (1.1fr, 0.9fr), gutter: 10pt,
-  note[
-    #small[
-      Основной classifier: `FacebookAI/roberta-base`, max length 512, AdamW `2e-5`, effective batch 32, максимум 4 эпохи. \
-      *Все 6 primary runs достигли best validation ROC-AUC на эпохе 4.*
-    ]
-  ],
-  goodbox[
-    #small[
-      *Frozen checkpoint:* seed *713*, epoch *4* для обеих LM. \
-      Validation ROC-AUC: *0.8032* Llama и *0.7902* Qwen.
-    ]
-  ],
-)
+#note[
+  #small[
+    *Основной стегодетектор* - модель FacebookAI/roberta-base
+    (максимальная длина входа - 512 токенов, оптимизатор AdamW с шагом обучения 2e-5, эффективный батч - 32, для каждого запуска - не более 4 эпох обучения).
+    Итоговая версия детектора выбрана по результатам валидации: seed = 713, 4-я эпоха. \
+    *Validation ROC-AUC: 0.8032 Llama и 0.7902 Qwen*
+  ]
+]
 #pagebreak()
 
 
 // ===================================
 // 3
 // ===================================
-#slide-title[External test: pooled обнаружимость]
+#slide-title[Итоговый тест: общая обнаружимость]
 
-#grid(columns: (0.8fr, 1.2fr), gutter: 11pt,
-  card("Pooled ROC-AUC")[
+#grid(columns: (0.5fr, 1.5fr), gutter: 10pt,
+  card("Общий ROC-AUC")[
     #table(
-      columns: (0.38fr, 0.31fr, 0.31fr),
+      columns: (0.3fr, 0.3fr, 0.4fr),
       stroke: 0.28pt,
       inset: 4pt,
-      table.header([*LM*], [*TF-IDF*], [*RoBERTa*]),
+      table.header([*Модель*], [*TF-IDF*], [*RoBERTa*]),
       [Llama], [0.6984], [*0.8014*],
       [Qwen], [0.7094], [*0.7830*],
     )
 
     #v(8pt)
     #small[
-      RoBERTa заметно сильнее char TF-IDF baseline на обеих LM.
+      RoBERTa лучше различает обычные и стеганографические тексты, чем базовый классификатор TF-IDF, на обеих языковых моделях.
 
       #v(5pt)
-      95% CI рассчитаны article-cluster bootstrap: *2000* resamples по *24* test articles.
+      95% доверительные интервалы рассчитаны методом bootstrap: *2000* повторных выборок по *24* исходным статьям тестовой выборки.
 
       #v(5pt)
-      Balanced accuracy RoBERTa: *0.7449* Llama и *0.7250* Qwen.
+      Balanced accuracy RoBERTa: \ *0.7449* для Llama; \ *0.7250* для Qwen.
     ]
   ],
   [
-    #grid(columns: (1fr, 1fr), gutter: 7pt,
-      [#fig("../../../results/stage7/figures/roc_curve_llama-3.2-3b.svg", h: 205pt)],
-      [#fig("../../../results/stage7/figures/roc_curve_qwen3-4b-base.svg", h: 205pt)],
+    #grid(columns: (1fr, 1fr), gutter: 1pt,
+      [#fig("roc_curve_llama-3.2-3b.svg", h: 290pt)],
+      [#fig("roc_curve_qwen3-4b-base.svg", h: 290pt)],
     )
-    #align(center)[#tiny[Pooled ROC curves; threshold для confusion matrix выбран только по validation.]]
   ],
 )
 
-#v(7pt)
 #note[
-  #small[*Интерпретация:* detector signal существует на обеих LM, но pooled AUC — агрегат. Основной научный результат Stage 7 — pointwise оценка всех 15 рабочих точек.]
+  #small[*Примечание*: в совокупности методов детектор видит стеганографический сигнал. Но насколько обнаружим конкретный метод, эти два графика не показывают. Для этого нужна метрика ROC-AUC каждой рабочей точки отдельно.]
 ]
 #pagebreak()
 
@@ -207,26 +196,22 @@
 // ===================================
 // 4
 // ===================================
-#slide-title[Confusion matrices при frozen validation threshold]
+#slide-title[Confusion matrices]
 
-#grid(columns: (1fr, 1fr), gutter: 12pt,
+#grid(columns: (1fr, 1fr), gutter: 1pt,
   [
-    #fig("../../../results/stage7/figures/confusion_matrix_roberta_llama-3.2-3b.svg", h: 225pt)
-    #align(center)[#tiny[Llama-3.2-3B · balanced accuracy = 0.7449]]
+    #fig("confusion_matrix_roberta_llama-3.2-3b.svg", h: 275pt)
   ],
   [
-    #fig("../../../results/stage7/figures/confusion_matrix_roberta_qwen3-4b-base.svg", h: 225pt)
-    #align(center)[#tiny[Qwen3-4B-Base · balanced accuracy = 0.7250]]
+    #fig("confusion_matrix_roberta_qwen3-4b-base.svg", h: 275pt)
   ],
 )
 
-#v(6pt)
 #note[
-  #small[Матрицы используют *единственный threshold на LM*, выбранный по pooled validation balanced accuracy до открытия test. Threshold не подбирался отдельно для методов или рабочих точек.]
+  #small[При выбранном пороге RoBERTa уверенно распознает обычные тексты, но часть стеготекстов пропускает: 35.6% для Llama и 42.4% для Qwen отнесены к обычным текстам.]
 ]
 
-#v(6pt)
-#tiny[ROC-AUC остается основной threshold-free метрикой обнаружимости; confusion matrix показывает практическое поведение уже при одном заранее зафиксированном пороге.]
+#tiny[Порог классификации заранее выбран по проверочной выборке: 0.488 для Llama и 0.531 для Qwen. После этого значения не изменялись при оценке на итоговом тесте.]
 #pagebreak()
 
 
@@ -235,65 +220,54 @@
 // ===================================
 #slide-title[Обнаружимость зависит от метода и рабочей точки]
 
-#grid(columns: (1fr, 1fr), gutter: 9pt,
+#grid(columns: (1fr, 1fr), gutter: 1pt,
   [
-    #fig("../../../results/stage7/analysis/roc_auc_llama-3.2-3b.svg", h: 235pt)
-    #align(center)[#tiny[Llama-3.2-3B: RoBERTa ROC-AUC и 95% CI]]
+    #fig("roc_auc_llama-3.2-3b.svg", h: 285pt)
   ],
   [
-    #fig("../../../results/stage7/analysis/roc_auc_qwen3-4b-base.svg", h: 235pt)
-    #align(center)[#tiny[Qwen3-4B-Base: RoBERTa ROC-AUC и 95% CI]]
+    #fig("roc_auc_qwen3-4b-base.svg", h: 285pt)
   ],
 )
 
-#v(4pt)
-#grid(columns: (1fr, 1fr), gutter: 10pt,
-  warnbox[
-    #small[
-      *Высокая обнаружимость:* Bins, большая часть Huffman и часть DAIRstega — ROC-AUC часто > 0.9.
-    ]
-  ],
-  goodbox[
-    #small[
-      *Около случайного уровня:* ADG, Discop, RRC и AC `p32-k50000` во многих случаях находятся около ROC-AUC 0.5.
-    ]
-  ],
-)
+#warnbox[
+  #small[
+    *Высокая обнаружимость:* Bins, большая часть Huffman и часть DAIRstega (ROC-AUC часто > 0.9). \
+    *Низкая обнаружимость:* ADG, Discop, RRC и AC `p32-k50000` во многих случаях находятся около ROC-AUC 0.5 (случайное угадывание).
+  ]
+]
 
-#v(5pt)
-#tiny[ROC-AUC около 0.5 означает неуспех данного detector family в данном protocol, а не доказательство perfect security. Значения < 0.5 не инвертируются post hoc.]
+#tiny[ROC-AUC около 0.5 означает неуспех (случайное угадывание) данного детектора, а не доказательство высокой безопасности стегометода.]
 #pagebreak()
 
 
 // ===================================
 // 6
 // ===================================
-#slide-title[Quality controls: что именно детектор использует]
+#slide-title[На каких признаках работает детектор (на примере Bins)]
 
-#grid(columns: (1.15fr, 0.85fr), gutter: 11pt,
+#grid(columns: (1.3fr, 0.7fr), gutter: 5pt,
   [
-    #fig("../../../results/stage7/figures/quality_controls_pooled.svg", h: 235pt)
+    #fig("quality_controls_pooled.svg", h: 300pt)
   ],
   card("Два контрольных эксперимента")[
-    *Length-only classifier* получает только:
-    character count, word count и RoBERTa token count.
+    *1. Классификатор только по длине* получает три признака:
+    число символов, число слов и число токенов RoBERTa.
 
-    #v(4pt)
-    ROC-AUC: *0.6295* Llama, *0.6163* Qwen. \
-    Значит, длина несет часть диагностического сигнала, но не объясняет основной RoBERTa result.
+    #v(1pt)
+    ROC-AUC: \ *0.6295* для Llama; *0.6163* для Qwen. \
+    Длина текста помогает различать обычные и стеганографические тексты, но сама по себе не объясняет результат RoBERTa.
 
-    #v(7pt)
-    *Shuffled-label TF-IDF:* train labels заранее перемешаны, тексты не меняются.
+    #v(1pt)
+    *2. Контроль с перемешанными метками:* при обучении метки «обычный / стеготекст» случайно перемешиваются, а сами тексты остаются прежними.
 
-    #v(4pt)
-    Test ROC-AUC: *0.4765* Llama, *0.5151* Qwen. \
-    После разрушения связи text ↔ label устойчивый положительный signal исчезает.
+    #v(1pt)
+    ROC-AUC: \ *0.4765* для Llama; *0.5151* для Qwen. \
+    После разрушения настоящей связи между текстом и его классом результат становится близок к случайному угадыванию.
   ],
 )
 
-#v(6pt)
 #note[
-  #small[Для отдельных Bins-точек длина сама по себе очень информативна; для RRC length-only ROC-AUC остается около 0.45–0.47. Поэтому length confound нужно учитывать *по рабочим точкам*, а не только pooled.]
+  #small[Влияние длины различается между методами: для некоторых точек Bins длина уже хорошо различает классы, а для RRC ROC-AUC только по длине остается около 0.45-0.47. Поэтому влияние длины нужно проверять отдельно для каждой рабочей точки.]
 ]
 #pagebreak()
 
@@ -301,35 +275,35 @@
 // ===================================
 // 7
 // ===================================
-#slide-title[Tokenization и надежность текстового канала]
+#slide-title[Токенизация и надежность передачи стеготекста]
 
-#grid(columns: (1.05fr, 0.95fr), gutter: 12pt,
+#grid(columns: (1fr, 1fr), gutter: 10pt,
   [
-    #fig("../../../results/stage7/figures/tokenization_decode_cross_tab.svg", h: 235pt)
+    #fig("tokenization_decode_cross_tab.svg", h: 260pt)
   ],
-  card("Read-only audit всех 1800 Stage-6 runs")[
-    *1481 / 1800* — token sequence сохранилась точно. \
-    *319 / 1800* — token mismatch после
-    `token IDs → text → retokenization → IDs`.
+  card("Проверка всех 1800 запусков этапа 6")[
+    *1481 / 1800* - после передачи текста последовательность токенов сохранилась без изменений. \
+    *319 / 1800* - после преобразования
+    `токены → текст → повторная токенизация`
+    последовательность токенов изменилась.
 
-    #v(6pt)
-    Decode outcome:
+    #v(1pt)
+    Результат восстановления секрета:
 
-    *1482* exact secret \
-    *221* soft failure \
-    *97* hard failure
+    *1482* - секрет восстановлен точно; \
+    *221* - декодирование завершилось, но секрет восстановлен неверно; \
+    *97* - декодирование завершилось ошибкой.
 
-    #v(6pt)
-    Все *1481 token-exact* runs восстановили secret точно.
+    #v(1pt)
+    Во всех *1481* случаях без изменения токенов секрет восстановлен точно.
 
-    Среди *319 mismatches*:
-    *1 exact*, *221 soft*, *97 hard*.
+    Среди *319* случаев с изменением токенов: \
+    *1 точное восстановление*; \ *221 неверное*; \ *97 ошибок*.
   ],
 )
 
-#v(6pt)
 #warnbox[
-  #small[*Вывод:* token mismatch очень сильно ассоциирован с ошибками извлечения. Это наблюдаемая связь; причинность без отдельного controlled direct-token replay не утверждается.]
+  #small[Стегокодер работает с токенами, а по каналу передается обычный текст. После повторной токенизации в 17.7% запусков последовательность токенов изменилась. Когда токены сохранялись, секрет восстанавливался во всех случаях; когда менялись - почти всегда возникала ошибка. Поэтому токенизация является важным практическим фактором надежности текстового стегоканала.]
 ]
 #pagebreak()
 
@@ -337,34 +311,35 @@
 // ===================================
 // 8
 // ===================================
-#slide-title[Вычислительная точность: Arithmetic Coding и RRC]
+#slide-title[Вычислительная точность: Arithmetic Coding (AC) и Rotation Range Coding (RRC)]
 
-#grid(columns: (1fr, 1fr), gutter: 10pt,
-  card("Arithmetic Coding: precision 16 / 32 / 48")[
+#grid(columns: (1.2fr, 0.8fr), gutter: 5pt,
+  card("AC: precision 16 / 32 / 48")[
     #grid(columns: (1fr, 1fr), gutter: 3pt,
-      [#fig("../../../results/stage7/analysis/ac_precision_kl.svg", h: 112pt)],
-      [#fig("../../../results/stage7/analysis/ac_precision_tvd.svg", h: 112pt)],
+      [#fig("ac_precision_kl.svg", h: 170pt)],
+      [#fig("ac_precision_tvd.svg", h: 170pt)],
     )
 
     #small[
-      При `top_k = 2048` precision 16 дает устойчиво большее искажение, чем precision 32. \
-      Для p48−p32 exploratory intervals включают 0: улучшение p48 над p32 не установлено.
+      Для AC при top_k = 2048 использование 16-битной точности заметно сильнее искажает исходное распределение языковой модели, чем 32-битная точность \
+      
+      Переход с 32 до 48 бит немного уменьшает KL и TVD, но на нашей выборке нельзя уверенно утверждать, что это улучшение устойчиво.
     ]
   ],
 
   card("RRC: precision_margin 0 / 10 / 20 / 40 / 60")[
-    #fig("../../../results/stage7/figures/rrc_precision_margin_outcomes.svg", h: 180pt)
+    #fig("rrc_precision_margin_outcomes.svg", h: 180pt)
 
-    #small[
-      160 planned runs: 152 completed, 123 exact, 29 soft failures, 5 nonterminations, 3 precision failures. \
-      *Все 3 precision failures — только margin 0.*
+    #tiny[
+      Для RRC было запланировано 160 запусков, среди которых: \ 123 (Exact) - секрет восстановлен точно; \ 29 (Soft failure) - секрет восстановлен неверно; \ 5 (Nontermination) - не завершили встраивание за 2048 токенов; \ *3 (Precision failure)* - ошибка недостаточной численной точности \
+      *(возникли только при precision_margin = 0).*
     ]
-  ],
+  ]
 )
 
 #v(5pt)
 #note[
-  #small[На наблюдаемой выборке margin 10 уже совпадает с frozen margin 40 по jointly completed trajectories, но универсальная достаточность не доказана. В benchmark остается консервативный `precision_margin = 40`.]
+  #small[В AC исследовалась разрядность дискретного кодирующего диапазона, а в RRC - запас точности высокоточной Decimal-арифметики. Низкая точность AC усиливает искажение распределения; недостаточный запас точности RRC может приводить к схлопыванию числовых интервалов и ошибке вычислений.]
 ]
 #pagebreak()
 
@@ -372,28 +347,25 @@
 // ===================================
 // 9
 // ===================================
-#slide-title[RRC: Decimal, FP64 и Qwen nontermination]
+#slide-title[RRC: численная точность и незавершившийся запуск Qwen]
 
-#grid(columns: (1.15fr, 0.85fr), gutter: 11pt,
+#grid(columns: (1.4fr, 0.6fr), gutter: 11pt,
   [
-    #fig("../../../results/stage7/figures/rrc_interval_width_diagnostic.svg", h: 240pt)
+    #fig("rrc_interval_width_diagnostic.svg", h: 300pt)
   ],
-  card("Что показала targeted диагностика")[
-    *Decimal* используется для высокоточной интервальной арифметики RRC. В normalized FP64 cumulative partition крайне малые положительные вероятности могут получить zero-width interval; при Decimal precision 349 на исследованных probes таких потерь нет.
+  card("Что показала отдельная диагностика")[
+    На проблемном примере Qwen `s7p0082` RRC воспроизводимо достигает максимума *2048 токенов*, но так и не завершает встраивание секрета.
 
-    #v(6pt)
-    Проблемный Qwen prompt `s7p0082` воспроизводимо не завершает embedding за 2048 токенов.
+    #v(2pt)
+    После примерно 512-го токена Qwen почти всегда выбирает один наиболее вероятный токен. Такая генерация приносит очень мало новой информации: за следующие 1536 токенов интервал сузился всего примерно на *0.835 бита*.
 
-    #v(5pt)
-    После шага 512 распределение практически схлопывается на max-probability token; за следующие 1536 токенов интервал сужается всего примерно на *0.835 bit*.
-
-    #v(5pt)
-    Numerical residual порядка `1e-13` bit не поддерживает гипотезу, что именно Decimal rounding вызывает этот cutoff.
+    #v(2pt)
+    Проблема в данном запуске в том, что распределение самой Qwen стало почти детерминированным и генерация практически перестала приносить информацию.
   ],
 )
 
 #v(5pt)
-#tiny[Это targeted diagnostic одной trajectory: он объясняет наблюдаемый случай, но не оценивает частоту такой проблемы на генеральной совокупности prompts.]
+#tiny[Это диагностика одного воспроизводимого проблемного запуска. Она объясняет данный случай, но не показывает, насколько часто такое поведение возникает на других промптах.]
 #pagebreak()
 
 
@@ -403,37 +375,47 @@
 #slide-title[Итоги этапа 7]
 
 #grid(columns: (1fr, 1fr), gutter: 11pt,
-  card("Главные эмпирические выводы")[
-    1. Обнаружимость существенно зависит от *метода и operating point*.
+  card("Главные выводы")[
+    1. Способность детектора распознать стеготекст сильно зависит от *конкретного метода и его параметров*.
 
-    #v(4pt)
-    2. Высокое distribution distortion у Bins/Huffman и части DAIRstega сопровождается высокой обнаружимостью; ADG, Discop, RRC и широкий AC point часто находятся около ROC-AUC 0.5.
+    #v(3pt)
+    2. В целом, чем сильнее стегометод изменяет исходное распределение языковой модели, тем легче его обнаружить. Bins, большинство Huffman и часть DAIRstega хорошо распознаются; ADG, Discop, RRC и AC находятся ближе к случайному распознаванию.
 
-    #v(4pt)
-    3. Length-only QC показывает реальный, но неполный confound.
+    #v(3pt)
+    3. Длина текста действительно помогает различать обычные и стеганографические тексты, но сама по себе не объясняет результат основного детектора.
 
-    #v(4pt)
-    4. Практическая надежность определяется не только теорией распределений: tokenization, precision, termination behavior и length policy являются самостоятельными факторами.
+    #v(3pt)
+    4. Надежность стегоканала зависит не только от теории метода. На практике важны повторная токенизация, численная точность, длина текста и способность метода завершить встраивание.
   ],
 
-  card("Что передается в Stage 8")[
-    * Frozen Stage-6 operating points. \
-    * 30 pointwise RoBERTa ROC-AUC + CI. \
-    * TF-IDF baseline и QC results. \
-    * Tokenization/text-channel limitations. \
-    * AC/RRC precision diagnostics. \
-    * RRC length/nontermination diagnostics.
+  card("Что используется на этапе 8")[
+    Те же *15 рабочих конфигураций* этапа 6 без повторной настройки.
 
-    #v(8pt)
-    *Не выполняем на Stage 7:* Pareto selection, weighted ranking, composite score и выбор «лучшего» метода.
+    #v(3pt)
+    ROC-AUC для каждой конфигурации на Llama и Qwen: всего *30 результатов* с доверительными интервалами.
+
+    #v(3pt)
+    Результаты базового TF-IDF и контрольных экспериментов.
+
+    #v(3pt)
+    Результаты проверки токенизации и передачи текста.
+
+    #v(3pt)
+    Результаты исследования численной точности AC и RRC.
+
+    #v(3pt)
+    Результаты проверки длины и незавершения RRC.
+
+    #v(19pt)
+    На этапе 8: \ многокритериальная оценка стегометодов в единых условиях.
   ],
 )
 
 #v(8pt)
 #goodbox[
   #small[
-    *Stage 7 завершает ось эмпирической необнаружимости и фиксирует реализационные ограничения.* \
-    Stage 8 объединит эти результаты с емкостью, искажением, надежностью и вычислительной стоимостью в итоговый многокритериальный анализ.
+    *Этап 7 добавляет к бенчмарку практическую оценку обнаружимости стеготекста и показывает важные ограничения реализации.* \
+    
+    На этапе 8 объединяем обнаружимость с емкостью, искажением распределения, надежностью, качеством текста и вычислительной стоимостью.
   ]
 ]
-#pagebreak()
