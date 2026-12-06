@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="RoBERTa E4 vs E8 validation ablation">
+<rect x="0" y="0" width="1000" height="520" fill="#ffffff"/>
+<text x="40.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#111827">RoBERTa E4 vs E8 validation ablation</text>
+<text x="40.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#6b7280">Validation-only; E8 uses a different 8-epoch linear LR schedule and does not replace the primary detector</text>
+<rect x="105.00" y="95.00" width="820.00" height="320.00" fill="#ffffff" stroke="#d1d5db" stroke-width="1" rx="0" opacity="1.0"/>
+<line x1="105.00" y1="365.91" x2="925.00" y2="365.91" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="370.91" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.780</text>
+<line x1="105.00" y1="296.73" x2="925.00" y2="296.73" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="301.73" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.790</text>
+<line x1="105.00" y1="227.56" x2="925.00" y2="227.56" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="232.56" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.800</text>
+<line x1="105.00" y1="158.38" x2="925.00" y2="158.38" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="163.38" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.810</text>
+<line x1="105.00" y1="89.21" x2="925.00" y2="89.21" stroke="#e5e7eb" stroke-width="1"/>
+<text x="95.00" y="94.21" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#6b7280">0.820</text>
+<line x1="222.14" y1="239.20" x2="222.14" y2="192.79" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="222.14" cy="239.20" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="222.14" cy="192.79" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="222.14" y="435.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">711</text>
+<line x1="339.29" y1="244.04" x2="339.29" y2="232.96" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="339.29" cy="244.04" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="339.29" cy="232.96" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="339.29" y="435.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">712</text>
+<text x="339.29" y="460.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">Llama-3.2-3B</text>
+<line x1="456.43" y1="205.61" x2="456.43" y2="164.17" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="456.43" cy="205.61" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="456.43" cy="164.17" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="456.43" y="435.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">713</text>
+<line x1="573.57" y1="305.94" x2="573.57" y2="227.43" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="573.57" cy="305.94" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="573.57" cy="227.43" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="573.57" y="435.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">711</text>
+<line x1="690.71" y1="345.83" x2="690.71" y2="328.43" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="690.71" cy="345.83" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="690.71" cy="328.43" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="690.71" y="435.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">712</text>
+<text x="690.71" y="460.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#111827">Qwen3-4B-Base</text>
+<line x1="807.86" y1="295.69" x2="807.86" y2="310.61" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="807.86" cy="295.69" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="807.86" cy="310.61" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="807.86" y="435.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#6b7280">713</text>
+<circle cx="670.00" cy="55.00" r="5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="684.00" y="60.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">Primary E4</text>
+<circle cx="790.00" cy="55.00" r="5" fill="#dc2626" stroke="none" stroke-width="1"/>
+<text x="804.00" y="60.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#111827">E8 ablation</text>
+<text x="515.00" y="485.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#6b7280">Seed</text>
+<text x="43.00" y="255.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#6b7280" transform="rotate(-90 43 255.0)">Validation ROC-AUC</text>
+</svg>

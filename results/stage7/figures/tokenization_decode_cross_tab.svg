@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500" role="img" aria-label="Tokenization versus decode outcome">
+<rect x="0" y="0" width="820" height="500" fill="#ffffff"/>
+<text x="35.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#111827">Tokenization vs decode outcome — all 1800 Stage-6 runs</text>
+<text x="35.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#6b7280">Observed association only; no direct-token causal replay in this study</text>
+<text x="317.50" y="115.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#111827">Exact secret</text>
+<text x="482.50" y="115.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#111827">Soft failure</text>
+<text x="647.50" y="115.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#111827">Hard failure</text>
+<text x="220.00" y="195.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">Token IDs exact</text>
+<text x="220.00" y="315.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#111827">Token mismatch</text>
+<rect x="235.00" y="130.00" width="165.00" height="120.00" fill="#dcfce7" stroke="#ffffff" stroke-width="3" rx="0" opacity="0.95"/>
+<text x="317.50" y="198.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#111827">1481</text>
+<rect x="400.00" y="130.00" width="165.00" height="120.00" fill="#f3f4f6" stroke="#ffffff" stroke-width="3" rx="0" opacity="0.35"/>
+<text x="482.50" y="198.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#111827">0</text>
+<rect x="565.00" y="130.00" width="165.00" height="120.00" fill="#f3f4f6" stroke="#ffffff" stroke-width="3" rx="0" opacity="0.35"/>
+<text x="647.50" y="198.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#111827">0</text>
+<rect x="235.00" y="250.00" width="165.00" height="120.00" fill="#f3f4f6" stroke="#ffffff" stroke-width="3" rx="0" opacity="0.3655909910100423"/>
+<text x="317.50" y="318.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#111827">1</text>
+<rect x="400.00" y="250.00" width="165.00" height="120.00" fill="#fee2e2" stroke="#ffffff" stroke-width="3" rx="0" opacity="0.5817767441941134"/>
+<text x="482.50" y="318.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#111827">221</text>
+<rect x="565.00" y="250.00" width="165.00" height="120.00" fill="#fee2e2" stroke="#ffffff" stroke-width="3" rx="0" opacity="0.5035534534469879"/>
+<text x="647.50" y="318.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#111827">97</text>
+<text x="35.00" y="420.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#6b7280">Exact token channel: 1481/1481 secret-exact. Mismatched token channel: 1 exact, 221 soft, 97 hard.</text>
+</svg>

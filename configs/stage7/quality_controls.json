@@ -1,0 +1,37 @@
+{
+  "schema_version": "stage7.quality_controls.v1",
+  "dataset_sha256": "43ea3b2ded135a8004a2ada7f3c3897ee3873baf0cd9283408418f99298587d9",
+  "final_evaluation_report_sha256": "9249515e6a4d2e49a71d0d7a50acbbfc0065a98f57533990f0c86d157e6987b9",
+  "final_test_predictions_sha256": "fc321b9f0d1dd2d7ad2c15376e19e6f872764beb20c426b58e39a83ed622f521",
+  "length_only": {
+    "features": ["character_count", "word_count", "roberta_token_count_with_special_tokens"],
+    "standardize": true,
+    "logistic_regression_C": 1.0,
+    "logistic_regression_max_iter": 2000,
+    "solver": "lbfgs"
+  },
+  "shuffled_label": {
+    "shuffle_scope": "train_labels_only",
+    "shuffle_seeds": {
+      "meta-llama/Llama-3.2-3B": 751,
+      "Qwen/Qwen3-4B-Base": 752
+    },
+    "analyzer": "char",
+    "ngram_range": [3, 5],
+    "min_df": 2,
+    "max_features": 100000,
+    "sublinear_tf": true,
+    "logistic_regression_C": 1.0,
+    "logistic_regression_max_iter": 2000,
+    "class_weight": null
+  },
+  "bootstrap": {
+    "unit": "article_id",
+    "resamples": 2000,
+    "seed": 731,
+    "confidence": 0.95,
+    "method": "percentile",
+    "shared_draws": true
+  },
+  "test_used_for_selection": false
+}
