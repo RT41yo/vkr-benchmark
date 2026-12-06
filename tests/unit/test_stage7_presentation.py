@@ -14,7 +14,7 @@ def _text() -> str:
 def test_stage7_presentation_has_title_and_ten_numbered_slides() -> None:
     text = _text()
     assert "Этап 7 ВКР" in text
-    assert "Эмпирический стегоанализ и особенности реализации" in text
+    assert "Эмпирический стегоанализ и особенности программной реализации" in text
     assert text.count("#slide-title[") == 10
 
 
@@ -29,7 +29,7 @@ def test_stage7_presentation_figure_references_exist() -> None:
 
 def test_stage7_presentation_preserves_stage8_boundary() -> None:
     text = _text()
-    assert "Pareto selection" in text
-    assert "weighted ranking" in text
-    assert "выбор «лучшего» метода" in text
-    assert "Stage 8" in text
+    assert "На этапе 7 не выбираем «лучший» метод" in text
+    assert "Итоговая многокритериальная оценка выполняется на этапе 8" in text
+    assert "15 рабочих конфигураций" in text
+    assert "без повторной настройки" in text

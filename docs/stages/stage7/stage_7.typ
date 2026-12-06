@@ -132,11 +132,11 @@
 
 #grid(columns: (1fr, 1fr), gutter: 1pt,
   [
-    #fig("roberta_training_llama-3.2-3b.svg", h: 265pt)
+    #fig("../../../results/stage7/figures/roberta_training_llama-3.2-3b.svg", h: 265pt)
     #align(center)[#tiny[Llama-3.2-3B: mean batch loss и validation ROC-AUC по seeds 711/712/713]]
   ],
   [
-    #fig("roberta_training_qwen3-4b-base.svg", h: 265pt)
+    #fig("../../../results/stage7/figures/roberta_training_qwen3-4b-base.svg", h: 265pt)
     #align(center)[#tiny[Qwen3-4B-Base: mean batch loss и validation ROC-AUC по seeds 711/712/713]]
   ],
 )
@@ -181,8 +181,8 @@
   ],
   [
     #grid(columns: (1fr, 1fr), gutter: 1pt,
-      [#fig("roc_curve_llama-3.2-3b.svg", h: 290pt)],
-      [#fig("roc_curve_qwen3-4b-base.svg", h: 290pt)],
+      [#fig("../../../results/stage7/figures/roc_curve_llama-3.2-3b.svg", h: 290pt)],
+      [#fig("../../../results/stage7/figures/roc_curve_qwen3-4b-base.svg", h: 290pt)],
     )
   ],
 )
@@ -200,10 +200,10 @@
 
 #grid(columns: (1fr, 1fr), gutter: 1pt,
   [
-    #fig("confusion_matrix_roberta_llama-3.2-3b.svg", h: 275pt)
+    #fig("../../../results/stage7/figures/confusion_matrix_roberta_llama-3.2-3b.svg", h: 275pt)
   ],
   [
-    #fig("confusion_matrix_roberta_qwen3-4b-base.svg", h: 275pt)
+    #fig("../../../results/stage7/figures/confusion_matrix_roberta_qwen3-4b-base.svg", h: 275pt)
   ],
 )
 
@@ -222,10 +222,10 @@
 
 #grid(columns: (1fr, 1fr), gutter: 1pt,
   [
-    #fig("roc_auc_llama-3.2-3b.svg", h: 285pt)
+    #fig("../../../results/stage7/analysis/roc_auc_llama-3.2-3b.svg", h: 285pt)
   ],
   [
-    #fig("roc_auc_qwen3-4b-base.svg", h: 285pt)
+    #fig("../../../results/stage7/analysis/roc_auc_qwen3-4b-base.svg", h: 285pt)
   ],
 )
 
@@ -247,7 +247,7 @@
 
 #grid(columns: (1.3fr, 0.7fr), gutter: 5pt,
   [
-    #fig("quality_controls_pooled.svg", h: 300pt)
+    #fig("../../../results/stage7/figures/quality_controls_pooled.svg", h: 300pt)
   ],
   card("Два контрольных эксперимента")[
     *1. Классификатор только по длине* получает три признака:
@@ -279,7 +279,7 @@
 
 #grid(columns: (1fr, 1fr), gutter: 10pt,
   [
-    #fig("tokenization_decode_cross_tab.svg", h: 260pt)
+    #fig("../../../results/stage7/figures/tokenization_decode_cross_tab.svg", h: 260pt)
   ],
   card("Проверка всех 1800 запусков этапа 6")[
     *1481 / 1800* - после передачи текста последовательность токенов сохранилась без изменений. \
@@ -316,8 +316,8 @@
 #grid(columns: (1.2fr, 0.8fr), gutter: 5pt,
   card("AC: precision 16 / 32 / 48")[
     #grid(columns: (1fr, 1fr), gutter: 3pt,
-      [#fig("ac_precision_kl.svg", h: 170pt)],
-      [#fig("ac_precision_tvd.svg", h: 170pt)],
+      [#fig("../../../results/stage7/analysis/ac_precision_kl.svg", h: 170pt)],
+      [#fig("../../../results/stage7/analysis/ac_precision_tvd.svg", h: 170pt)],
     )
 
     #small[
@@ -328,7 +328,7 @@
   ],
 
   card("RRC: precision_margin 0 / 10 / 20 / 40 / 60")[
-    #fig("rrc_precision_margin_outcomes.svg", h: 180pt)
+    #fig("../../../results/stage7/figures/rrc_precision_margin_outcomes.svg", h: 180pt)
 
     #tiny[
       Для RRC было запланировано 160 запусков, среди которых: \ 123 (Exact) - секрет восстановлен точно; \ 29 (Soft failure) - секрет восстановлен неверно; \ 5 (Nontermination) - не завершили встраивание за 2048 токенов; \ *3 (Precision failure)* - ошибка недостаточной численной точности \
@@ -351,7 +351,7 @@
 
 #grid(columns: (1.4fr, 0.6fr), gutter: 11pt,
   [
-    #fig("rrc_interval_width_diagnostic.svg", h: 300pt)
+    #fig("../../../results/stage7/figures/rrc_interval_width_diagnostic.svg", h: 300pt)
   ],
   card("Что показала отдельная диагностика")[
     На проблемном примере Qwen `s7p0082` RRC воспроизводимо достигает максимума *2048 токенов*, но так и не завершает встраивание секрета.
@@ -406,8 +406,9 @@
     #v(3pt)
     Результаты проверки длины и незавершения RRC.
 
-    #v(19pt)
-    На этапе 8: \ многокритериальная оценка стегометодов в единых условиях.
+    #v(12pt)
+    *На этапе 7 не выбираем «лучший» метод.* \
+    Итоговая многокритериальная оценка выполняется на этапе 8.
   ],
 )
 
