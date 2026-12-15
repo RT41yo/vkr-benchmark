@@ -1,0 +1,1490 @@
+{
+  "directions": {
+    "auc_distance_to_chance": "min",
+    "ber_mean_ok": "min",
+    "bits_per_token_mean": "max",
+    "bits_per_token_median": "max",
+    "decode_ms_per_token_median": "min",
+    "encode_ms_per_token_mean": "min",
+    "encode_ms_per_token_median": "min",
+    "entropy_utilization_median": "max",
+    "exact_roundtrip_rate": "max",
+    "kl_ref_to_stego_full_mean_bits": "min",
+    "kl_ref_to_stego_infinite_rate_ok": "min",
+    "kl_stego_to_ref_mean_bits_median": "min",
+    "payload_bits_per_second_decode_median": "max",
+    "payload_bits_per_second_encode_median": "max",
+    "ppl_raw_lm_mean": "min",
+    "ppl_raw_lm_median": "min",
+    "tvd_mean_mean": "min",
+    "tvd_mean_median": "min"
+  },
+  "front_definitions": [
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median"
+      ],
+      "id": "capacity_tvd",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "kl_ref_to_stego_full_mean_bits"
+      ],
+      "id": "capacity_forward_kl",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "kl_stego_to_ref_mean_bits_median"
+      ],
+      "id": "capacity_reverse_kl",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "ppl_raw_lm_median"
+      ],
+      "id": "capacity_ppl",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "id": "capacity_auc_distance",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "exact_roundtrip_rate"
+      ],
+      "id": "capacity_exact",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "ber_mean_ok"
+      ],
+      "id": "capacity_ber",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "encode_ms_per_token_median"
+      ],
+      "id": "capacity_encode_time",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "decode_ms_per_token_median"
+      ],
+      "id": "capacity_decode_time",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "payload_bits_per_second_encode_median"
+      ],
+      "id": "capacity_encode_throughput",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "payload_bits_per_second_decode_median"
+      ],
+      "id": "capacity_decode_throughput",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "entropy_utilization_median"
+      ],
+      "id": "capacity_entropy_utilization",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "kl_ref_to_stego_infinite_rate_ok"
+      ],
+      "id": "capacity_forward_infinite_rate",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "id": "core",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "id": "detectability_aware",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "id": "core_near_zero",
+      "near_zero_tvd": true,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "id": "detectability_near_zero",
+      "near_zero_tvd": true,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "id": "core_streaming",
+      "near_zero_tvd": false,
+      "scope": "streaming_only"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "id": "detectability_streaming",
+      "near_zero_tvd": false,
+      "scope": "streaming_only"
+    },
+    {
+      "fields": [
+        "bits_per_token_mean",
+        "tvd_mean_mean",
+        "ppl_raw_lm_mean",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_mean"
+      ],
+      "id": "core_mean",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "kl_stego_to_ref_mean_bits_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "id": "core_reverse_kl",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "kl_ref_to_stego_full_mean_bits",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "id": "core_forward_kl",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "decode_ms_per_token_median"
+      ],
+      "id": "core_decode_time",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "payload_bits_per_second_encode_median"
+      ],
+      "id": "core_throughput",
+      "near_zero_tvd": false,
+      "scope": "all"
+    },
+    {
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median"
+      ],
+      "id": "capacity_tvd_near_zero",
+      "near_zero_tvd": true,
+      "scope": "all"
+    }
+  ],
+  "fronts": [
+    {
+      "front": "capacity_tvd",
+      "members": [
+        "bins/b6",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 13,
+      "n_edges": 67,
+      "n_missing": 0,
+      "n_nondominated": 2,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_forward_kl",
+      "members": [
+        "bins/b6",
+        "discop/default",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 12,
+      "n_edges": 90,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_reverse_kl",
+      "members": [
+        "bins/b6",
+        "discop/default",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 12,
+      "n_edges": 66,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_ppl",
+      "members": [
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b6",
+        "dairstega/a8-b1-k100",
+        "huffman/e2",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 7,
+      "n_edges": 19,
+      "n_missing": 0,
+      "n_nondominated": 8,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_auc_distance",
+      "members": [
+        "adg/default",
+        "bins/b6",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 12,
+      "n_edges": 63,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_exact",
+      "members": [
+        "arithmetic_coding/p32-k128",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 10,
+      "n_edges": 34,
+      "n_missing": 0,
+      "n_nondominated": 5,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_ber",
+      "members": [
+        "arithmetic_coding/p32-k2048",
+        "bins/b6",
+        "dairstega/a32-b05-k100",
+        "discop/default",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 10,
+      "n_edges": 32,
+      "n_missing": 0,
+      "n_nondominated": 5,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_encode_time",
+      "members": [
+        "bins/b4",
+        "bins/b6",
+        "huffman/e2"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 12,
+      "n_edges": 45,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_decode_time",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 14,
+      "n_edges": 47,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_encode_throughput",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 14,
+      "n_edges": 68,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_decode_throughput",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 14,
+      "n_edges": 72,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_entropy_utilization",
+      "members": [
+        "arithmetic_coding/p32-k50000",
+        "bins/b6",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 12,
+      "n_edges": 92,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_forward_infinite_rate",
+      "members": [
+        "bins/b6",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 13,
+      "n_edges": 91,
+      "n_missing": 0,
+      "n_nondominated": 2,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "detectability_aware",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_near_zero",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "detectability_near_zero",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_streaming",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 14
+    },
+    {
+      "front": "detectability_streaming",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 14
+    },
+    {
+      "front": "core_mean",
+      "members": [
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_reverse_kl",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_forward_kl",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_decode_time",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_throughput",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a32-b05-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 0,
+      "n_edges": 0,
+      "n_missing": 0,
+      "n_nondominated": 15,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_tvd_near_zero",
+      "members": [
+        "bins/b6",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "n_dominated": 13,
+      "n_edges": 67,
+      "n_missing": 0,
+      "n_nondominated": 2,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_tvd",
+      "members": [
+        "bins/b6",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 12,
+      "n_edges": 59,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_forward_kl",
+      "members": [
+        "bins/b6",
+        "discop/default",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 12,
+      "n_edges": 89,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_reverse_kl",
+      "members": [
+        "bins/b6",
+        "discop/default",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 11,
+      "n_edges": 57,
+      "n_missing": 0,
+      "n_nondominated": 4,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_ppl",
+      "members": [
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 6,
+      "n_edges": 18,
+      "n_missing": 0,
+      "n_nondominated": 9,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_auc_distance",
+      "members": [
+        "adg/default",
+        "bins/b4",
+        "bins/b6",
+        "discop/default",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 9,
+      "n_edges": 48,
+      "n_missing": 0,
+      "n_nondominated": 6,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_exact",
+      "members": [
+        "arithmetic_coding/p32-k128",
+        "bins/b4",
+        "bins/b6",
+        "discop/default",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 9,
+      "n_edges": 38,
+      "n_missing": 0,
+      "n_nondominated": 6,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_ber",
+      "members": [
+        "bins/b4",
+        "bins/b6",
+        "discop/default",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 10,
+      "n_edges": 39,
+      "n_missing": 0,
+      "n_nondominated": 5,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_encode_time",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 14,
+      "n_edges": 58,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_decode_time",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 14,
+      "n_edges": 58,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_encode_throughput",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 14,
+      "n_edges": 76,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_decode_throughput",
+      "members": [
+        "bins/b6"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 14,
+      "n_edges": 76,
+      "n_missing": 0,
+      "n_nondominated": 1,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_entropy_utilization",
+      "members": [
+        "bins/b6",
+        "huffman/e8"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 13,
+      "n_edges": 83,
+      "n_missing": 0,
+      "n_nondominated": 2,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_forward_infinite_rate",
+      "members": [
+        "bins/b6",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 13,
+      "n_edges": 90,
+      "n_missing": 0,
+      "n_nondominated": 2,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "detectability_aware",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_near_zero",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "detectability_near_zero",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_streaming",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 13,
+      "n_provisional": 0,
+      "n_selected": 14
+    },
+    {
+      "front": "detectability_streaming",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 13,
+      "n_provisional": 0,
+      "n_selected": 14
+    },
+    {
+      "front": "core_mean",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_reverse_kl",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_forward_kl",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_decode_time",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a16-b075-k100",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 1,
+      "n_edges": 1,
+      "n_missing": 0,
+      "n_nondominated": 14,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "core_throughput",
+      "members": [
+        "adg/default",
+        "arithmetic_coding/p32-k128",
+        "arithmetic_coding/p32-k2048",
+        "arithmetic_coding/p32-k50000",
+        "bins/b1",
+        "bins/b4",
+        "bins/b6",
+        "dairstega/a8-b1-k100",
+        "discop/default",
+        "huffman/e2",
+        "huffman/e4",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 2,
+      "n_edges": 2,
+      "n_missing": 0,
+      "n_nondominated": 13,
+      "n_provisional": 0,
+      "n_selected": 15
+    },
+    {
+      "front": "capacity_tvd_near_zero",
+      "members": [
+        "bins/b6",
+        "huffman/e8",
+        "rrc/payload1024-margin40"
+      ],
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "n_dominated": 12,
+      "n_edges": 59,
+      "n_missing": 0,
+      "n_nondominated": 3,
+      "n_provisional": 0,
+      "n_selected": 15
+    }
+  ],
+  "policy": {
+    "auc": "absolute distance from 0.5; raw AUC and CI unchanged; no joint uncertainty claim",
+    "dominance": "exact weak preference on every axis and strict on at least one",
+    "infinity": "positive infinity valid only for full forward KL",
+    "missing": "incomplete front marked; missing points not classified; complete-point membership provisional",
+    "near_zero": "TVD <= 1e-9 mapped to zero only for named sensitivity; transitive equivalence, not pairwise epsilon"
+  },
+  "sensitivity": [
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "detectability_aware",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_near_zero",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "detectability_near_zero",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [
+        "rrc/payload1024-margin40"
+      ],
+      "front": "core_streaming",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [
+        "rrc/payload1024-margin40"
+      ],
+      "front": "detectability_streaming",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_mean",
+      "jaccard": 0.9333333333333333,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": [
+        "adg/default"
+      ]
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_reverse_kl",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_forward_kl",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_decode_time",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_throughput",
+      "jaccard": 1.0,
+      "model_id": "meta-llama/Llama-3.2-3B",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "detectability_aware",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_near_zero",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "detectability_near_zero",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [
+        "rrc/payload1024-margin40"
+      ],
+      "front": "core_streaming",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [
+        "rrc/payload1024-margin40"
+      ],
+      "front": "detectability_streaming",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_mean",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_reverse_kl",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_forward_kl",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_decode_time",
+      "jaccard": 1.0,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": []
+    },
+    {
+      "added": [],
+      "complete": true,
+      "excluded_baseline": [],
+      "front": "core_throughput",
+      "jaccard": 0.9285714285714286,
+      "model_id": "Qwen/Qwen3-4B-Base",
+      "removed": [
+        "dairstega/a16-b075-k100"
+      ]
+    }
+  ]
+}
