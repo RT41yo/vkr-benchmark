@@ -1,7 +1,7 @@
 {
   "schema_version": "stage8.analysis_contract.v1",
   "checkpoint": "2f91dd08342d3e2d974d01979d222b99557ed660",
-  "status": "proposed_for_review",
+  "status": "active_for_dataset_build",
   "input_sha256": {
     "configs/stage7/final_evaluation.json": "56bc75b01c208c85ea6b389d4410a654b186277be27176f467f3359dbfad9a4e",
     "docs/decisions/0001-architecture-boundaries.md": "12b0253658bbecfe67e4a4933e1c43f6cffb05545cea5e31a07b653aec8335f0",
@@ -878,5 +878,11 @@
       "cross_lm": "separate detectors; compare descriptive point patterns only",
       "missing": "reject unless documented in source"
     }
+  },
+  "dataset_build": {
+    "base_checkpoint": "29951ba",
+    "pareto_execution": "not_started; tolerance dominance rule remains to be finalized before checkpoint 8.3",
+    "throughput": "reconstruct per successful run using BPT, Stage 7 sender/receiver counts, Stage 6 encode/decode ms/token; aggregate per point",
+    "diagnostic_policy": "reference frozen tables; do not copy them into primary dataset"
   }
 }
