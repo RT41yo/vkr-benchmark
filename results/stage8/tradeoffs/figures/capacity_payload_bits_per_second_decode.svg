@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img">
+<rect width="1200" height="780" fill="white"/>
+<text x="600.00" y="32.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" text-anchor="middle" font-weight="bold" fill="#18212f">Median BPT [bit/token] vs Median decode throughput [bit/s]</text>
+<text x="600.00" y="54.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#18212f">Frozen Stage 6–7 | point estimates; each panel = 15 operating points</text>
+<text x="325.00" y="85.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#18212f">Llama-3.2-3B</text>
+<line x1="90.00" y1="118.00" x2="90.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="90.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">0</text>
+<line x1="184.00" y1="118.00" x2="184.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="184.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">1.3</text>
+<line x1="278.00" y1="118.00" x2="278.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="278.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">2.6</text>
+<line x1="372.00" y1="118.00" x2="372.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="372.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">3.9</text>
+<line x1="466.00" y1="118.00" x2="466.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="466.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">5.2</text>
+<line x1="560.00" y1="118.00" x2="560.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="560.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">6.5</text>
+<line x1="90.00" y1="505.00" x2="560.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="82.00" y="509.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">-19</text>
+<line x1="90.00" y1="427.60" x2="560.00" y2="427.60" stroke="#d6dbe2" stroke-width="1"/>
+<text x="82.00" y="431.60" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">56.4</text>
+<line x1="90.00" y1="350.20" x2="560.00" y2="350.20" stroke="#d6dbe2" stroke-width="1"/>
+<text x="82.00" y="354.20" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">132</text>
+<line x1="90.00" y1="272.80" x2="560.00" y2="272.80" stroke="#d6dbe2" stroke-width="1"/>
+<text x="82.00" y="276.80" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">207</text>
+<line x1="90.00" y1="195.40" x2="560.00" y2="195.40" stroke="#d6dbe2" stroke-width="1"/>
+<text x="82.00" y="199.40" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">283</text>
+<line x1="90.00" y1="118.00" x2="560.00" y2="118.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="82.00" y="122.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">358</text>
+<line x1="90.00" y1="118.00" x2="90.00" y2="505.00" stroke="#18212f" stroke-width="1"/>
+<line x1="90.00" y1="505.00" x2="560.00" y2="505.00" stroke="#18212f" stroke-width="1"/>
+<text x="325.00" y="551.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#18212f">Median BPT [bit/token]</text>
+<g transform="translate(27 311.5) rotate(-90)"><text x="0.00" y="0.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#18212f">Median decode throughput [bit/s]</text></g>
+<line x1="162.31" y1="428.76" x2="379.23" y2="258.45" stroke="#cc79a7" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="379.23" y1="258.45" x2="523.85" y2="144.69" stroke="#cc79a7" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="220.49" y1="382.57" x2="290.82" y2="328.39" stroke="#e69f00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="290.82" y1="328.39" x2="383.89" y2="266.06" stroke="#e69f00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="315.54" y1="433.74" x2="366.24" y2="422.45" stroke="#d55e00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="366.24" y1="422.45" x2="389.26" y2="422.07" stroke="#d55e00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="132.37" y1="473.48" x2="180.38" y2="459.85" stroke="#009e73" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="180.38" y1="459.85" x2="307.21" y2="424.00" stroke="#009e73" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="277.97" cy="465.69" r="5" fill="#0072b2" stroke="white"><title>adg/default: x=2.599609375, y=19.270363914664756</title></circle>
+<line x1="277.97" y1="465.69" x2="287.97" y2="454.69" stroke="#0072b2" stroke-width="0.7"/>
+<text x="287.97" y="458.69" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#0072b2">1</text>
+<circle cx="315.54" cy="433.74" r="5" fill="#d55e00" stroke="white"><title>arithmetic_coding/p32-k128: x=3.119140625, y=50.40910765983729</title></circle>
+<line x1="315.54" y1="433.74" x2="325.54" y2="422.74" stroke="#d55e00" stroke-width="0.7"/>
+<text x="325.54" y="426.74" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d55e00">2</text>
+<circle cx="366.24" cy="422.45" r="5" fill="#d55e00" stroke="white"><title>arithmetic_coding/p32-k2048: x=3.8203125, y=61.40995010966804</title></circle>
+<line x1="366.24" y1="422.45" x2="376.24" y2="411.45" stroke="#d55e00" stroke-width="0.7"/>
+<text x="376.24" y="415.45" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d55e00">3</text>
+<circle cx="389.26" cy="422.07" r="5" fill="#d55e00" stroke="white"><title>arithmetic_coding/p32-k50000: x=4.138671875, y=61.77715277065006</title></circle>
+<line x1="389.26" y1="422.07" x2="399.26" y2="411.07" stroke="#d55e00" stroke-width="0.7"/>
+<text x="399.26" y="415.07" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d55e00">4</text>
+<circle cx="162.31" cy="428.76" r="5" fill="#cc79a7" stroke="white"><title>bins/b1: x=1.0, y=55.260621194502804</title></circle>
+<line x1="162.31" y1="428.76" x2="172.31" y2="417.76" stroke="#cc79a7" stroke-width="0.7"/>
+<text x="172.31" y="421.76" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#cc79a7">5</text>
+<circle cx="379.23" cy="258.45" r="5" fill="#cc79a7" stroke="white"><title>bins/b4: x=4.0, y=221.2323573159249</title></circle>
+<line x1="379.23" y1="258.45" x2="389.23" y2="247.45" stroke="#cc79a7" stroke-width="0.7"/>
+<text x="389.23" y="251.45" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#cc79a7">6</text>
+<circle cx="523.85" cy="144.69" r="5" fill="#cc79a7" stroke="white"><title>bins/b6: x=6.0, y=332.1027114320109</title></circle>
+<line x1="523.85" y1="144.69" x2="533.85" y2="133.69" stroke="#cc79a7" stroke-width="0.7"/>
+<text x="533.85" y="137.69" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#cc79a7">7</text>
+<circle cx="180.38" cy="459.85" r="5" fill="#009e73" stroke="white"><title>dairstega/a16-b075-k100: x=1.25, y=24.96432045426326</title></circle>
+<line x1="180.38" y1="459.85" x2="190.38" y2="448.85" stroke="#009e73" stroke-width="0.7"/>
+<text x="190.38" y="452.85" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#009e73">8</text>
+<circle cx="307.21" cy="424.00" r="5" fill="#009e73" stroke="white"><title>dairstega/a32-b05-k100: x=3.00390625, y=59.90227593613014</title></circle>
+<line x1="307.21" y1="424.00" x2="297.21" y2="413.00" stroke="#009e73" stroke-width="0.7"/>
+<text x="297.21" y="417.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#009e73">9</text>
+<circle cx="132.37" cy="473.48" r="5" fill="#009e73" stroke="white"><title>dairstega/a8-b1-k100: x=0.5859375, y=11.67786317402352</title></circle>
+<line x1="132.37" y1="473.48" x2="142.37" y2="462.48" stroke="#009e73" stroke-width="0.7"/>
+<text x="142.37" y="466.48" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#009e73">10</text>
+<circle cx="358.61" cy="473.03" r="5" fill="#56b4e9" stroke="white"><title>discop/default: x=3.71484375, y=12.116711980114019</title></circle>
+<line x1="358.61" y1="473.03" x2="368.61" y2="462.03" stroke="#56b4e9" stroke-width="0.7"/>
+<text x="368.61" y="466.03" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#56b4e9">11</text>
+<circle cx="220.49" cy="382.57" r="5" fill="#e69f00" stroke="white"><title>huffman/e2: x=1.8046875, y=100.27030648536979</title></circle>
+<line x1="220.49" y1="382.57" x2="230.49" y2="371.57" stroke="#e69f00" stroke-width="0.7"/>
+<text x="230.49" y="375.57" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#e69f00">12</text>
+<circle cx="290.82" cy="328.39" r="5" fill="#e69f00" stroke="white"><title>huffman/e4: x=2.77734375, y=153.07564690338756</title></circle>
+<line x1="290.82" y1="328.39" x2="300.82" y2="317.39" stroke="#e69f00" stroke-width="0.7"/>
+<text x="300.82" y="321.39" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#e69f00">13</text>
+<circle cx="383.89" cy="266.06" r="5" fill="#e69f00" stroke="white"><title>huffman/e8: x=4.064453125, y=213.81887019754453</title></circle>
+<line x1="383.89" y1="266.06" x2="393.89" y2="279.06" stroke="#e69f00" stroke-width="0.7"/>
+<text x="393.89" y="283.06" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#e69f00">14</text>
+<rect x="385.38" y="441.70" width="10" height="10" fill="#555555" stroke="white"><title>rrc/payload1024-margin40: x=4.154175306935256, y=37.772643550318165</title></rect>
+<line x1="390.38" y1="446.70" x2="400.38" y2="435.70" stroke="#555555" stroke-width="0.7"/>
+<text x="400.38" y="439.70" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#555555">15</text>
+<text x="325.00" y="573.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">15/15 shown; missing=0; dashed lines: within-method configurations</text>
+<text x="915.00" y="85.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#18212f">Qwen3-4B-Base</text>
+<line x1="680.00" y1="118.00" x2="680.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="680.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">0</text>
+<line x1="774.00" y1="118.00" x2="774.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="774.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">1.3</text>
+<line x1="868.00" y1="118.00" x2="868.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="868.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">2.6</text>
+<line x1="962.00" y1="118.00" x2="962.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="962.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">3.9</text>
+<line x1="1056.00" y1="118.00" x2="1056.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="1056.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">5.2</text>
+<line x1="1150.00" y1="118.00" x2="1150.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="1150.00" y="526.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">6.5</text>
+<line x1="680.00" y1="505.00" x2="1150.00" y2="505.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="672.00" y="509.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">-19</text>
+<line x1="680.00" y1="427.60" x2="1150.00" y2="427.60" stroke="#d6dbe2" stroke-width="1"/>
+<text x="672.00" y="431.60" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">56.4</text>
+<line x1="680.00" y1="350.20" x2="1150.00" y2="350.20" stroke="#d6dbe2" stroke-width="1"/>
+<text x="672.00" y="354.20" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">132</text>
+<line x1="680.00" y1="272.80" x2="1150.00" y2="272.80" stroke="#d6dbe2" stroke-width="1"/>
+<text x="672.00" y="276.80" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">207</text>
+<line x1="680.00" y1="195.40" x2="1150.00" y2="195.40" stroke="#d6dbe2" stroke-width="1"/>
+<text x="672.00" y="199.40" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">283</text>
+<line x1="680.00" y1="118.00" x2="1150.00" y2="118.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="672.00" y="122.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#18212f">358</text>
+<line x1="680.00" y1="118.00" x2="680.00" y2="505.00" stroke="#18212f" stroke-width="1"/>
+<line x1="680.00" y1="505.00" x2="1150.00" y2="505.00" stroke="#18212f" stroke-width="1"/>
+<text x="915.00" y="551.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#18212f">Median BPT [bit/token]</text>
+<g transform="translate(617 311.5) rotate(-90)"><text x="0.00" y="0.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#18212f">Median decode throughput [bit/s]</text></g>
+<line x1="752.31" y1="440.65" x2="969.23" y2="305.49" stroke="#cc79a7" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="969.23" y1="305.49" x2="1113.85" y2="211.71" stroke="#cc79a7" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="809.36" y1="405.41" x2="874.19" y2="364.59" stroke="#e69f00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="874.19" y1="364.59" x2="957.09" y2="320.66" stroke="#e69f00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="837.47" y1="455.48" x2="874.89" y2="448.51" stroke="#d55e00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="874.89" y1="448.51" x2="873.90" y2="450.14" stroke="#d55e00" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="710.36" y1="478.31" x2="726.60" y2="474.48" stroke="#009e73" stroke-width="1.3" stroke-dasharray="4 3"/>
+<line x1="726.60" y1="474.48" x2="868.40" y2="440.92" stroke="#009e73" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="797.64" cy="474.55" r="5" fill="#0072b2" stroke="white"><title>adg/default: x=1.626953125, y=10.635695818412497</title></circle>
+<line x1="797.64" y1="474.55" x2="807.64" y2="463.55" stroke="#0072b2" stroke-width="0.7"/>
+<text x="807.64" y="467.55" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#0072b2">1</text>
+<circle cx="837.47" cy="455.48" r="5" fill="#d55e00" stroke="white"><title>arithmetic_coding/p32-k128: x=2.177734375, y=29.221208582949362</title></circle>
+<line x1="837.47" y1="455.48" x2="847.47" y2="444.48" stroke="#d55e00" stroke-width="0.7"/>
+<text x="847.47" y="448.48" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d55e00">2</text>
+<circle cx="874.89" cy="448.51" r="5" fill="#d55e00" stroke="white"><title>arithmetic_coding/p32-k2048: x=2.6953125, y=36.01088682453123</title></circle>
+<line x1="874.89" y1="448.51" x2="884.89" y2="437.51" stroke="#d55e00" stroke-width="0.7"/>
+<text x="884.89" y="441.51" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d55e00">3</text>
+<circle cx="873.90" cy="450.14" r="5" fill="#d55e00" stroke="white"><title>arithmetic_coding/p32-k50000: x=2.681640625, y=34.42671704285168</title></circle>
+<line x1="873.90" y1="450.14" x2="883.90" y2="463.14" stroke="#d55e00" stroke-width="0.7"/>
+<text x="883.90" y="467.14" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d55e00">4</text>
+<circle cx="752.31" cy="440.65" r="5" fill="#cc79a7" stroke="white"><title>bins/b1: x=1.0, y=43.672937896049575</title></circle>
+<line x1="752.31" y1="440.65" x2="762.31" y2="429.65" stroke="#cc79a7" stroke-width="0.7"/>
+<text x="762.31" y="433.65" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#cc79a7">5</text>
+<circle cx="969.23" cy="305.49" r="5" fill="#cc79a7" stroke="white"><title>bins/b4: x=4.0, y=175.39279908333822</title></circle>
+<line x1="969.23" y1="305.49" x2="979.23" y2="294.49" stroke="#cc79a7" stroke-width="0.7"/>
+<text x="979.23" y="298.49" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#cc79a7">6</text>
+<circle cx="1113.85" cy="211.71" r="5" fill="#cc79a7" stroke="white"><title>bins/b6: x=6.0, y=266.79136572249155</title></circle>
+<line x1="1113.85" y1="211.71" x2="1123.85" y2="200.71" stroke="#cc79a7" stroke-width="0.7"/>
+<text x="1123.85" y="204.71" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#cc79a7">7</text>
+<circle cx="726.60" cy="474.48" r="5" fill="#009e73" stroke="white"><title>dairstega/a16-b075-k100: x=0.64453125, y=10.699106952795269</title></circle>
+<line x1="726.60" y1="474.48" x2="736.60" y2="463.48" stroke="#009e73" stroke-width="0.7"/>
+<text x="736.60" y="467.48" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#009e73">8</text>
+<circle cx="868.40" cy="440.92" r="5" fill="#009e73" stroke="white"><title>dairstega/a32-b05-k100: x=2.60546875, y=43.408750496517214</title></circle>
+<line x1="868.40" y1="440.92" x2="868.40" y2="414.92" stroke="#009e73" stroke-width="0.7"/>
+<text x="868.40" y="418.92" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#009e73">9</text>
+<circle cx="710.36" cy="478.31" r="5" fill="#009e73" stroke="white"><title>dairstega/a8-b1-k100: x=0.419921875, y=6.969187290791275</title></circle>
+<line x1="710.36" y1="478.31" x2="700.36" y2="467.31" stroke="#009e73" stroke-width="0.7"/>
+<text x="700.36" y="471.31" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#009e73">10</text>
+<circle cx="877.86" cy="477.93" r="5" fill="#56b4e9" stroke="white"><title>discop/default: x=2.736328125, y=7.343730665680042</title></circle>
+<line x1="877.86" y1="477.93" x2="887.86" y2="490.93" stroke="#56b4e9" stroke-width="0.7"/>
+<text x="887.86" y="494.93" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#56b4e9">11</text>
+<circle cx="809.36" cy="405.41" r="5" fill="#e69f00" stroke="white"><title>huffman/e2: x=1.7890625, y=78.01258258306112</title></circle>
+<line x1="809.36" y1="405.41" x2="819.36" y2="394.41" stroke="#e69f00" stroke-width="0.7"/>
+<text x="819.36" y="398.41" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#e69f00">12</text>
+<circle cx="874.19" cy="364.59" r="5" fill="#e69f00" stroke="white"><title>huffman/e4: x=2.685546875, y=117.80042290457466</title></circle>
+<line x1="874.19" y1="364.59" x2="884.19" y2="353.59" stroke="#e69f00" stroke-width="0.7"/>
+<text x="884.19" y="357.59" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#e69f00">13</text>
+<circle cx="957.09" cy="320.66" r="5" fill="#e69f00" stroke="white"><title>huffman/e8: x=3.83203125, y=160.6101058102979</title></circle>
+<line x1="957.09" y1="320.66" x2="967.09" y2="309.66" stroke="#e69f00" stroke-width="0.7"/>
+<text x="967.09" y="313.66" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#e69f00">14</text>
+<rect x="908.37" y="455.61" width="10" height="10" fill="#555555" stroke="white"><title>rrc/payload1024-margin40: x=3.227510076041853, y=24.215965298507733</title></rect>
+<line x1="913.37" y1="460.61" x2="923.37" y2="449.61" stroke="#555555" stroke-width="0.7"/>
+<text x="923.37" y="453.61" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#555555">15</text>
+<text x="915.00" y="573.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">15/15 shown; missing=0; dashed lines: within-method configurations</text>
+<text x="24.00" y="604.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#0072b2">01  ADG / default</text>
+<text x="421.00" y="604.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#d55e00">02  AC / p32-k128</text>
+<text x="818.00" y="604.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#d55e00">03  AC / p32-k2048</text>
+<text x="24.00" y="629.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#d55e00">04  AC / p32-k50000</text>
+<text x="421.00" y="629.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#cc79a7">05  Bins / b1</text>
+<text x="818.00" y="629.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#cc79a7">06  Bins / b4</text>
+<text x="24.00" y="654.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#cc79a7">07  Bins / b6</text>
+<text x="421.00" y="654.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#009e73">08  DAIR / a16-b075-k100</text>
+<text x="818.00" y="654.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#009e73">09  DAIR / a32-b05-k100</text>
+<text x="24.00" y="679.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#009e73">10  DAIR / a8-b1-k100</text>
+<text x="421.00" y="679.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#56b4e9">11  Discop / default</text>
+<text x="818.00" y="679.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#e69f00">12  Huffman / e2</text>
+<text x="24.00" y="704.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#e69f00">13  Huffman / e4</text>
+<text x="421.00" y="704.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#e69f00">14  Huffman / e8</text>
+<text x="818.00" y="704.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#555555">15  RRC / payload1024-margin40</text>
+<text x="600.00" y="746.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#18212f">Square: RRC fixed payload / variable length. Other points: fixed carrier length. No Pareto membership.</text>
+<text x="600.00" y="765.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">Embedded payload throughput is not guaranteed delivered information.</text>
+</svg>
