@@ -1,20 +1,29 @@
 {
   "ci_policy": "Original 95% article-cluster bootstrap intervals, unchanged",
+  "front_line_policy": "Dashed polylines connect only nondominated measured markers in displayed coordinates; no interpolation or new operating points",
   "input_sha256": {
-    "docs/stages/stage8/stage8_final_report.md": "da2eb02a7f34a41032fabdec3eea9ed55db1ec227ff67353c2dcdffdd5347a61",
-    "docs/stages/stage8/stage_8.typ": "aa1eb41bfdc464e3600f8505f98397aa8e9ddbd0a8971a7d4dcb3e2fe56a78c5",
+    "docs/stages/stage8/stage8_final_report.md": "03afdbdaa936df3acb6ee7b54353175551222b03f11c3b195f75da6e3d1f37ea",
+    "docs/stages/stage8/stage_8.typ": "1dd33500eb9f2f4dd6cdb7feec1c046ddc39b9661f17f1d5ac83c9f8aa2f138c",
+    "results/stage8/dataset_v2.0_manifest.json": "10847b73f40c23db8ad2dff4c711d9f5de0a08c5ec8107d6d9369defde4769b6",
+    "results/stage8/operating_points_v2.csv": "d7d016a270433a20a583ee340c79f670530b5819f8d608cbafed9e3bcd28eacf",
     "results/stage8/pareto/pareto_membership.csv": "f12da07287e79deec7d2efce2d240cece33664bb155fb19bcf4f6bbe3e626ca5",
     "results/stage8/rq_synthesis/manifest.json": "ef3b5606866a186e01c937bf7984c7c49340ef422e76b43628d2dc80ea5958dd",
     "results/stage8/rq_synthesis/rq_evidence_matrix.csv": "09576e0308ae0f1fb5934f4f675a54c565f5db51c0e49e81a7eb193b31309bc5",
     "results/stage8/tradeoffs/relationship_points.csv": "b498519a4be81e63f390dbbd8f49d14f399f14e2a677053d793747356b44c248",
-    "scripts/build_stage8_presentation_figures.py": "8dae47e7bac1a1e40ef99f4f35dea0db693eb88ce8d70b93c2f0e6595030f66c"
+    "scripts/analyze_stage8_pareto.py": "ecff60e5e8b889761df2ee949fedfd259af936c040f54b1bb1d608a3e449d9da",
+    "scripts/analyze_stage8_tradeoffs.py": "d0986bb7afc5348cda2063b5afbd665214acf46acc0a824c79bdad591ff284ba",
+    "scripts/build_stage8_presentation_figures.py": "0ce6079cfefae80eb44aac81660824b6b37633ef616cc70da7ce42726f31d799"
   },
-  "membership_policy": "Original capacity_tvd membership, unchanged",
+  "membership_policy": "Original capacity_tvd membership unchanged; additional TVD–exact recovery front computed from all 15 points per model, raw and TVD<=1e-9 collapsed to zero; plot shows latter; post-hoc 8.6 supplement",
   "output_sha256": {
     "figures/distortion_detectability.svg": "a5a734c839a4e5d3138b418e7fa986e9ba11487392f996a8083e59a598c22509",
-    "figures/pareto_capacity_tvd.svg": "6052d5e88f7e329c308b36a344f9983f12a388613071509a8fb05d273ad2181c"
+    "figures/pareto_capacity_tvd.svg": "70a7f4c8f7f9f3a923ca7e328aaa645598a307e5930e19cd60063d17b2fc3239",
+    "figures/pareto_tvd_exact.svg": "7ee6518a1b3d0804558427c851339805e08e5e567c0f9577c42113ba9409c833"
   },
   "points_per_figure": 30,
-  "purpose": "Russian-labelled presentation views, no new metrics or selection",
-  "schema_version": "stage8.presentation.v1"
+  "purpose": "Russian-labelled views and explicitly post-hoc TVD–exact recovery comparison, no new experiments",
+  "schema_version": "stage8.presentation.v2",
+  "supplemental_sha256": {
+    "tvd_exact_membership.csv": "b6d03e3d01b5dc5d3a44c976a30c1ea842c7f05548f62ebf88cc651b3768c810"
+  }
 }

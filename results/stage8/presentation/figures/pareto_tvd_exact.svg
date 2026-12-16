@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img">
+<title>Искажение и точное восстановление: дополнительный Парето-фронт</title>
+<rect width="1200" height="490" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1f2937">
+<text x="322.00" y="28.00" font-size="23" text-anchor="middle" fill="#1f2937">Llama-3.2-3B</text>
+<rect x="87" y="55" width="60" height="335" fill="#eef4ff"/>
+<line x1="87.00" y1="365.72" x2="557.00" y2="365.72" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="371.72" font-size="17" text-anchor="end" fill="#1f2937">40 %</text>
+<line x1="87.00" y1="268.62" x2="557.00" y2="268.62" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="274.62" font-size="17" text-anchor="end" fill="#1f2937">60 %</text>
+<line x1="87.00" y1="171.52" x2="557.00" y2="171.52" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="177.52" font-size="17" text-anchor="end" fill="#1f2937">80 %</text>
+<line x1="87.00" y1="74.42" x2="557.00" y2="74.42" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="80.42" font-size="17" text-anchor="end" fill="#1f2937">100 %</text>
+<line x1="182.00" y1="55.00" x2="182.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="182.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">10⁻⁹</text>
+<line x1="307.00" y1="55.00" x2="307.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="307.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">10⁻⁶</text>
+<line x1="432.00" y1="55.00" x2="432.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="432.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">10⁻³</text>
+<line x1="557.00" y1="55.00" x2="557.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="557.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">1</text>
+<line x1="87.00" y1="55.00" x2="87.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<line x1="87.00" y1="390.00" x2="557.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<line x1="160.00" y1="55.00" x2="160.00" y2="390.00" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="112.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">≈ 0</text>
+<text x="322.00" y="440.00" font-size="20" text-anchor="middle" fill="#1f2937">TVD (меньше — лучше)</text>
+<text x="22" y="222.5" font-size="19" text-anchor="middle" transform="rotate(-90 22 222.5)">Точное восстановление</text>
+<polyline data-front-guide="meta-llama/Llama-3.2-3B" points="112.00,114.88 501.31,108.14 544.08,74.42" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="adg" data-point="default" data-x="0.019671790208817562" data-comparison-x="0.019671790208817562" data-y="0.875" data-status="dominated"><title>adg / default: 0.019671790208817562; 0.875</title>
+<circle cx="485.91" cy="135.11" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="arithmetic_coding" data-point="p32-k2048" data-x="0.007992802331031305" data-comparison-x="0.007992802331031305" data-y="0.9027777777777778" data-status="dominated"><title>arithmetic_coding / p32-k2048: 0.007992802331031305; 0.9027777777777778</title>
+<circle cx="469.61" cy="121.62" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="arithmetic_coding" data-point="p32-k50000" data-x="0.0001689897230479019" data-comparison-x="0.0001689897230479019" data-y="0.8472222222222222" data-status="dominated"><title>arithmetic_coding / p32-k50000: 0.0001689897230479019; 0.8472222222222222</title>
+<circle cx="399.83" cy="148.60" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="bins" data-point="b1" data-x="0.5323139269737522" data-comparison-x="0.5323139269737522" data-y="0.9027777777777778" data-status="dominated"><title>bins / b1: 0.5323139269737522; 0.9027777777777778</title>
+<circle cx="545.59" cy="121.62" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="bins" data-point="b4" data-x="0.6648893584968834" data-comparison-x="0.6648893584968834" data-y="0.5" data-status="dominated"><title>bins / b4: 0.6648893584968834; 0.5</title>
+<circle cx="549.61" cy="317.17" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="bins" data-point="b6" data-x="0.6560411632358535" data-comparison-x="0.6560411632358535" data-y="0.4861111111111111" data-status="dominated"><title>bins / b6: 0.6560411632358535; 0.4861111111111111</title>
+<circle cx="549.37" cy="323.92" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="dairstega" data-point="a16-b075-k100" data-x="0.6299299590453613" data-comparison-x="0.6299299590453613" data-y="0.9444444444444444" data-status="dominated"><title>dairstega / a16-b075-k100: 0.6299299590453613; 0.9444444444444444</title>
+<circle cx="548.64" cy="101.39" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="dairstega" data-point="a32-b05-k100" data-x="0.8085573214281668" data-comparison-x="0.8085573214281668" data-y="0.7916666666666666" data-status="dominated"><title>dairstega / a32-b05-k100: 0.8085573214281668; 0.7916666666666666</title>
+<circle cx="553.15" cy="175.57" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="discop" data-point="default" data-x="1.0124779678700946e-16" data-comparison-x="0" data-y="0.875" data-status="dominated"><title>discop / default: 1.0124779678700946e-16; 0.875</title>
+<circle cx="112.00" cy="135.11" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="huffman" data-point="e2" data-x="0.40880050951563085" data-comparison-x="0.40880050951563085" data-y="0.8194444444444444" data-status="dominated"><title>huffman / e2: 0.40880050951563085; 0.8194444444444444</title>
+<circle cx="540.81" cy="162.08" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="huffman" data-point="e4" data-x="0.2741947977131028" data-comparison-x="0.2741947977131028" data-y="0.7638888888888888" data-status="dominated"><title>huffman / e4: 0.2741947977131028; 0.7638888888888888</title>
+<circle cx="533.59" cy="189.05" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="huffman" data-point="e8" data-x="0.1739512124161545" data-comparison-x="0.1739512124161545" data-y="0.6944444444444444" data-status="dominated"><title>huffman / e8: 0.1739512124161545; 0.6944444444444444</title>
+<circle cx="525.35" cy="222.77" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="arithmetic_coding" data-point="p32-k128" data-x="0.046059725408474195" data-comparison-x="0.046059725408474195" data-y="0.9305555555555556" data-status="nondominated"><title>arithmetic_coding / p32-k128: 0.046059725408474195; 0.9305555555555556</title>
+<circle cx="501.31" cy="108.14" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="491.31" y="133.14" font-size="17" text-anchor="end" fill="#1f2937">AC/k128</text>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="dairstega" data-point="a8-b1-k100" data-x="0.48963695364186277" data-comparison-x="0.48963695364186277" data-y="1.0" data-status="nondominated"><title>dairstega / a8-b1-k100: 0.48963695364186277; 1.0</title>
+<circle cx="544.08" cy="74.42" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="534.08" y="62.42" font-size="17" text-anchor="end" fill="#1f2937">DAIRstega/a8</text>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="rrc" data-point="payload1024-margin40" data-x="9.224975090098002e-17" data-comparison-x="0" data-y="0.9166666666666666" data-status="nondominated"><title>rrc / payload1024-margin40: 9.224975090098002e-17; 0.9166666666666666</title>
+<rect x="106.00" y="108.88" width="12" height="12" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="124.00" y="104.88" font-size="17" text-anchor="start" fill="#1f2937">RRC</text>
+<text x="557.00" y="382.00" font-size="19" text-anchor="end" fill="#0072b2">3 из 15</text>
+<text x="917.00" y="28.00" font-size="23" text-anchor="middle" fill="#1f2937">Qwen3-4B-Base</text>
+<rect x="682" y="55" width="60" height="335" fill="#eef4ff"/>
+<line x1="682.00" y1="365.72" x2="1152.00" y2="365.72" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="371.72" font-size="17" text-anchor="end" fill="#1f2937">40 %</text>
+<line x1="682.00" y1="268.62" x2="1152.00" y2="268.62" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="274.62" font-size="17" text-anchor="end" fill="#1f2937">60 %</text>
+<line x1="682.00" y1="171.52" x2="1152.00" y2="171.52" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="177.52" font-size="17" text-anchor="end" fill="#1f2937">80 %</text>
+<line x1="682.00" y1="74.42" x2="1152.00" y2="74.42" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="80.42" font-size="17" text-anchor="end" fill="#1f2937">100 %</text>
+<line x1="777.00" y1="55.00" x2="777.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="777.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">10⁻⁹</text>
+<line x1="902.00" y1="55.00" x2="902.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="902.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">10⁻⁶</text>
+<line x1="1027.00" y1="55.00" x2="1027.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="1027.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">10⁻³</text>
+<line x1="1152.00" y1="55.00" x2="1152.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="1152.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">1</text>
+<line x1="682.00" y1="55.00" x2="682.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<line x1="682.00" y1="390.00" x2="1152.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<line x1="755.00" y1="55.00" x2="755.00" y2="390.00" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="707.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937">≈ 0</text>
+<text x="917.00" y="440.00" font-size="20" text-anchor="middle" fill="#1f2937">TVD (меньше — лучше)</text>
+<text x="617" y="222.5" font-size="19" text-anchor="middle" transform="rotate(-90 617 222.5)">Точное восстановление</text>
+<polyline data-front-guide="Qwen/Qwen3-4B-Base" points="707.00,94.65 1088.86,74.42" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="adg" data-point="default" data-x="0.012071087482420185" data-comparison-x="0.012071087482420185" data-y="0.9166666666666666" data-status="dominated"><title>adg / default: 0.012071087482420185; 0.9166666666666666</title>
+<circle cx="1072.07" cy="114.88" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="arithmetic_coding" data-point="p32-k2048" data-x="0.005312440140234039" data-comparison-x="0.005312440140234039" data-y="0.9375" data-status="dominated"><title>arithmetic_coding / p32-k2048: 0.005312440140234039; 0.9375</title>
+<circle cx="1057.22" cy="104.76" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="arithmetic_coding" data-point="p32-k50000" data-x="2.8877141052303153e-05" data-comparison-x="2.8877141052303153e-05" data-y="0.9166666666666666" data-status="dominated"><title>arithmetic_coding / p32-k50000: 2.8877141052303153e-05; 0.9166666666666666</title>
+<circle cx="962.86" cy="114.88" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="bins" data-point="b1" data-x="0.5004622381210215" data-comparison-x="0.5004622381210215" data-y="0.6875" data-status="dominated"><title>bins / b1: 0.5004622381210215; 0.6875</title>
+<circle cx="1139.47" cy="226.14" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="bins" data-point="b4" data-x="0.6583368252347033" data-comparison-x="0.6583368252347033" data-y="0.7083333333333334" data-status="dominated"><title>bins / b4: 0.6583368252347033; 0.7083333333333334</title>
+<circle cx="1144.44" cy="216.03" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="bins" data-point="b6" data-x="0.6501903531976179" data-comparison-x="0.6501903531976179" data-y="0.4166666666666667" data-status="dominated"><title>bins / b6: 0.6501903531976179; 0.4166666666666667</title>
+<circle cx="1144.21" cy="357.63" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="dairstega" data-point="a16-b075-k100" data-x="0.4505907917769796" data-comparison-x="0.4505907917769796" data-y="1.0" data-status="dominated"><title>dairstega / a16-b075-k100: 0.4505907917769796; 1.0</title>
+<circle cx="1137.57" cy="74.42" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="dairstega" data-point="a32-b05-k100" data-x="0.830770338864323" data-comparison-x="0.830770338864323" data-y="0.7916666666666666" data-status="dominated"><title>dairstega / a32-b05-k100: 0.830770338864323; 0.7916666666666666</title>
+<circle cx="1148.65" cy="175.57" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="dairstega" data-point="a8-b1-k100" data-x="0.3485069915209449" data-comparison-x="0.3485069915209449" data-y="1.0" data-status="dominated"><title>dairstega / a8-b1-k100: 0.3485069915209449; 1.0</title>
+<circle cx="1132.93" cy="74.42" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="huffman" data-point="e2" data-x="0.38622457341312977" data-comparison-x="0.38622457341312977" data-y="0.7083333333333334" data-status="dominated"><title>huffman / e2: 0.38622457341312977; 0.7083333333333334</title>
+<circle cx="1134.78" cy="216.03" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="huffman" data-point="e4" data-x="0.2749526195093219" data-comparison-x="0.2749526195093219" data-y="0.7916666666666666" data-status="dominated"><title>huffman / e4: 0.2749526195093219; 0.7916666666666666</title>
+<circle cx="1128.64" cy="175.57" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="huffman" data-point="e8" data-x="0.18554510789263032" data-comparison-x="0.18554510789263032" data-y="0.7708333333333334" data-status="dominated"><title>huffman / e8: 0.18554510789263032; 0.7708333333333334</title>
+<circle cx="1121.52" cy="185.68" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="rrc" data-point="payload1024-margin40" data-x="1.0076779813430854e-16" data-comparison-x="0" data-y="0.8958333333333334" data-status="dominated"><title>rrc / payload1024-margin40: 1.0076779813430854e-16; 0.8958333333333334</title>
+<rect x="701.00" y="118.99" width="12" height="12" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="arithmetic_coding" data-point="p32-k128" data-x="0.03052516640811018" data-comparison-x="0.03052516640811018" data-y="1.0" data-status="nondominated"><title>arithmetic_coding / p32-k128: 0.03052516640811018; 1.0</title>
+<circle cx="1088.86" cy="74.42" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="1078.86" y="99.42" font-size="17" text-anchor="end" fill="#1f2937">AC/k128</text>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="discop" data-point="default" data-x="1.0521740444493088e-16" data-comparison-x="0" data-y="0.9583333333333334" data-status="nondominated"><title>discop / default: 1.0521740444493088e-16; 0.9583333333333334</title>
+<circle cx="707.00" cy="94.65" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="719.00" y="84.65" font-size="17" text-anchor="start" fill="#1f2937">Discop</text>
+<text x="1152.00" y="382.00" font-size="19" text-anchor="end" fill="#0072b2">2 из 15</text>
+<text x="600.00" y="474.00" font-size="19" text-anchor="middle" fill="#1f2937">TVD ≤ 10⁻⁹: класс ≈ 0. Обводка — фронт; пунктир — только ориентир. Квадрат — RRC.</text>
+</g></svg>
