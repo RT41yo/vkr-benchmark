@@ -1,0 +1,37 @@
+{
+  "base_checkpoint": "9fd64c8",
+  "evidence_groups": 21,
+  "inference_repeated": false,
+  "input_sha256": {
+    "docs/stages/stage8/stage8_limitations.md": "959c9cc6b8761d0f7ee5bcc30841a3464b8af53ed3387e18d0824152aa08e422",
+    "docs/stages/stage8/stage8_research_questions.md": "3c6083d9d96c20e1a66bc740ac0397905c2621be8ad9d29dbf7f940258ed1fda",
+    "docs/stages/stage8/stage8_scientific_findings.md": "c668a701c639607fa535d2eb59d65cabb1d1f19b9a7fad4dc2d33ffea1424ba3",
+    "results/stage7/analysis/ac_precision_analysis.json": "0e0d1122685a944cb3bb053406b6665b068a970d852c6e63a48df8260a983445",
+    "results/stage7/analysis/rrc_numerical_llama-3.2-3b.json": "3dcfaca97ad94a0acda56c3dd090b858067d208e2f3a0f2733a2f263e8252e1d",
+    "results/stage7/analysis/rrc_numerical_qwen3-4b-base.json": "b2b802fbea0d87e57ab950126c9b9a3b095032889d4ae8edb10cc87257d00d10",
+    "results/stage7/analysis/rrc_precision_margin_analysis.json": "25d03c7a5932181a4e4659ad5e1a61e3147b526738e8edd9a78d6c09629fb20f",
+    "results/stage7/analysis/rrc_unmatched_length.json": "93d8160b046a421b9191a3917856b99fb86dbd8916939bf2aa66f859fca6c000",
+    "results/stage7/analysis/tokenization_analysis.json": "90328040c06ac195d1f308224ca67e1819a47dc8e6dfb60bbdc2ac68ef76fd02",
+    "results/stage7/final_evaluation_report.json": "9249515e6a4d2e49a71d0d7a50acbbfc0065a98f57533990f0c86d157e6987b9",
+    "results/stage7/quality_controls_report.json": "20963abc38b30bac4d4c9fa54f8ca370e517b4ff804f7b95a9db13b6a5a56035",
+    "results/stage8/cross_model/dominance_stability.csv": "725b52af276d11128c921ab3562c5cd55b4b46dfd7fb37f558a310b980872f6d",
+    "results/stage8/cross_model/front_stability.csv": "59f4e67cf542f3c2627b0441a450372aa7e9a0fc6c04db30eb0fdc915eec4cf4",
+    "results/stage8/cross_model/implementation_context.csv": "563267660e72f0a458f9c17285f0022418a7c2e7ff1ded1cc149d80eb70dd269",
+    "results/stage8/cross_model/manifest.json": "977c31427985c4802a887b51bd6bb8ceeee58f95d2ab1bd868c98f5497d43d9f",
+    "results/stage8/cross_model/metric_stability.csv": "bc8f8d41a9f65bc388a97d54d4c3b4725d3ebf33ee0982bf17e2d35ddd477394",
+    "results/stage8/cross_model/point_deltas.csv": "7966b7b9ba1a4e96bd1639420f1ca962cf5c6867bbe64729fb840874412acc61",
+    "results/stage8/cross_model/tradeoff_stability.csv": "af3875278ccda90a8d3c95ca11b0e22dfceaeb04c3a191632f0b5feba61e7029",
+    "results/stage8/dataset_v2.0_manifest.json": "10847b73f40c23db8ad2dff4c711d9f5de0a08c5ec8107d6d9369defde4769b6",
+    "results/stage8/operating_points_v2.csv": "d7d016a270433a20a583ee340c79f670530b5819f8d608cbafed9e3bcd28eacf",
+    "results/stage8/pareto/dominance_pairs.csv": "a2fbd5ba848535147ea15418279dd51fa4824a6522450b4dee51b51971f184ec",
+    "results/stage8/pareto/manifest.json": "1ac19ab8d0e74976e3cbbfef397490fe828dc8c587637091d86053acbb1b4307",
+    "results/stage8/tradeoffs/manifest.json": "1633931c5493fb12c3692a7101ecd3f838bf693bf3324cee8b37f03934af0742",
+    "results/stage8/tradeoffs/relationships.csv": "b7caa1e593cca0f13a1d9477e76b777ec351fac2e960b08947be01e92a177f7e",
+    "scripts/build_stage8_rq_evidence.py": "5f5098f4905dfb43c490f3c6518f82bafe44824f1506e0a5569b547c195303a8",
+    "specification/benchmark_specification_v1.0.md": "e95d9933df670f4810bc319a8d69a94ca61375b9fd62586b71ff7cfec9d74975"
+  },
+  "output_sha256": {
+    "rq_evidence_matrix.csv": "09576e0308ae0f1fb5934f4f675a54c565f5db51c0e49e81a7eb193b31309bc5"
+  },
+  "schema_version": "stage8.rq_synthesis.v1"
+}
