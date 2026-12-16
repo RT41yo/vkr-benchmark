@@ -1,0 +1,40 @@
+{
+  "schema_version": "stage8.cross_model.v1",
+  "base_checkpoint": "95cd428",
+  "models": ["meta-llama/Llama-3.2-3B", "Qwen/Qwen3-4B-Base"],
+  "metrics": [
+    ["bits_per_token_median", "BPT", "max", "bits_per_token", "median"],
+    ["entropy_utilization_median", "Entropy utilization", "max", "entropy_utilization", "median"],
+    ["reference_entropy_mean_bits_median", "Reference entropy", "none", "reference_entropy_mean_bits", "median"],
+    ["tvd_mean_median", "TVD", "min", "tvd_mean", "median"],
+    ["kl_ref_to_stego_full_mean_bits", "Forward KL (full)", "min", "kl_ref_to_stego_mean_bits", "full_mean"],
+    ["kl_ref_to_stego_infinite_rate_ok", "Forward KL infinite rate", "min", "kl_ref_to_stego_mean_bits", "infinite_rate"],
+    ["kl_stego_to_ref_mean_bits_median", "Reverse KL", "min", "kl_stego_to_ref_mean_bits", "median"],
+    ["ppl_raw_lm_median", "PPL", "min", "ppl_raw_lm", "median"],
+    ["nll_raw_lm_nats_per_token_median", "NLL", "min", "nll_raw_lm_nats_per_token", "median"],
+    ["exact_roundtrip_rate", "Exact recovery", "max", "decode_outcome", "exact_rate"],
+    ["ber_mean_ok", "Mean BER", "min", "ber", "mean"],
+    ["encode_ms_per_token_median", "Encode ms/token", "min", "encode_ms_per_token", "median"],
+    ["decode_ms_per_token_median", "Decode ms/token", "min", "decode_ms_per_token", "median"],
+    ["payload_bits_per_second_encode_median", "Encode bit/s", "max", "payload_bits_per_second_encode", "median"],
+    ["payload_bits_per_second_decode_median", "Decode bit/s", "max", "payload_bits_per_second_decode", "median"],
+    ["carrier_tokens_median", "Carrier length", "none", "carrier_tokens", "median"],
+    ["roberta_e4_roc_auc", "Raw RoBERTa AUC", "none", null, null],
+    ["auc_distance_to_chance", "RoBERTa AUC distance", "min", null, null],
+    ["tfidf_logreg_roc_auc", "Raw TF-IDF AUC", "none", null, null],
+    ["hard_failure_rate", "Hard failure rate", "min", "decode_outcome", "hard_rate"],
+    ["soft_failure_rate", "Soft failure rate", "min", "decode_outcome", "soft_rate"],
+    ["token_exact_rate", "Token exactness", "max", "token_roundtrip_exact", "token_rate"],
+    ["stego_roberta_truncation_rate", "Stego detector truncation", "none", null, null]
+  ],
+  "policy": {
+    "identity": "method_id + method_point_id; validate matching params and termination",
+    "rank": "average ties; rank 1 is preferred for min/max, ascending descriptive for none; Spearman/Kendall are descriptive, no p-values",
+    "deltas": "Qwen minus Llama only for finite pairs; no percent change or absolute cross-LM superiority claim; +inf transitions explicit",
+    "scope": "all and streaming_only; separate TVD near-zero sensitivity using existing 1e-9 rule",
+    "matched_repeats": "same article, prompt, point and replicate labels r01/r02; descriptive sensitivity only, not paired randomization or new benchmark; no detector recomputation",
+    "fronts": "reuse all 25 frozen definitions; compare common eligible identities and ordered dominance edges; empty union Jaccard undefined; incomplete fronts rejected",
+    "tradeoffs": "match all existing scopes and variants; exact sign comparison only, not significance",
+    "limitations": "different tokenizers, number of repeats, detectors and numeric paths; no causal isolation of LM; no joint bootstrap or pooled ranking"
+  }
+}
