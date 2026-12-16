@@ -1,0 +1,20 @@
+{
+  "ci_policy": "Original 95% article-cluster bootstrap intervals, unchanged",
+  "input_sha256": {
+    "docs/stages/stage8/stage8_final_report.md": "da2eb02a7f34a41032fabdec3eea9ed55db1ec227ff67353c2dcdffdd5347a61",
+    "docs/stages/stage8/stage_8.typ": "aa1eb41bfdc464e3600f8505f98397aa8e9ddbd0a8971a7d4dcb3e2fe56a78c5",
+    "results/stage8/pareto/pareto_membership.csv": "f12da07287e79deec7d2efce2d240cece33664bb155fb19bcf4f6bbe3e626ca5",
+    "results/stage8/rq_synthesis/manifest.json": "ef3b5606866a186e01c937bf7984c7c49340ef422e76b43628d2dc80ea5958dd",
+    "results/stage8/rq_synthesis/rq_evidence_matrix.csv": "09576e0308ae0f1fb5934f4f675a54c565f5db51c0e49e81a7eb193b31309bc5",
+    "results/stage8/tradeoffs/relationship_points.csv": "b498519a4be81e63f390dbbd8f49d14f399f14e2a677053d793747356b44c248",
+    "scripts/build_stage8_presentation_figures.py": "8dae47e7bac1a1e40ef99f4f35dea0db693eb88ce8d70b93c2f0e6595030f66c"
+  },
+  "membership_policy": "Original capacity_tvd membership, unchanged",
+  "output_sha256": {
+    "figures/distortion_detectability.svg": "a5a734c839a4e5d3138b418e7fa986e9ba11487392f996a8083e59a598c22509",
+    "figures/pareto_capacity_tvd.svg": "6052d5e88f7e329c308b36a344f9983f12a388613071509a8fb05d273ad2181c"
+  },
+  "points_per_figure": 30,
+  "purpose": "Russian-labelled presentation views, no new metrics or selection",
+  "schema_version": "stage8.presentation.v1"
+}
