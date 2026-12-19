@@ -22,6 +22,7 @@ DATASET = Path('results/stage8/operating_points_v2.csv')
 SUPPLEMENT = 'tvd_exact_membership.csv'
 PARETO_SCRIPT = Path('scripts/analyze_stage8_pareto.py')
 from analyze_stage8_pareto import classify, write_csv
+from stage8_extra_figures import generate_extra, INPUTS, NAMES
 
 
 def digest(path):
@@ -222,8 +223,9 @@ def generate(root, out):
     additional = reliability_fronts(read_csv(root/DATASET))
     write_csv(out/SUPPLEMENT, additional, list(additional[0]))
     (out/'figures'/FIGURES[2]).write_text(draw_reliability(additional),encoding='utf-8')
-    inputs=[POINTS,MEMBERSHIP,DATASET,Path('results/stage8/dataset_v2.0_manifest.json'),PARETO_SCRIPT,Path('scripts/analyze_stage8_tradeoffs.py'),Path('results/stage8/rq_synthesis/manifest.json'),Path('results/stage8/rq_synthesis/rq_evidence_matrix.csv'),Path('scripts/build_stage8_presentation_figures.py'), DOCS/'stage8_final_report.md',DOCS/'stage_8.typ']
-    manifest={'schema_version':'stage8.presentation.v2','purpose':'Russian-labelled views and explicitly post-hoc TVD–exact recovery comparison, no new experiments','input_sha256':{str(p):digest(root/p) for p in inputs},'output_sha256':{f'figures/{n}':digest(out/'figures'/n) for n in FIGURES},'supplemental_sha256':{SUPPLEMENT:digest(out/SUPPLEMENT)},'points_per_figure':30,'ci_policy':'Original 95% article-cluster bootstrap intervals, unchanged','front_line_policy':'Dashed polylines connect only nondominated measured markers in displayed coordinates; no interpolation or new operating points','membership_policy':'Original capacity_tvd membership unchanged; additional TVD–exact recovery front computed from all 15 points per model, raw and TVD<=1e-9 collapsed to zero; plot shows latter; post-hoc 8.6 supplement'}
+    generate_extra(root, out/'figures')
+    inputs=[Path(p) for p in INPUTS]+[Path('scripts/stage8_extra_figures.py'), POINTS,MEMBERSHIP,DATASET,Path('results/stage8/dataset_v2.0_manifest.json'),PARETO_SCRIPT,Path('scripts/analyze_stage8_tradeoffs.py'),Path('results/stage8/rq_synthesis/manifest.json'),Path('results/stage8/rq_synthesis/rq_evidence_matrix.csv'),Path('scripts/build_stage8_presentation_figures.py'), DOCS/'stage8_final_report.md',DOCS/'stage_8.typ']
+    manifest={'schema_version':'stage8.presentation.v2','purpose':'Russian-labelled views and explicitly post-hoc TVD–exact recovery comparison, no new experiments','input_sha256':{str(p):digest(root/p) for p in inputs},'output_sha256':{f'figures/{n}':digest(out/'figures'/n) for n in FIGURES+tuple(n+'.svg' for n in NAMES)},'supplemental_sha256':{SUPPLEMENT:digest(out/SUPPLEMENT)},'points_per_figure':30,'ci_policy':'Original 95% article-cluster bootstrap intervals, unchanged','front_line_policy':'Dashed polylines connect only nondominated measured markers in displayed coordinates; no interpolation or new operating points','membership_policy':'Original capacity_tvd membership unchanged; additional TVD–exact recovery front computed from all 15 points per model, raw and TVD<=1e-9 collapsed to zero; plot shows latter; post-hoc 8.6 supplement'}
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
 
 
