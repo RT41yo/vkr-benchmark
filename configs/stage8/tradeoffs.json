@@ -1,0 +1,427 @@
+{
+  "schema_version": "stage8.tradeoffs.v1",
+  "policy": {
+    "unit": "operating point, separated by LM",
+    "statistics": "Spearman average ranks; Kendall tau-b; no p-values; n<3 or constant axes undefined",
+    "infinity": "full forward KL rank order with +inf tied; no finite imputation",
+    "missing": "pairwise available; counts explicit",
+    "tvd_sensitivity": "tie values <=1e-9 for correlation only",
+    "rrc_sensitivity": "streaming-only excludes RRC only in additional scope",
+    "trajectories": "configured parameter order; DAIR changes multiple parameters, not causal",
+    "auc": "raw frozen AUC with existing CI; no score inversion",
+    "aggregation": "medians unless explicitly named mean; no pooling across LM",
+    "aggregation_sensitivity": "compare mean instead of median, and median instead of mean BER; all and streaming-only scopes; primary values unchanged"
+  },
+  "derived_fields": {
+    "hard_failure_rate": "n_hard_failure/n_total",
+    "soft_failure_rate": "n_soft_roundtrip_failure/n_total"
+  },
+  "trajectories": {
+    "bins": [
+      "b1",
+      "b4",
+      "b6"
+    ],
+    "huffman": [
+      "e2",
+      "e4",
+      "e8"
+    ],
+    "arithmetic_coding": [
+      "p32-k128",
+      "p32-k2048",
+      "p32-k50000"
+    ],
+    "dairstega": [
+      "a8-b1-k100",
+      "a16-b075-k100",
+      "a32-b05-k100"
+    ]
+  },
+  "relationships": [
+    {
+      "id": "capacity_tvd",
+      "x": "bits_per_token_median",
+      "y": "tvd_mean_median",
+      "title": "Median BPT [bit/token] vs Median TVD",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median TVD",
+      "xscale": "linear",
+      "yscale": "log10",
+      "note": "Log scale; near-zero numerical residuals are not substantive differences.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_reverse_kl",
+      "x": "bits_per_token_median",
+      "y": "kl_stego_to_ref_mean_bits_median",
+      "title": "Median BPT [bit/token] vs Median reverse KL [bit/token]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median reverse KL [bit/token]",
+      "xscale": "linear",
+      "yscale": "log10",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_forward_kl",
+      "x": "bits_per_token_median",
+      "y": "kl_ref_to_stego_full_mean_bits",
+      "title": "Median BPT [bit/token] vs Full mean forward KL [bit/token]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Full mean forward KL [bit/token]",
+      "xscale": "linear",
+      "yscale": "log10",
+      "note": "Infinity is separate; rank correlations treat +∞ as tied above finite values.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_forward_infinite_rate",
+      "x": "bits_per_token_median",
+      "y": "kl_ref_to_stego_infinite_rate_ok",
+      "title": "Median BPT [bit/token] vs Forward KL infinite-run fraction",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Forward KL infinite-run fraction",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_roberta_auc",
+      "x": "bits_per_token_median",
+      "y": "roberta_e4_roc_auc",
+      "title": "Median BPT [bit/token] vs Frozen RoBERTa ROC-AUC",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Frozen RoBERTa ROC-AUC",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "ci": [
+        "roberta_e4_ci95_lower",
+        "roberta_e4_ci95_upper"
+      ],
+      "note": "95% article-cluster bootstrap CI; raw scores, no inversion.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_tfidf_auc",
+      "x": "bits_per_token_median",
+      "y": "tfidf_logreg_roc_auc",
+      "title": "Median BPT [bit/token] vs TF-IDF ROC-AUC",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "TF-IDF ROC-AUC",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "ci": [
+        "tfidf_logreg_ci95_lower",
+        "tfidf_logreg_ci95_upper"
+      ],
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_auc_distance",
+      "x": "bits_per_token_median",
+      "y": "auc_distance_to_chance",
+      "title": "Median BPT [bit/token] vs |RoBERTa AUC − 0.5|",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "|RoBERTa AUC − 0.5|",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        0.5
+      ],
+      "note": "Derived sensitivity only; not a new detector or proof of safety.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_ppl",
+      "x": "bits_per_token_median",
+      "y": "ppl_raw_lm_median",
+      "title": "Median BPT [bit/token] vs Median raw-LM PPL",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median raw-LM PPL",
+      "xscale": "linear",
+      "yscale": "log10",
+      "note": "Within-model comparison; PPL depends on LM/tokenizer.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_nll",
+      "x": "bits_per_token_median",
+      "y": "nll_raw_lm_nats_per_token_median",
+      "title": "Median BPT [bit/token] vs Median raw-LM NLL [nat/token]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median raw-LM NLL [nat/token]",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_encode_ms_per_token",
+      "x": "bits_per_token_median",
+      "y": "encode_ms_per_token_median",
+      "title": "Median BPT [bit/token] vs Median encode [ms/token]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median encode [ms/token]",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_decode_ms_per_token",
+      "x": "bits_per_token_median",
+      "y": "decode_ms_per_token_median",
+      "title": "Median BPT [bit/token] vs Median decode [ms/token]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median decode [ms/token]",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_payload_bits_per_second_encode",
+      "x": "bits_per_token_median",
+      "y": "payload_bits_per_second_encode_median",
+      "title": "Median BPT [bit/token] vs Median encode throughput [bit/s]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median encode throughput [bit/s]",
+      "xscale": "linear",
+      "yscale": "linear",
+      "note": "Embedded payload throughput is not guaranteed delivered information.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_payload_bits_per_second_decode",
+      "x": "bits_per_token_median",
+      "y": "payload_bits_per_second_decode_median",
+      "title": "Median BPT [bit/token] vs Median decode throughput [bit/s]",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median decode throughput [bit/s]",
+      "xscale": "linear",
+      "yscale": "linear",
+      "note": "Embedded payload throughput is not guaranteed delivered information.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_exact_roundtrip_rate",
+      "x": "bits_per_token_median",
+      "y": "exact_roundtrip_rate",
+      "title": "Median BPT [bit/token] vs Exact recovery rate",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Exact recovery rate",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "note": "BER conditional on status=ok; failure and exact rates use all planned runs.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_ber_mean_ok",
+      "x": "bits_per_token_median",
+      "y": "ber_mean_ok",
+      "title": "Median BPT [bit/token] vs Mean BER | status=ok",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Mean BER | status=ok",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "note": "BER conditional on status=ok; failure and exact rates use all planned runs.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_hard_failure_rate",
+      "x": "bits_per_token_median",
+      "y": "hard_failure_rate",
+      "title": "Median BPT [bit/token] vs Hard failure rate",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Hard failure rate",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "note": "BER conditional on status=ok; failure and exact rates use all planned runs.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_soft_failure_rate",
+      "x": "bits_per_token_median",
+      "y": "soft_failure_rate",
+      "title": "Median BPT [bit/token] vs Soft failure rate",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Soft failure rate",
+      "xscale": "linear",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "note": "BER conditional on status=ok; failure and exact rates use all planned runs.",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "capacity_entropy_utilization",
+      "x": "bits_per_token_median",
+      "y": "entropy_utilization_median",
+      "title": "Median BPT [bit/token] vs Median entropy utilization",
+      "xlabel": "Median BPT [bit/token]",
+      "ylabel": "Median entropy utilization",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xlim": [
+        0,
+        6.5
+      ]
+    },
+    {
+      "id": "entropy_capacity",
+      "x": "reference_entropy_mean_bits_median",
+      "y": "bits_per_token_median",
+      "title": "Median reference entropy [bit/token] vs Median BPT [bit/token]",
+      "xlabel": "Median reference entropy [bit/token]",
+      "ylabel": "Median BPT [bit/token]",
+      "xscale": "linear",
+      "yscale": "linear"
+    },
+    {
+      "id": "entropy_utilization_tvd",
+      "x": "entropy_utilization_median",
+      "y": "tvd_mean_median",
+      "title": "Median entropy utilization vs Median TVD",
+      "xlabel": "Median entropy utilization",
+      "ylabel": "Median TVD",
+      "xscale": "linear",
+      "yscale": "log10"
+    },
+    {
+      "id": "tvd_roberta_auc",
+      "x": "tvd_mean_median",
+      "y": "roberta_e4_roc_auc",
+      "title": "Median TVD vs Frozen RoBERTa ROC-AUC",
+      "xlabel": "Median TVD",
+      "ylabel": "Frozen RoBERTa ROC-AUC",
+      "xscale": "log10",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "ci": [
+        "roberta_e4_ci95_lower",
+        "roberta_e4_ci95_upper"
+      ]
+    },
+    {
+      "id": "reverse_kl_roberta_auc",
+      "x": "kl_stego_to_ref_mean_bits_median",
+      "y": "roberta_e4_roc_auc",
+      "title": "Median reverse KL [bit/token] vs Frozen RoBERTa ROC-AUC",
+      "xlabel": "Median reverse KL [bit/token]",
+      "ylabel": "Frozen RoBERTa ROC-AUC",
+      "xscale": "log10",
+      "yscale": "linear",
+      "ylim": [
+        0,
+        1
+      ],
+      "ci": [
+        "roberta_e4_ci95_lower",
+        "roberta_e4_ci95_upper"
+      ]
+    },
+    {
+      "id": "forward_kl_roberta_auc",
+      "x": "roberta_e4_roc_auc",
+      "y": "kl_ref_to_stego_full_mean_bits",
+      "title": "Frozen RoBERTa ROC-AUC vs Full mean forward KL [bit/token]",
+      "xlabel": "Frozen RoBERTa ROC-AUC",
+      "ylabel": "Full mean forward KL [bit/token]",
+      "xscale": "linear",
+      "yscale": "log10",
+      "note": "Axes reversed to show +∞ separately; raw AUC CI in capacity/detectability plots."
+    }
+  ],
+  "aggregation_sensitivity": {
+    "bits_per_token_median": "bits_per_token_mean",
+    "tvd_mean_median": "tvd_mean_mean",
+    "kl_stego_to_ref_mean_bits_median": "kl_stego_to_ref_mean_bits_mean",
+    "ppl_raw_lm_median": "ppl_raw_lm_mean",
+    "nll_raw_lm_nats_per_token_median": "nll_raw_lm_nats_per_token_mean",
+    "encode_ms_per_token_median": "encode_ms_per_token_mean",
+    "decode_ms_per_token_median": "decode_ms_per_token_mean",
+    "payload_bits_per_second_encode_median": "payload_bits_per_second_encode_mean",
+    "payload_bits_per_second_decode_median": "payload_bits_per_second_decode_mean",
+    "entropy_utilization_median": "entropy_utilization_mean",
+    "reference_entropy_mean_bits_median": "reference_entropy_mean_bits_mean",
+    "ber_mean_ok": "ber_median_ok"
+  }
+}

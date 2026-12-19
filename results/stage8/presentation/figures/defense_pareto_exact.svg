@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><rect width="1200" height="440" fill="white"/><g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#253447">
+<text x="325.00" y="28.00" text-anchor="middle" font-size="23">Llama-3.2-3B</text>
+<line x1="90.00" y1="350.00" x2="555.00" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="80.00" y="355.00" text-anchor="end" font-size="15">0.0</text>
+<line x1="90.00" y1="292.00" x2="555.00" y2="292.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="80.00" y="297.00" text-anchor="end" font-size="15">0.2</text>
+<line x1="90.00" y1="234.00" x2="555.00" y2="234.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="80.00" y="239.00" text-anchor="end" font-size="15">0.4</text>
+<line x1="90.00" y1="176.00" x2="555.00" y2="176.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="80.00" y="181.00" text-anchor="end" font-size="15">0.6</text>
+<line x1="90.00" y1="118.00" x2="555.00" y2="118.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="80.00" y="123.00" text-anchor="end" font-size="15">0.8</text>
+<line x1="90.00" y1="60.00" x2="555.00" y2="60.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="80.00" y="65.00" text-anchor="end" font-size="15">1.0</text>
+<line x1="90.00" y1="60.00" x2="90.00" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="90.00" y="375.00" text-anchor="middle" font-size="15">0</text>
+<line x1="163.81" y1="60.00" x2="163.81" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="163.81" y="375.00" text-anchor="middle" font-size="15">1</text>
+<line x1="237.62" y1="60.00" x2="237.62" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="237.62" y="375.00" text-anchor="middle" font-size="15">2</text>
+<line x1="311.43" y1="60.00" x2="311.43" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="311.43" y="375.00" text-anchor="middle" font-size="15">3</text>
+<line x1="385.24" y1="60.00" x2="385.24" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="385.24" y="375.00" text-anchor="middle" font-size="15">4</text>
+<line x1="459.05" y1="60.00" x2="459.05" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="459.05" y="375.00" text-anchor="middle" font-size="15">5</text>
+<line x1="532.86" y1="60.00" x2="532.86" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="532.86" y="375.00" text-anchor="middle" font-size="15">6</text>
+<polyline points="133.25,60.00 182.26,76.11 320.22,80.14 396.62,84.17 532.86,209.03" fill="none" stroke="#0072b2" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="281.88" cy="96.25" r="6" fill="#009e73" stroke="white" stroke-width="1"/>
+<circle cx="320.22" cy="80.14" r="6" fill="#9467bd" stroke="#111827" stroke-width="2.5"/>
+<circle cx="371.98" cy="88.19" r="6" fill="#9467bd" stroke="white" stroke-width="1"/>
+<circle cx="395.47" cy="104.31" r="6" fill="#9467bd" stroke="white" stroke-width="1"/>
+<circle cx="163.81" cy="88.19" r="6" fill="#777777" stroke="white" stroke-width="1"/>
+<circle cx="385.24" cy="205.00" r="6" fill="#777777" stroke="white" stroke-width="1"/>
+<circle cx="532.86" cy="209.03" r="6" fill="#777777" stroke="#111827" stroke-width="2.5"/>
+<circle cx="182.26" cy="76.11" r="6" fill="#d55e00" stroke="#111827" stroke-width="2.5"/>
+<circle cx="311.72" cy="120.42" r="6" fill="#d55e00" stroke="white" stroke-width="1"/>
+<circle cx="133.25" cy="60.00" r="6" fill="#d55e00" stroke="#111827" stroke-width="2.5"/>
+<circle cx="364.19" cy="96.25" r="6" fill="#cc79a7" stroke="white" stroke-width="1"/>
+<circle cx="223.20" cy="112.36" r="6" fill="#0072b2" stroke="white" stroke-width="1"/>
+<circle cx="294.99" cy="128.47" r="6" fill="#0072b2" stroke="white" stroke-width="1"/>
+<circle cx="390.00" cy="148.61" r="6" fill="#0072b2" stroke="white" stroke-width="1"/>
+<circle cx="396.62" cy="84.17" r="6" fill="#b8860b" stroke="#111827" stroke-width="2.5"/>
+<text x="320.00" y="400.00" text-anchor="middle" font-size="18">BPT, бит/токен</text>
+<text x="555.00" y="55.00" text-anchor="end" font-size="18">5/15</text>
+<text x="90.00" y="48.00" text-anchor="start" font-size="15">Доля точного восстановления</text>
+<text x="915.00" y="28.00" text-anchor="middle" font-size="23">Qwen3-4B-Base</text>
+<line x1="680.00" y1="350.00" x2="1145.00" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="670.00" y="355.00" text-anchor="end" font-size="15">0.0</text>
+<line x1="680.00" y1="292.00" x2="1145.00" y2="292.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="670.00" y="297.00" text-anchor="end" font-size="15">0.2</text>
+<line x1="680.00" y1="234.00" x2="1145.00" y2="234.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="670.00" y="239.00" text-anchor="end" font-size="15">0.4</text>
+<line x1="680.00" y1="176.00" x2="1145.00" y2="176.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="670.00" y="181.00" text-anchor="end" font-size="15">0.6</text>
+<line x1="680.00" y1="118.00" x2="1145.00" y2="118.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="670.00" y="123.00" text-anchor="end" font-size="15">0.8</text>
+<line x1="680.00" y1="60.00" x2="1145.00" y2="60.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="670.00" y="65.00" text-anchor="end" font-size="15">1.0</text>
+<line x1="680.00" y1="60.00" x2="680.00" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="680.00" y="375.00" text-anchor="middle" font-size="15">0</text>
+<line x1="753.81" y1="60.00" x2="753.81" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="753.81" y="375.00" text-anchor="middle" font-size="15">1</text>
+<line x1="827.62" y1="60.00" x2="827.62" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="827.62" y="375.00" text-anchor="middle" font-size="15">2</text>
+<line x1="901.43" y1="60.00" x2="901.43" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="901.43" y="375.00" text-anchor="middle" font-size="15">3</text>
+<line x1="975.24" y1="60.00" x2="975.24" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="975.24" y="375.00" text-anchor="middle" font-size="15">4</text>
+<line x1="1049.05" y1="60.00" x2="1049.05" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="1049.05" y="375.00" text-anchor="middle" font-size="15">5</text>
+<line x1="1122.86" y1="60.00" x2="1122.86" y2="350.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="1122.86" y="375.00" text-anchor="middle" font-size="15">6</text>
+<polyline points="840.74,60.00 881.97,72.08 918.22,90.21 962.84,126.46 975.24,144.58 1122.86,229.17" fill="none" stroke="#0072b2" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="800.08" cy="84.17" r="6" fill="#009e73" stroke="white" stroke-width="1"/>
+<circle cx="840.74" cy="60.00" r="6" fill="#9467bd" stroke="#111827" stroke-width="2.5"/>
+<circle cx="878.94" cy="78.12" r="6" fill="#9467bd" stroke="white" stroke-width="1"/>
+<circle cx="877.93" cy="84.17" r="6" fill="#9467bd" stroke="white" stroke-width="1"/>
+<circle cx="753.81" cy="150.62" r="6" fill="#777777" stroke="white" stroke-width="1"/>
+<circle cx="975.24" cy="144.58" r="6" fill="#777777" stroke="#111827" stroke-width="2.5"/>
+<circle cx="1122.86" cy="229.17" r="6" fill="#777777" stroke="#111827" stroke-width="2.5"/>
+<circle cx="727.57" cy="60.00" r="6" fill="#d55e00" stroke="white" stroke-width="1"/>
+<circle cx="872.31" cy="120.42" r="6" fill="#d55e00" stroke="white" stroke-width="1"/>
+<circle cx="710.99" cy="60.00" r="6" fill="#d55e00" stroke="white" stroke-width="1"/>
+<circle cx="881.97" cy="72.08" r="6" fill="#cc79a7" stroke="#111827" stroke-width="2.5"/>
+<circle cx="812.05" cy="144.58" r="6" fill="#0072b2" stroke="white" stroke-width="1"/>
+<circle cx="878.22" cy="120.42" r="6" fill="#0072b2" stroke="white" stroke-width="1"/>
+<circle cx="962.84" cy="126.46" r="6" fill="#0072b2" stroke="#111827" stroke-width="2.5"/>
+<circle cx="918.22" cy="90.21" r="6" fill="#b8860b" stroke="#111827" stroke-width="2.5"/>
+<text x="910.00" y="400.00" text-anchor="middle" font-size="18">BPT, бит/токен</text>
+<text x="1145.00" y="55.00" text-anchor="end" font-size="18">6/15</text>
+<text x="680.00" y="48.00" text-anchor="start" font-size="15">Доля точного восстановления</text>
+<line x1="55.00" y1="414.00" x2="79.00" y2="414.00" stroke="#009e73" stroke-width="4"/>
+<text x="85.00" y="420.00" text-anchor="start" font-size="16">ADG</text>
+<line x1="220.00" y1="414.00" x2="244.00" y2="414.00" stroke="#9467bd" stroke-width="4"/>
+<text x="250.00" y="420.00" text-anchor="start" font-size="16">AC</text>
+<line x1="385.00" y1="414.00" x2="409.00" y2="414.00" stroke="#777777" stroke-width="4"/>
+<text x="415.00" y="420.00" text-anchor="start" font-size="16">Bins</text>
+<line x1="550.00" y1="414.00" x2="574.00" y2="414.00" stroke="#d55e00" stroke-width="4"/>
+<text x="580.00" y="420.00" text-anchor="start" font-size="16">DAIRstega</text>
+<line x1="715.00" y1="414.00" x2="739.00" y2="414.00" stroke="#cc79a7" stroke-width="4"/>
+<text x="745.00" y="420.00" text-anchor="start" font-size="16">Discop</text>
+<line x1="880.00" y1="414.00" x2="904.00" y2="414.00" stroke="#0072b2" stroke-width="4"/>
+<text x="910.00" y="420.00" text-anchor="start" font-size="16">Huffman</text>
+<line x1="1045.00" y1="414.00" x2="1069.00" y2="414.00" stroke="#b8860b" stroke-width="4"/>
+<text x="1075.00" y="420.00" text-anchor="start" font-size="16">RRC</text>
+</g></svg>

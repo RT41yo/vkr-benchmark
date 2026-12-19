@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img">
+<title>Ёмкость и искажение: Парето-фронт</title>
+<rect width="1200" height="490" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1f2937">
+<text x="322.00" y="28.00" font-size="23" text-anchor="middle" fill="#1f2937" font-weight="bold">Llama-3.2-3B</text>
+<line x1="87.00" y1="55.00" x2="87.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="87.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >0</text>
+<line x1="161.02" y1="55.00" x2="161.02" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="161.02" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >1</text>
+<line x1="235.03" y1="55.00" x2="235.03" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="235.03" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >2</text>
+<line x1="309.05" y1="55.00" x2="309.05" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="309.05" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >3</text>
+<line x1="383.06" y1="55.00" x2="383.06" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="383.06" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >4</text>
+<line x1="457.08" y1="55.00" x2="457.08" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="457.08" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >5</text>
+<line x1="531.09" y1="55.00" x2="531.09" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="531.09" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >6</text>
+<line x1="87.00" y1="370.58" x2="557.00" y2="370.58" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="376.58" font-size="17" text-anchor="end" fill="#1f2937" >10⁻¹⁶</text>
+<line x1="87.00" y1="292.90" x2="557.00" y2="292.90" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="298.90" font-size="17" text-anchor="end" fill="#1f2937" >10⁻¹²</text>
+<line x1="87.00" y1="215.22" x2="557.00" y2="215.22" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="221.22" font-size="17" text-anchor="end" fill="#1f2937" >10⁻⁸</text>
+<line x1="87.00" y1="137.54" x2="557.00" y2="137.54" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="143.54" font-size="17" text-anchor="end" fill="#1f2937" >10⁻⁴</text>
+<line x1="87.00" y1="59.86" x2="557.00" y2="59.86" stroke="#d7dce3" stroke-width="1"/>
+<text x="77.00" y="65.86" font-size="17" text-anchor="end" fill="#1f2937" >1</text>
+<line x1="87.00" y1="55.00" x2="87.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<line x1="87.00" y1="390.00" x2="557.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<text x="322.00" y="440.00" font-size="20" text-anchor="middle" fill="#1f2937" >Ёмкость BPT, бит/токен</text>
+<text x="25.00" y="222.50" font-size="20" text-anchor="middle" fill="#1f2937" transform="rotate(-90 25 222.5)">TVD</text>
+<polyline data-front-guide="meta-llama/Llama-3.2-3B" points="394.47,371.26 531.09,63.41" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="adg" data-point="default" data-x="2.599609375" data-y="0.019671790208817562" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>adg / default: 2.599609375; 0.019671790208817562</title>
+<circle cx="279.41" cy="92.99" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="arithmetic_coding" data-point="p32-k128" data-x="3.119140625" data-y="0.046059725408474195" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>arithmetic_coding / p32-k128: 3.119140625; 0.046059725408474195</title>
+<circle cx="317.87" cy="85.81" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="arithmetic_coding" data-point="p32-k2048" data-x="3.8203125" data-y="0.007992802331031305" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>arithmetic_coding / p32-k2048: 3.8203125; 0.007992802331031305</title>
+<circle cx="369.76" cy="100.59" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="arithmetic_coding" data-point="p32-k50000" data-x="4.138671875" data-y="0.0001689897230479019" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>arithmetic_coding / p32-k50000: 4.138671875; 0.0001689897230479019</title>
+<circle cx="393.33" cy="133.11" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="bins" data-point="b1" data-x="1.0" data-y="0.5323139269737522" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>bins / b1: 1.0; 0.5323139269737522</title>
+<circle cx="161.02" cy="65.17" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="bins" data-point="b4" data-x="4.0" data-y="0.6648893584968834" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>bins / b4: 4.0; 0.6648893584968834</title>
+<circle cx="383.06" cy="63.30" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="dairstega" data-point="a16-b075-k100" data-x="1.25" data-y="0.6299299590453613" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>dairstega / a16-b075-k100: 1.25; 0.6299299590453613</title>
+<circle cx="179.52" cy="63.75" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="dairstega" data-point="a32-b05-k100" data-x="3.00390625" data-y="0.8085573214281668" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>dairstega / a32-b05-k100: 3.00390625; 0.8085573214281668</title>
+<circle cx="309.34" cy="61.65" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="dairstega" data-point="a8-b1-k100" data-x="0.5859375" data-y="0.48963695364186277" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>dairstega / a8-b1-k100: 0.5859375; 0.48963695364186277</title>
+<circle cx="130.37" cy="65.88" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="discop" data-point="default" data-x="3.71484375" data-y="1.0124779678700946e-16" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>discop / default: 3.71484375; 1.0124779678700946e-16</title>
+<circle cx="361.96" cy="370.48" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="huffman" data-point="e2" data-x="1.8046875" data-y="0.40880050951563085" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>huffman / e2: 1.8046875; 0.40880050951563085</title>
+<circle cx="220.58" cy="67.40" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="huffman" data-point="e4" data-x="2.77734375" data-y="0.2741947977131028" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>huffman / e4: 2.77734375; 0.2741947977131028</title>
+<circle cx="292.57" cy="70.77" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="huffman" data-point="e8" data-x="4.064453125" data-y="0.1739512124161545" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>huffman / e8: 4.064453125; 0.1739512124161545</title>
+<circle cx="387.83" cy="74.61" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="bins" data-point="b6" data-x="6.0" data-y="0.6560411632358535" data-ci-lower="" data-ci-upper="" data-status="nondominated"><title>bins / b6: 6.0; 0.6560411632358535</title>
+<circle cx="531.09" cy="63.41" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="521.09" y="90.41" font-size="18" text-anchor="end" fill="#1f2937" >Bins/b6</text>
+<g data-model="meta-llama/Llama-3.2-3B" data-method="rrc" data-point="payload1024-margin40" data-x="4.154175306935256" data-y="9.224975090098002e-17" data-ci-lower="" data-ci-upper="" data-status="nondominated"><title>rrc / payload1024-margin40: 4.154175306935256; 9.224975090098002e-17</title>
+<rect x="388.47" y="365.26" width="12" height="12" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="406.47" y="359.26" font-size="18" text-anchor="start" fill="#1f2937" >RRC</text>
+<text x="557.00" y="382.00" font-size="19" text-anchor="end" fill="#0072b2" >2 из 15</text>
+<text x="917.00" y="28.00" font-size="23" text-anchor="middle" fill="#1f2937" font-weight="bold">Qwen3-4B-Base</text>
+<line x1="682.00" y1="55.00" x2="682.00" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="682.00" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >0</text>
+<line x1="756.02" y1="55.00" x2="756.02" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="756.02" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >1</text>
+<line x1="830.03" y1="55.00" x2="830.03" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="830.03" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >2</text>
+<line x1="904.05" y1="55.00" x2="904.05" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="904.05" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >3</text>
+<line x1="978.06" y1="55.00" x2="978.06" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="978.06" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >4</text>
+<line x1="1052.08" y1="55.00" x2="1052.08" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="1052.08" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >5</text>
+<line x1="1126.09" y1="55.00" x2="1126.09" y2="390.00" stroke="#d7dce3" stroke-width="1"/>
+<text x="1126.09" y="413.00" font-size="17" text-anchor="middle" fill="#1f2937" >6</text>
+<line x1="682.00" y1="370.58" x2="1152.00" y2="370.58" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="376.58" font-size="17" text-anchor="end" fill="#1f2937" >10⁻¹⁶</text>
+<line x1="682.00" y1="292.90" x2="1152.00" y2="292.90" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="298.90" font-size="17" text-anchor="end" fill="#1f2937" >10⁻¹²</text>
+<line x1="682.00" y1="215.22" x2="1152.00" y2="215.22" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="221.22" font-size="17" text-anchor="end" fill="#1f2937" >10⁻⁸</text>
+<line x1="682.00" y1="137.54" x2="1152.00" y2="137.54" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="143.54" font-size="17" text-anchor="end" fill="#1f2937" >10⁻⁴</text>
+<line x1="682.00" y1="59.86" x2="1152.00" y2="59.86" stroke="#d7dce3" stroke-width="1"/>
+<text x="672.00" y="65.86" font-size="17" text-anchor="end" fill="#1f2937" >1</text>
+<line x1="682.00" y1="55.00" x2="682.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<line x1="682.00" y1="390.00" x2="1152.00" y2="390.00" stroke="#475569" stroke-width="1.5"/>
+<text x="917.00" y="440.00" font-size="20" text-anchor="middle" fill="#1f2937" >Ёмкость BPT, бит/токен</text>
+<text x="620.00" y="222.50" font-size="20" text-anchor="middle" fill="#1f2937" transform="rotate(-90 620 222.5)">TVD</text>
+<polyline data-front-guide="Qwen/Qwen3-4B-Base" points="920.89,370.52 965.63,74.06 1126.09,63.49" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="adg" data-point="default" data-x="1.626953125" data-y="0.012071087482420185" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>adg / default: 1.626953125; 0.012071087482420185</title>
+<circle cx="802.42" cy="97.11" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="arithmetic_coding" data-point="p32-k128" data-x="2.177734375" data-y="0.03052516640811018" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>arithmetic_coding / p32-k128: 2.177734375; 0.03052516640811018</title>
+<circle cx="843.19" cy="89.28" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="arithmetic_coding" data-point="p32-k2048" data-x="2.6953125" data-y="0.005312440140234039" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>arithmetic_coding / p32-k2048: 2.6953125; 0.005312440140234039</title>
+<circle cx="881.50" cy="104.03" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="arithmetic_coding" data-point="p32-k50000" data-x="2.681640625" data-y="2.8877141052303153e-05" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>arithmetic_coding / p32-k50000: 2.681640625; 2.8877141052303153e-05</title>
+<circle cx="880.48" cy="148.01" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="bins" data-point="b1" data-x="1.0" data-y="0.5004622381210215" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>bins / b1: 1.0; 0.5004622381210215</title>
+<circle cx="756.02" cy="65.69" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="bins" data-point="b4" data-x="4.0" data-y="0.6583368252347033" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>bins / b4: 4.0; 0.6583368252347033</title>
+<circle cx="978.06" cy="63.38" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="dairstega" data-point="a16-b075-k100" data-x="0.64453125" data-y="0.4505907917769796" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>dairstega / a16-b075-k100: 0.64453125; 0.4505907917769796</title>
+<circle cx="729.71" cy="66.58" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="dairstega" data-point="a32-b05-k100" data-x="2.60546875" data-y="0.830770338864323" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>dairstega / a32-b05-k100: 2.60546875; 0.830770338864323</title>
+<circle cx="874.85" cy="61.42" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="dairstega" data-point="a8-b1-k100" data-x="0.419921875" data-y="0.3485069915209449" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>dairstega / a8-b1-k100: 0.419921875; 0.3485069915209449</title>
+<circle cx="713.08" cy="68.75" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="discop" data-point="default" data-x="2.736328125" data-y="1.0521740444493088e-16" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>discop / default: 2.736328125; 1.0521740444493088e-16</title>
+<circle cx="884.53" cy="370.15" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="huffman" data-point="e2" data-x="1.7890625" data-y="0.38622457341312977" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>huffman / e2: 1.7890625; 0.38622457341312977</title>
+<circle cx="814.42" cy="67.88" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="huffman" data-point="e4" data-x="2.685546875" data-y="0.2749526195093219" data-ci-lower="" data-ci-upper="" data-status="dominated"><title>huffman / e4: 2.685546875; 0.2749526195093219</title>
+<circle cx="880.77" cy="70.74" r="5.5" fill="#a7b2c0" stroke="#a7b2c0" stroke-width="1"/>
+</g>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="bins" data-point="b6" data-x="6.0" data-y="0.6501903531976179" data-ci-lower="" data-ci-upper="" data-status="nondominated"><title>bins / b6: 6.0; 0.6501903531976179</title>
+<circle cx="1126.09" cy="63.49" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="1116.09" y="90.49" font-size="18" text-anchor="end" fill="#1f2937" >Bins/b6</text>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="huffman" data-point="e8" data-x="3.83203125" data-y="0.18554510789263032" data-ci-lower="" data-ci-upper="" data-status="nondominated"><title>huffman / e8: 3.83203125; 0.18554510789263032</title>
+<circle cx="965.63" cy="74.06" r="7" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="975.63" y="108.06" font-size="18" text-anchor="start" fill="#1f2937" >Huffman/e8</text>
+<g data-model="Qwen/Qwen3-4B-Base" data-method="rrc" data-point="payload1024-margin40" data-x="3.227510076041853" data-y="1.0076779813430854e-16" data-ci-lower="" data-ci-upper="" data-status="nondominated"><title>rrc / payload1024-margin40: 3.227510076041853; 1.0076779813430854e-16</title>
+<rect x="914.89" y="364.52" width="12" height="12" fill="#0072b2" stroke="#111827" stroke-width="3"/>
+</g>
+<text x="932.89" y="358.52" font-size="18" text-anchor="start" fill="#1f2937" >RRC</text>
+<text x="1152.00" y="382.00" font-size="19" text-anchor="end" fill="#0072b2" >3 из 15</text>
+<text x="600.00" y="474.00" font-size="19" text-anchor="middle" fill="#1f2937" >Обводка — фронт; пунктир — визуальный ориентир, не новые решения. Квадрат — RRC.</text>
+</g></svg>

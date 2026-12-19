@@ -1,0 +1,32 @@
+{
+  "base_checkpoint": "0c60c91",
+  "config_sha256": "d2484a2bf7a28c6830821d604e960a2a97c634de073662ca1c7399d18bdfd217",
+  "dataset_manifest_sha256": "10847b73f40c23db8ad2dff4c711d9f5de0a08c5ec8107d6d9369defde4769b6",
+  "dominance_pairs": 1714,
+  "front_count": 50,
+  "inference_repeated": false,
+  "membership_rows": 746,
+  "output_sha256": {
+    "dominance_pairs.csv": "a2fbd5ba848535147ea15418279dd51fa4824a6522450b4dee51b51971f184ec",
+    "figures/capacity_auc_distance.svg": "ce6a1b4e718bafa41387d61b3091e68733053beab987b8c6609f83cb89202c3b",
+    "figures/capacity_ber.svg": "1b0ccb46b2ee14e0b7d23888561b1382e487f415858d891c9d63d4896bbc82db",
+    "figures/capacity_decode_throughput.svg": "57fb07d2b22aff99ebeeb9bec8dd877e7304574491e90c6308a55d8a5ba4066a",
+    "figures/capacity_decode_time.svg": "21007e592c400c68746353fd39fafcd3518aa1c7ec589898f17801c07e12c640",
+    "figures/capacity_encode_throughput.svg": "b4a65384df9efafa84deb8db3820274c30a40e0269dd4d6829acafbf653c45ab",
+    "figures/capacity_encode_time.svg": "19f8c7689a97be1660e4f336a5f62ae79fe59261d6fb82f5aa3472dc1cefee7f",
+    "figures/capacity_entropy_utilization.svg": "7b662383ac7f96b84ce39e228e47734064c406d164efde7f70420ddeefcc2115",
+    "figures/capacity_exact.svg": "e5cccf78f3409593dbe4edf360c1e234ad9da63ff762e0c9720ae3a428e1d5d3",
+    "figures/capacity_forward_infinite_rate.svg": "c6b30a4d80b00917d623ff975c96ef4c435d2e8600028805d10db12b3645983e",
+    "figures/capacity_forward_kl.svg": "7b7f1eb09dfa7b13c6a1ec573c8043e05b8b1d85eb053a65bf098871f405054b",
+    "figures/capacity_ppl.svg": "58bd050eb333ad9f96efaadf372a6feb41b46e800725245aae7a766023f4db1e",
+    "figures/capacity_reverse_kl.svg": "23c9fe7e037bcdad9a885482ed36e85e7ec27aaa9fdf85397fa80344aa04d8de",
+    "figures/capacity_tvd.svg": "6edce55b780665420d24970d7d942b0c26dacec21b2261359e05be95f0c905df",
+    "membership.svg": "4513d0f0f37a5820acb0346be2e6164703beb603fa93136b41df565f2de800b9",
+    "pareto_fronts.json": "13f861590acc822e6bbfadceadf000eeb3e874af349d2d2ca7b1fda28677027e",
+    "pareto_membership.csv": "f12da07287e79deec7d2efce2d240cece33664bb155fb19bcf4f6bbe3e626ca5",
+    "point_key.csv": "eb817a7ec631404e6567c0a22120390f8d8b084a0340279750e7f2411329e7e5"
+  },
+  "schema_version": "stage8.pareto.manifest.v1",
+  "script_sha256": "ecff60e5e8b889761df2ee949fedfd259af936c040f54b1bb1d608a3e449d9da",
+  "tradeoff_manifest_sha256": "1633931c5493fb12c3692a7101ecd3f838bf693bf3324cee8b37f03934af0742"
+}

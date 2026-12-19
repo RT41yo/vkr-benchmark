@@ -1,0 +1,293 @@
+{
+  "schema_version": "stage8.pareto.v1",
+  "policy": {
+    "dominance": "exact weak preference on every axis and strict on at least one",
+    "near_zero": "TVD <= 1e-9 mapped to zero only for named sensitivity; transitive equivalence, not pairwise epsilon",
+    "missing": "incomplete front marked; missing points not classified; complete-point membership provisional",
+    "infinity": "positive infinity valid only for full forward KL",
+    "auc": "absolute distance from 0.5; raw AUC and CI unchanged; no joint uncertainty claim"
+  },
+  "directions": {
+    "tvd_mean_median": "min",
+    "ppl_raw_lm_median": "min",
+    "encode_ms_per_token_median": "min",
+    "auc_distance_to_chance": "min",
+    "kl_stego_to_ref_mean_bits_median": "min",
+    "kl_ref_to_stego_full_mean_bits": "min",
+    "decode_ms_per_token_median": "min",
+    "ber_mean_ok": "min",
+    "kl_ref_to_stego_infinite_rate_ok": "min",
+    "tvd_mean_mean": "min",
+    "ppl_raw_lm_mean": "min",
+    "encode_ms_per_token_mean": "min",
+    "bits_per_token_median": "max",
+    "exact_roundtrip_rate": "max",
+    "payload_bits_per_second_encode_median": "max",
+    "payload_bits_per_second_decode_median": "max",
+    "entropy_utilization_median": "max",
+    "bits_per_token_mean": "max"
+  },
+  "fronts": [
+    {
+      "id": "capacity_tvd",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_forward_kl",
+      "fields": [
+        "bits_per_token_median",
+        "kl_ref_to_stego_full_mean_bits"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_reverse_kl",
+      "fields": [
+        "bits_per_token_median",
+        "kl_stego_to_ref_mean_bits_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_ppl",
+      "fields": [
+        "bits_per_token_median",
+        "ppl_raw_lm_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_auc_distance",
+      "fields": [
+        "bits_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_exact",
+      "fields": [
+        "bits_per_token_median",
+        "exact_roundtrip_rate"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_ber",
+      "fields": [
+        "bits_per_token_median",
+        "ber_mean_ok"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_encode_time",
+      "fields": [
+        "bits_per_token_median",
+        "encode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_decode_time",
+      "fields": [
+        "bits_per_token_median",
+        "decode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_encode_throughput",
+      "fields": [
+        "bits_per_token_median",
+        "payload_bits_per_second_encode_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_decode_throughput",
+      "fields": [
+        "bits_per_token_median",
+        "payload_bits_per_second_decode_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_entropy_utilization",
+      "fields": [
+        "bits_per_token_median",
+        "entropy_utilization_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_forward_infinite_rate",
+      "fields": [
+        "bits_per_token_median",
+        "kl_ref_to_stego_infinite_rate_ok"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "detectability_aware",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core_near_zero",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": true
+    },
+    {
+      "id": "detectability_near_zero",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "scope": "all",
+      "near_zero_tvd": true
+    },
+    {
+      "id": "core_streaming",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "scope": "streaming_only",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "detectability_streaming",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median",
+        "auc_distance_to_chance"
+      ],
+      "scope": "streaming_only",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core_mean",
+      "fields": [
+        "bits_per_token_mean",
+        "tvd_mean_mean",
+        "ppl_raw_lm_mean",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_mean"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core_reverse_kl",
+      "fields": [
+        "bits_per_token_median",
+        "kl_stego_to_ref_mean_bits_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core_forward_kl",
+      "fields": [
+        "bits_per_token_median",
+        "kl_ref_to_stego_full_mean_bits",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "encode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core_decode_time",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "decode_ms_per_token_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "core_throughput",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median",
+        "ppl_raw_lm_median",
+        "exact_roundtrip_rate",
+        "payload_bits_per_second_encode_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": false
+    },
+    {
+      "id": "capacity_tvd_near_zero",
+      "fields": [
+        "bits_per_token_median",
+        "tvd_mean_median"
+      ],
+      "scope": "all",
+      "near_zero_tvd": true
+    }
+  ]
+}

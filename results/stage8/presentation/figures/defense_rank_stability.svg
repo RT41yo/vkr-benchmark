@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><rect width="1200" height="440" fill="white"/><g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#253447">
+<text x="300.00" y="45.00" text-anchor="end" font-size="18">BPT</text>
+<rect x="320.00" y="25.00" width="696.43" height="28.00" fill="#2465a6"/>
+<text x="1026.43" y="45.00" text-anchor="start" font-size="18">0.893</text>
+<text x="300.00" y="94.00" text-anchor="end" font-size="18">TVD</text>
+<rect x="320.00" y="74.00" width="774.43" height="28.00" fill="#2465a6"/>
+<text x="1104.43" y="94.00" text-anchor="start" font-size="18">0.993</text>
+<text x="300.00" y="143.00" text-anchor="end" font-size="18">PPL</text>
+<rect x="320.00" y="123.00" width="610.07" height="28.00" fill="#2465a6"/>
+<text x="940.07" y="143.00" text-anchor="start" font-size="18">0.782</text>
+<text x="300.00" y="192.00" text-anchor="end" font-size="18">Точное восстановление</text>
+<rect x="320.00" y="172.00" width="596.06" height="28.00" fill="#2465a6"/>
+<text x="926.06" y="192.00" text-anchor="start" font-size="18">0.764</text>
+<text x="300.00" y="241.00" text-anchor="end" font-size="18">Время встраивания</text>
+<rect x="320.00" y="221.00" width="768.86" height="28.00" fill="#2465a6"/>
+<text x="1098.86" y="241.00" text-anchor="start" font-size="18">0.986</text>
+<text x="300.00" y="290.00" text-anchor="end" font-size="18">Время извлечения</text>
+<rect x="320.00" y="270.00" width="777.21" height="28.00" fill="#2465a6"/>
+<text x="1107.21" y="290.00" text-anchor="start" font-size="18">0.996</text>
+<text x="300.00" y="339.00" text-anchor="end" font-size="18">Обратная KL</text>
+<rect x="320.00" y="319.00" width="768.86" height="28.00" fill="#2465a6"/>
+<text x="1098.86" y="339.00" text-anchor="start" font-size="18">0.986</text>
+<text x="300.00" y="388.00" text-anchor="end" font-size="18">ROC-AUC</text>
+<rect x="320.00" y="368.00" width="727.07" height="28.00" fill="#2465a6"/>
+<text x="1057.07" y="388.00" text-anchor="start" font-size="18">0.932</text>
+</g></svg>

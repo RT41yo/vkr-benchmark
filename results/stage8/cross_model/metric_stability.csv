@@ -1,0 +1,87 @@
+metric,label,direction,scope,variant,n,spearman,kendall_tau_b,status,n_expected,n_missing,concordant,discordant,both_tied,one_tied,mean_abs_rank_change,max_abs_rank_change,median_abs_delta,n_finite_deltas,n_both_infinite
+bits_per_token_median,BPT,max,all,primary,15,0.8928571428571429,0.7333333333333333,ok,15,0,91,14,0,0,1.4666666666666666,5.0,0.3984375,15,0
+bits_per_token_median,BPT,max,streaming_only,primary,14,0.8901098901098901,0.7362637362637363,ok,14,0,79,12,0,0,1.2857142857142858,5.0,0.3154296875,14,0
+bits_per_token_median,BPT,max,all,common_repeats,15,0.8857142857142857,0.7333333333333333,ok,15,0,91,14,0,0,1.4666666666666666,6.0,0.244140625,15,0
+bits_per_token_median,BPT,max,streaming_only,common_repeats,14,0.8989010989010989,0.7582417582417582,ok,14,0,80,11,0,0,1.2857142857142858,5.0,0.205078125,14,0
+entropy_utilization_median,Entropy utilization,max,all,primary,15,0.9785714285714285,0.9047619047619048,ok,15,0,100,5,0,0,0.5333333333333333,2.0,0.019339488477984612,15,0
+entropy_utilization_median,Entropy utilization,max,streaming_only,primary,14,0.9868131868131869,0.9340659340659341,ok,14,0,88,3,0,0,0.42857142857142855,1.0,0.02186766772113366,14,0
+entropy_utilization_median,Entropy utilization,max,all,common_repeats,15,0.9821428571428571,0.9238095238095239,ok,15,0,101,4,0,0,0.4,2.0,0.020674701729244793,15,0
+entropy_utilization_median,Entropy utilization,max,streaming_only,common_repeats,14,0.9912087912087912,0.9560439560439561,ok,14,0,89,2,0,0,0.2857142857142857,1.0,0.022431829652538093,14,0
+reference_entropy_mean_bits_median,Reference entropy,none,all,primary,15,0.7321428571428571,0.5619047619047619,ok,15,0,82,23,0,0,2.4,6.0,0.8459028149914034,15,0
+reference_entropy_mean_bits_median,Reference entropy,none,streaming_only,primary,14,0.6747252747252748,0.5164835164835165,ok,14,0,69,22,0,0,2.4285714285714284,6.0,0.702433258506582,14,0
+reference_entropy_mean_bits_median,Reference entropy,none,all,common_repeats,15,0.7535714285714286,0.6,ok,15,0,84,21,0,0,2.1333333333333333,6.0,0.8382567157217062,15,0
+reference_entropy_mean_bits_median,Reference entropy,none,streaming_only,common_repeats,14,0.6967032967032967,0.5384615384615384,ok,14,0,70,21,0,0,2.2857142857142856,6.0,0.7051450982815262,14,0
+tvd_mean_median,TVD,min,all,primary,15,0.9928571428571429,0.9619047619047619,ok,15,0,103,2,0,0,0.26666666666666666,1.0,0.007600702726397377,15,0
+tvd_mean_median,TVD,min,streaming_only,primary,14,0.9912087912087912,0.9560439560439561,ok,14,0,89,2,0,0,0.2857142857142857,1.0,0.0095972991014366,14,0
+tvd_mean_median,TVD,min,all,common_repeats,15,0.9928571428571429,0.9619047619047619,ok,15,0,103,2,0,0,0.26666666666666666,1.0,0.0074140972715169735,15,0
+tvd_mean_median,TVD,min,streaming_only,common_repeats,14,0.9912087912087912,0.9560439560439561,ok,14,0,89,2,0,0,0.2857142857142857,1.0,0.008122053752664666,14,0
+tvd_mean_median,TVD,min,all,near_zero_tied,15,0.9928443649373881,0.9615384615384616,ok,15,0,102,2,1,0,0.26666666666666666,1.0,0.007600702726397377,15,0
+tvd_mean_median,TVD,min,streaming_only,near_zero_tied,14,0.9912087912087912,0.9560439560439561,ok,14,0,89,2,0,0,0.2857142857142857,1.0,0.0095972991014366,14,0
+kl_ref_to_stego_full_mean_bits,Forward KL (full),min,all,primary,15,1.0,1.0,ok,15,0,39,0,66,0,0.0,0.0,1.8024214967849728e-17,3,12
+kl_ref_to_stego_full_mean_bits,Forward KL (full),min,streaming_only,primary,14,1.0,1.0,ok,14,0,25,0,66,0,0.0,0.0,0.0010791251029578627,2,12
+kl_ref_to_stego_full_mean_bits,Forward KL (full),min,all,common_repeats,15,1.0,1.0,ok,15,0,39,0,66,0,0.0,0.0,1.848294889601647e-17,3,12
+kl_ref_to_stego_full_mean_bits,Forward KL (full),min,streaming_only,common_repeats,14,1.0,1.0,ok,14,0,25,0,66,0,0.0,0.0,0.0010283464521545888,2,12
+kl_ref_to_stego_infinite_rate_ok,Forward KL infinite rate,min,all,primary,15,1.0,1.0,ok,15,0,36,0,69,0,0.0,0.0,0.0,15,0
+kl_ref_to_stego_infinite_rate_ok,Forward KL infinite rate,min,streaming_only,primary,14,1.0,1.0,ok,14,0,24,0,67,0,0.0,0.0,0.0,14,0
+kl_ref_to_stego_infinite_rate_ok,Forward KL infinite rate,min,all,common_repeats,15,1.0,1.0,ok,15,0,36,0,69,0,0.0,0.0,0.0,15,0
+kl_ref_to_stego_infinite_rate_ok,Forward KL infinite rate,min,streaming_only,common_repeats,14,1.0,1.0,ok,14,0,24,0,67,0,0.0,0.0,0.0,14,0
+kl_stego_to_ref_mean_bits_median,Reverse KL,min,all,primary,15,0.9857142857142858,0.9428571428571428,ok,15,0,102,3,0,0,0.4,2.0,0.02471900771428305,15,0
+kl_stego_to_ref_mean_bits_median,Reverse KL,min,streaming_only,primary,14,0.9824175824175824,0.9340659340659341,ok,14,0,88,3,0,0,0.42857142857142855,2.0,0.02504303065902009,14,0
+kl_stego_to_ref_mean_bits_median,Reverse KL,min,all,common_repeats,15,0.975,0.9238095238095239,ok,15,0,101,4,0,0,0.5333333333333333,3.0,0.03281485472981838,15,0
+kl_stego_to_ref_mean_bits_median,Reverse KL,min,streaming_only,common_repeats,14,0.9692307692307692,0.9120879120879121,ok,14,0,87,4,0,0,0.5714285714285714,3.0,0.03433786682573292,14,0
+ppl_raw_lm_median,PPL,min,all,primary,15,0.7821428571428571,0.6761904761904762,ok,15,0,88,17,0,0,2.0,6.0,7.117620195734623,15,0
+ppl_raw_lm_median,PPL,min,streaming_only,primary,14,0.7582417582417582,0.6483516483516484,ok,14,0,75,16,0,0,2.0,6.0,5.864884799661947,14,0
+ppl_raw_lm_median,PPL,min,all,common_repeats,15,0.7821428571428571,0.6761904761904762,ok,15,0,88,17,0,0,2.0,6.0,4.57311927359162,15,0
+ppl_raw_lm_median,PPL,min,streaming_only,common_repeats,14,0.7582417582417582,0.6483516483516484,ok,14,0,75,16,0,0,2.0,6.0,4.310617141346862,14,0
+nll_raw_lm_nats_per_token_median,NLL,min,all,primary,15,0.7821428571428571,0.6761904761904762,ok,15,0,88,17,0,0,2.0,6.0,0.3944232910871506,15,0
+nll_raw_lm_nats_per_token_median,NLL,min,streaming_only,primary,14,0.7582417582417582,0.6483516483516484,ok,14,0,75,16,0,0,2.0,6.0,0.2463336456567049,14,0
+nll_raw_lm_nats_per_token_median,NLL,min,all,common_repeats,15,0.7821428571428571,0.6761904761904762,ok,15,0,88,17,0,0,2.0,6.0,0.3861762695014477,15,0
+nll_raw_lm_nats_per_token_median,NLL,min,streaming_only,common_repeats,14,0.7582417582417582,0.6483516483516484,ok,14,0,75,16,0,0,2.0,6.0,0.26006116531789303,14,0
+exact_roundtrip_rate,Exact recovery,max,all,primary,15,0.7641841565932412,0.6436905702741654,ok,15,0,81,16,0,8,2.1333333333333333,8.5,0.06944444444444442,15,0
+exact_roundtrip_rate,Exact recovery,max,streaming_only,primary,14,0.7691572374750594,0.6783401849199248,ok,14,0,71,12,0,8,1.7857142857142858,8.5,0.06944444444444442,14,0
+exact_roundtrip_rate,Exact recovery,max,all,common_repeats,15,0.8066850626526387,0.6733753362236721,ok,15,0,81,14,1,9,2.0,7.0,0.0625,15,0
+exact_roundtrip_rate,Exact recovery,max,streaming_only,common_repeats,14,0.8000079013516251,0.6590586383396044,ok,14,0,70,13,1,7,1.9285714285714286,6.5,0.0625,14,0
+ber_mean_ok,Mean BER,min,all,primary,15,0.9143445938560616,0.8140915784106942,ok,15,0,84,6,3,12,1.4,4.5,0.010606553819444434,15,0
+ber_mean_ok,Mean BER,min,streaming_only,primary,14,0.9075784589028723,0.8314971796756815,ok,14,0,72,4,3,12,1.2142857142857142,4.5,0.009660121528062508,14,0
+ber_mean_ok,Mean BER,min,all,common_repeats,15,0.8820990314577504,0.8051461864740558,ok,15,0,83,7,6,9,1.4666666666666666,6.5,0.007893880208333329,15,0
+ber_mean_ok,Mean BER,min,streaming_only,common_repeats,14,0.8535357487992701,0.7713925327798312,ok,14,0,69,7,6,9,1.5714285714285714,6.5,0.007108646186904173,14,0
+encode_ms_per_token_median,Encode ms/token,min,all,primary,15,0.9857142857142858,0.9428571428571428,ok,15,0,102,3,0,0,0.26666666666666666,2.0,8.905107529102452,15,0
+encode_ms_per_token_median,Encode ms/token,min,streaming_only,primary,14,0.9824175824175824,0.9340659340659341,ok,14,0,88,3,0,0,0.2857142857142857,2.0,8.29769349899756,14,0
+encode_ms_per_token_median,Encode ms/token,min,all,common_repeats,15,0.975,0.9238095238095239,ok,15,0,101,4,0,0,0.4,3.0,8.909246853150421,15,0
+encode_ms_per_token_median,Encode ms/token,min,streaming_only,common_repeats,14,0.9692307692307692,0.9120879120879121,ok,14,0,87,4,0,0,0.42857142857142855,3.0,8.336446960010235,14,0
+decode_ms_per_token_median,Decode ms/token,min,all,primary,15,0.9964285714285714,0.9809523809523809,ok,15,0,104,1,0,0,0.13333333333333333,1.0,9.978128390201846,15,0
+decode_ms_per_token_median,Decode ms/token,min,streaming_only,primary,14,0.9956043956043956,0.978021978021978,ok,14,0,90,1,0,0,0.14285714285714285,1.0,7.3881604203400535,14,0
+decode_ms_per_token_median,Decode ms/token,min,all,common_repeats,15,1.0,1.0,ok,15,0,105,0,0,0,0.0,0.0,9.973362833790134,15,0
+decode_ms_per_token_median,Decode ms/token,min,streaming_only,common_repeats,14,1.0,1.0,ok,14,0,91,0,0,0,0.0,0.0,7.385469281045317,14,0
+payload_bits_per_second_encode_median,Encode bit/s,max,all,primary,15,0.9928571428571429,0.9619047619047619,ok,15,0,103,2,0,0,0.26666666666666666,1.0,16.943190630658655,15,0
+payload_bits_per_second_encode_median,Encode bit/s,max,streaming_only,primary,14,0.9912087912087912,0.9560439560439561,ok,14,0,89,2,0,0,0.2857142857142857,1.0,18.5847972007434,14,0
+payload_bits_per_second_encode_median,Encode bit/s,max,all,common_repeats,15,0.9892857142857143,0.9619047619047619,ok,15,0,103,2,0,0,0.26666666666666666,2.0,16.75440654157004,15,0
+payload_bits_per_second_encode_median,Encode bit/s,max,streaming_only,common_repeats,14,0.9868131868131869,0.9560439560439561,ok,14,0,89,2,0,0,0.2857142857142857,2.0,18.767728752034632,14,0
+payload_bits_per_second_decode_median,Decode bit/s,max,all,primary,15,0.9642857142857143,0.8857142857142857,ok,15,0,99,6,0,0,0.5333333333333333,3.0,21.187899076887927,15,0
+payload_bits_per_second_decode_median,Decode bit/s,max,streaming_only,primary,14,0.9560439560439561,0.8681318681318682,ok,14,0,85,6,0,0,0.5714285714285714,3.0,21.7228114895983,14,0
+payload_bits_per_second_decode_median,Decode bit/s,max,all,common_repeats,15,0.9714285714285714,0.9238095238095239,ok,15,0,101,4,0,0,0.5333333333333333,2.0,20.991192561050386,15,0
+payload_bits_per_second_decode_median,Decode bit/s,max,streaming_only,common_repeats,14,0.9648351648351648,0.9120879120879121,ok,14,0,87,4,0,0,0.5714285714285714,2.0,21.70190086097721,14,0
+carrier_tokens_median,Carrier length,none,all,primary,15,-1.0,-1.0,ok,15,0,0,14,91,0,1.8666666666666667,14.0,0.0,15,0
+carrier_tokens_median,Carrier length,none,streaming_only,primary,14,,,constant_axis,14,0,0,0,91,0,0.0,0.0,0.0,14,0
+carrier_tokens_median,Carrier length,none,all,common_repeats,15,-1.0,-1.0,ok,15,0,0,14,91,0,1.8666666666666667,14.0,0.0,15,0
+carrier_tokens_median,Carrier length,none,streaming_only,common_repeats,14,,,constant_axis,14,0,0,0,91,0,0.0,0.0,0.0,14,0
+roberta_e4_roc_auc,Raw RoBERTa AUC,none,all,primary,15,0.9321428571428572,0.7904761904761904,ok,15,0,94,11,0,0,1.4666666666666666,2.0,0.042341820987654266,15,0
+roberta_e4_roc_auc,Raw RoBERTa AUC,none,streaming_only,primary,14,0.9340659340659341,0.8021978021978022,ok,14,0,82,9,0,0,1.2857142857142858,2.0,0.0315152391975308,14,0
+auc_distance_to_chance,RoBERTa AUC distance,min,all,primary,15,0.9321428571428572,0.7904761904761904,ok,15,0,94,11,0,0,1.3333333333333333,3.0,0.02068865740740733,15,0
+auc_distance_to_chance,RoBERTa AUC distance,min,streaming_only,primary,14,0.9428571428571428,0.8241758241758241,ok,14,0,83,8,0,0,1.1428571428571428,2.0,0.0315152391975308,14,0
+tfidf_logreg_roc_auc,Raw TF-IDF AUC,none,all,primary,15,0.9142857142857143,0.7714285714285715,ok,15,0,93,12,0,0,1.6,3.0,0.044656635802469036,15,0
+tfidf_logreg_roc_auc,Raw TF-IDF AUC,none,streaming_only,primary,14,0.9164835164835164,0.7802197802197802,ok,14,0,81,10,0,0,1.4285714285714286,3.0,0.05148051697530859,14,0
+hard_failure_rate,Hard failure rate,min,all,primary,15,0.9241306746864403,0.8485326982138522,ok,15,0,64,3,28,10,1.0,5.0,0.0,15,0
+hard_failure_rate,Hard failure rate,min,streaming_only,primary,14,0.9224882942318039,0.8408960247005429,ok,14,0,58,3,21,9,1.0,4.5,0.0,14,0
+hard_failure_rate,Hard failure rate,min,all,common_repeats,15,0.9116850585370013,0.8317287147910364,ok,15,0,62,3,28,12,1.0666666666666667,5.0,0.0,15,0
+hard_failure_rate,Hard failure rate,min,streaming_only,common_repeats,14,0.9076743543215191,0.8223233522860539,ok,14,0,56,3,21,11,1.0714285714285714,4.5,0.0,14,0
+soft_failure_rate,Soft failure rate,min,all,primary,15,0.88531506237384,0.7631984736045792,ok,15,0,80,8,4,13,1.7333333333333334,4.0,0.041666666666666664,15,0
+soft_failure_rate,Soft failure rate,min,streaming_only,primary,14,0.8866402876786157,0.7799204203436179,ok,14,0,69,6,4,12,1.5,4.0,0.04166666666666667,14,0
+soft_failure_rate,Soft failure rate,min,all,common_repeats,15,0.9044441446139493,0.8133832825816072,ok,15,0,79,5,7,14,1.5333333333333334,3.5,0.020833333333333336,15,0
+soft_failure_rate,Soft failure rate,min,streaming_only,common_repeats,14,0.8908366780628151,0.7954603708834843,ok,14,0,67,5,7,12,1.5714285714285714,3.5,0.02083333333333334,14,0
+token_exact_rate,Token exactness,max,all,primary,15,0.779687608754,0.6504436355879909,ok,15,0,82,16,0,7,2.066666666666667,8.0,0.06944444444444442,15,0
+token_exact_rate,Token exactness,max,streaming_only,primary,14,0.78604843268753,0.6859943405700353,ok,14,0,72,12,0,7,1.7857142857142858,8.0,0.06944444444444442,14,0
+token_exact_rate,Token exactness,max,all,common_repeats,15,0.8066850626526387,0.6733753362236721,ok,15,0,81,14,1,9,2.0,7.0,0.0625,15,0
+token_exact_rate,Token exactness,max,streaming_only,common_repeats,14,0.8000079013516251,0.6590586383396044,ok,14,0,70,13,1,7,1.9285714285714286,6.5,0.0625,14,0
+stego_roberta_truncation_rate,Stego detector truncation,none,all,primary,15,0.5590169943749475,0.5457768229098153,ok,15,0,14,0,58,33,2.2,5.5,0.0,15,0
+stego_roberta_truncation_rate,Stego detector truncation,none,streaming_only,primary,14,,,constant_axis,14,0,0,0,58,33,2.357142857142857,5.5,0.0,14,0

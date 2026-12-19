@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><rect width="1200" height="440" fill="white"/><g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#253447">
+<text x="570.00" y="35.00" text-anchor="middle" font-size="20">Llama-3.2-3B</text>
+<text x="840.00" y="35.00" text-anchor="middle" font-size="20">Qwen3-4B-Base</text>
+<text x="390.00" y="90.00" text-anchor="end" font-size="18">BPT — TVD</text>
+<rect x="450.00" y="60.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="570.00" y="90.00" text-anchor="middle" font-size="22">-0.307</text>
+<rect x="720.00" y="60.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="840.00" y="90.00" text-anchor="middle" font-size="22">-0.107</text>
+<text x="390.00" y="148.00" text-anchor="end" font-size="18">BPT — Обратная KL</text>
+<rect x="450.00" y="118.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="570.00" y="148.00" text-anchor="middle" font-size="22">-0.314</text>
+<rect x="720.00" y="118.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="840.00" y="148.00" text-anchor="middle" font-size="22">-0.082</text>
+<text x="390.00" y="206.00" text-anchor="end" font-size="18">BPT — PPL</text>
+<rect x="450.00" y="176.00" width="240.00" height="48.00" fill="#dbeafe"/>
+<text x="570.00" y="206.00" text-anchor="middle" font-size="22">+0.811</text>
+<rect x="720.00" y="176.00" width="240.00" height="48.00" fill="#dbeafe"/>
+<text x="840.00" y="206.00" text-anchor="middle" font-size="22">+0.789</text>
+<text x="390.00" y="264.00" text-anchor="end" font-size="18">BPT — ROC-AUC</text>
+<rect x="450.00" y="234.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="570.00" y="264.00" text-anchor="middle" font-size="22">-0.239</text>
+<rect x="720.00" y="234.00" width="240.00" height="48.00" fill="#dbeafe"/>
+<text x="840.00" y="264.00" text-anchor="middle" font-size="22">+0.104</text>
+<text x="390.00" y="322.00" text-anchor="end" font-size="18">BPT — Точное восстановление</text>
+<rect x="450.00" y="292.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="570.00" y="322.00" text-anchor="middle" font-size="22">-0.497</text>
+<rect x="720.00" y="292.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="840.00" y="322.00" text-anchor="middle" font-size="22">-0.451</text>
+<text x="390.00" y="380.00" text-anchor="end" font-size="18">BPT — Время встраивания</text>
+<rect x="450.00" y="350.00" width="240.00" height="48.00" fill="#dbeafe"/>
+<text x="570.00" y="380.00" text-anchor="middle" font-size="22">+0.136</text>
+<rect x="720.00" y="350.00" width="240.00" height="48.00" fill="#ffedd5"/>
+<text x="840.00" y="380.00" text-anchor="middle" font-size="22">-0.175</text>
+</g></svg>

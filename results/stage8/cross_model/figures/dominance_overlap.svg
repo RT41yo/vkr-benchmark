@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="750" viewBox="0 0 920 750">
+<rect width="920" height="750" fill="white"/>
+<text x="20.00" y="25.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" text-anchor="start" font-weight="bold" fill="#18212f">Dominance edge overlap</text>
+<line x1="350.00" y1="47.00" x2="350.00" y2="708.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="350.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">0</text>
+<line x1="475.00" y1="47.00" x2="475.00" y2="708.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="475.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">0.25</text>
+<line x1="600.00" y1="47.00" x2="600.00" y2="708.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="600.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">0.5</text>
+<line x1="725.00" y1="47.00" x2="725.00" y2="708.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="725.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">0.75</text>
+<line x1="850.00" y1="47.00" x2="850.00" y2="708.00" stroke="#d6dbe2" stroke-width="1"/>
+<text x="850.00" y="42.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#18212f">1</text>
+<text x="20.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_tvd</text>
+<rect x="350.00" y="56" width="400.00" height="16" rx="2" fill="#0072b2"/>
+<text x="755.00" y="68.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.800</text>
+<text x="20.00" y="94.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_forward_kl</text>
+<rect x="350.00" y="82" width="386.14" height="16" rx="2" fill="#0072b2"/>
+<text x="741.14" y="94.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.772</text>
+<text x="20.00" y="120.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_reverse_kl</text>
+<rect x="350.00" y="108" width="391.30" height="16" rx="2" fill="#0072b2"/>
+<text x="746.30" y="120.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.783</text>
+<text x="20.00" y="146.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_ppl</text>
+<rect x="350.00" y="134" width="137.93" height="16" rx="2" fill="#0072b2"/>
+<text x="492.93" y="146.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.276</text>
+<text x="20.00" y="172.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_auc_distance</text>
+<rect x="350.00" y="160" width="316.18" height="16" rx="2" fill="#0072b2"/>
+<text x="671.18" y="172.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.632</text>
+<text x="20.00" y="198.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_exact</text>
+<rect x="350.00" y="186" width="166.67" height="16" rx="2" fill="#0072b2"/>
+<text x="521.67" y="198.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.333</text>
+<text x="20.00" y="224.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_ber</text>
+<rect x="350.00" y="212" width="210.00" height="16" rx="2" fill="#0072b2"/>
+<text x="565.00" y="224.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.420</text>
+<text x="20.00" y="250.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_encode_time</text>
+<rect x="350.00" y="238" width="358.33" height="16" rx="2" fill="#0072b2"/>
+<text x="713.33" y="250.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.717</text>
+<text x="20.00" y="276.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_decode_time</text>
+<rect x="350.00" y="264" width="375.00" height="16" rx="2" fill="#0072b2"/>
+<text x="730.00" y="276.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.750</text>
+<text x="20.00" y="302.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_encode_throughput</text>
+<rect x="350.00" y="290" width="400.00" height="16" rx="2" fill="#0072b2"/>
+<text x="755.00" y="302.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.800</text>
+<text x="20.00" y="328.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_decode_throughput</text>
+<rect x="350.00" y="316" width="380.95" height="16" rx="2" fill="#0072b2"/>
+<text x="735.95" y="328.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.762</text>
+<text x="20.00" y="354.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_entropy_utilization</text>
+<rect x="350.00" y="342" width="402.06" height="16" rx="2" fill="#0072b2"/>
+<text x="757.06" y="354.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.804</text>
+<text x="20.00" y="380.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_forward_infinite_rate</text>
+<rect x="350.00" y="368" width="387.25" height="16" rx="2" fill="#0072b2"/>
+<text x="742.25" y="380.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.775</text>
+<text x="20.00" y="406.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core</text>
+<rect x="350.00" y="394" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="406.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="432.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">detectability_aware</text>
+<rect x="350.00" y="420" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="432.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="458.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_near_zero</text>
+<rect x="350.00" y="446" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="458.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="484.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">detectability_near_zero</text>
+<rect x="350.00" y="472" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="484.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="510.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_streaming</text>
+<rect x="350.00" y="498" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="510.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="536.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">detectability_streaming</text>
+<rect x="350.00" y="524" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="536.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="562.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_mean</text>
+<rect x="350.00" y="550" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="562.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="588.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_reverse_kl</text>
+<rect x="350.00" y="576" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="588.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="614.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_forward_kl</text>
+<rect x="350.00" y="602" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="614.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="640.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_decode_time</text>
+<rect x="350.00" y="628" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="640.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="666.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">core_throughput</text>
+<rect x="350.00" y="654" width="0.00" height="16" rx="2" fill="#0072b2"/>
+<text x="355.00" y="666.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.000</text>
+<text x="20.00" y="692.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#18212f">capacity_tvd_near_zero</text>
+<rect x="350.00" y="680" width="400.00" height="16" rx="2" fill="#0072b2"/>
+<text x="755.00" y="692.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">0.800</text>
+<text x="20.00" y="735.00" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#18212f">Jaccard of ordered dominance pairs; undefined if both edge sets empty.</text>
+</svg>

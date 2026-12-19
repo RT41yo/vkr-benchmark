@@ -1,0 +1,16 @@
+point_number,method_id,method_point_id
+1,adg,default
+2,arithmetic_coding,p32-k128
+3,arithmetic_coding,p32-k2048
+4,arithmetic_coding,p32-k50000
+5,bins,b1
+6,bins,b4
+7,bins,b6
+8,dairstega,a16-b075-k100
+9,dairstega,a32-b05-k100
+10,dairstega,a8-b1-k100
+11,discop,default
+12,huffman,e2
+13,huffman,e4
+14,huffman,e8
+15,rrc,payload1024-margin40

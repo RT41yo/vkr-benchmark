@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><rect width="1200" height="440" fill="white"/><g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#253447">
+<text x="325.00" y="28.00" text-anchor="middle" font-size="23">Llama-3.2-3B</text>
+<line x1="85.00" y1="365.00" x2="545.00" y2="365.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="73.00" y="370.00" text-anchor="end" font-size="18">1</text>
+<line x1="85.00" y1="281.00" x2="545.00" y2="281.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="73.00" y="286.00" text-anchor="end" font-size="18">5</text>
+<line x1="85.00" y1="176.00" x2="545.00" y2="176.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="73.00" y="181.00" text-anchor="end" font-size="18">10</text>
+<line x1="85.00" y1="71.00" x2="545.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="73.00" y="76.00" text-anchor="end" font-size="18">15</text>
+<line x1="85.00" y1="365.00" x2="85.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="85.00" y="390.00" text-anchor="middle" font-size="15">BPT</text>
+<line x1="200.00" y1="365.00" x2="200.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="200.00" y="390.00" text-anchor="middle" font-size="15">TVD</text>
+<line x1="315.00" y1="365.00" x2="315.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="315.00" y="390.00" text-anchor="middle" font-size="15">PPL</text>
+<line x1="430.00" y1="365.00" x2="430.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="430.00" y="390.00" text-anchor="middle" font-size="15">Точное восст.</text>
+<line x1="545.00" y1="365.00" x2="545.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="545.00" y="390.00" text-anchor="middle" font-size="15">Время встра.</text>
+<polyline points="85.00,281.00 200.00,155.00 315.00,197.00 430.00,207.50 545.00,344.00" fill="none" stroke="#009e73" stroke-width="1.5"/>
+<polyline points="85.00,218.00 200.00,176.00 315.00,134.00 430.00,113.00 545.00,260.00" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="85.00,176.00 200.00,134.00 315.00,218.00 430.00,165.50 545.00,281.00" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="85.00,113.00 200.00,113.00 315.00,260.00 430.00,239.00 545.00,302.00" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="85.00,344.00 200.00,281.00 315.00,92.00 430.00,165.50 545.00,134.00" fill="none" stroke="#777777" stroke-width="1.5"/>
+<polyline points="85.00,155.00 200.00,344.00 315.00,323.00 430.00,344.00 545.00,92.00" fill="none" stroke="#777777" stroke-width="1.5"/>
+<polyline points="85.00,71.00 200.00,323.00 315.00,365.00 430.00,365.00 545.00,113.00" fill="none" stroke="#777777" stroke-width="1.5"/>
+<polyline points="85.00,323.00 200.00,302.00 315.00,176.00 430.00,92.00 545.00,239.00" fill="none" stroke="#d55e00" stroke-width="1.5"/>
+<polyline points="85.00,239.00 200.00,365.00 315.00,344.00 430.00,281.00 545.00,197.00" fill="none" stroke="#d55e00" stroke-width="1.5"/>
+<polyline points="85.00,365.00 200.00,260.00 315.00,71.00 430.00,71.00 545.00,218.00" fill="none" stroke="#d55e00" stroke-width="1.5"/>
+<polyline points="85.00,197.00 200.00,92.00 315.00,239.00 430.00,207.50 545.00,365.00" fill="none" stroke="#cc79a7" stroke-width="1.5"/>
+<polyline points="85.00,302.00 200.00,239.00 315.00,113.00 430.00,260.00 545.00,71.00" fill="none" stroke="#0072b2" stroke-width="1.5"/>
+<polyline points="85.00,260.00 200.00,218.00 315.00,155.00 430.00,302.00 545.00,155.00" fill="none" stroke="#0072b2" stroke-width="1.5"/>
+<polyline points="85.00,134.00 200.00,197.00 315.00,302.00 430.00,323.00 545.00,176.00" fill="none" stroke="#0072b2" stroke-width="1.5"/>
+<polyline points="85.00,92.00 200.00,71.00 315.00,281.00 430.00,134.00 545.00,323.00" fill="none" stroke="#b8860b" stroke-width="1.5"/>
+<text x="325.00" y="55.00" text-anchor="middle" font-size="17">15/15 недоминируемых</text>
+<text x="915.00" y="28.00" text-anchor="middle" font-size="23">Qwen3-4B-Base</text>
+<line x1="675.00" y1="365.00" x2="1135.00" y2="365.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="663.00" y="370.00" text-anchor="end" font-size="18">1</text>
+<line x1="675.00" y1="281.00" x2="1135.00" y2="281.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="663.00" y="286.00" text-anchor="end" font-size="18">5</text>
+<line x1="675.00" y1="176.00" x2="1135.00" y2="176.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="663.00" y="181.00" text-anchor="end" font-size="18">10</text>
+<line x1="675.00" y1="71.00" x2="1135.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="663.00" y="76.00" text-anchor="end" font-size="18">15</text>
+<line x1="675.00" y1="365.00" x2="675.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="675.00" y="390.00" text-anchor="middle" font-size="15">BPT</text>
+<line x1="790.00" y1="365.00" x2="790.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="790.00" y="390.00" text-anchor="middle" font-size="15">TVD</text>
+<line x1="905.00" y1="365.00" x2="905.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="905.00" y="390.00" text-anchor="middle" font-size="15">PPL</text>
+<line x1="1020.00" y1="365.00" x2="1020.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="1020.00" y="390.00" text-anchor="middle" font-size="15">Точное восст.</text>
+<line x1="1135.00" y1="365.00" x2="1135.00" y2="71.00" stroke="#d1d5db" stroke-width="1"/>
+<text x="1135.00" y="390.00" text-anchor="middle" font-size="15">Время встра.</text>
+<polyline points="675.00,302.00 790.00,155.00 905.00,134.00 1020.00,186.50 1135.00,344.00" fill="none" stroke="#009e73" stroke-width="1.5"/>
+<polyline points="675.00,260.00 790.00,176.00 905.00,92.00 1020.00,92.00 1135.00,260.00" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="675.00,176.00 790.00,134.00 905.00,197.00 1020.00,155.00 1135.00,281.00" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="675.00,218.00 790.00,113.00 905.00,176.00 1020.00,186.50 1135.00,302.00" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="675.00,323.00 790.00,302.00 905.00,155.00 1020.00,344.00 1135.00,134.00" fill="none" stroke="#777777" stroke-width="1.5"/>
+<polyline points="675.00,92.00 790.00,344.00 905.00,323.00 1020.00,312.50 1135.00,92.00" fill="none" stroke="#777777" stroke-width="1.5"/>
+<polyline points="675.00,71.00 790.00,323.00 905.00,365.00 1020.00,365.00 1135.00,71.00" fill="none" stroke="#777777" stroke-width="1.5"/>
+<polyline points="675.00,344.00 790.00,281.00 905.00,113.00 1020.00,92.00 1135.00,239.00" fill="none" stroke="#d55e00" stroke-width="1.5"/>
+<polyline points="675.00,365.00 790.00,239.00 905.00,71.00 1020.00,92.00 1135.00,218.00" fill="none" stroke="#d55e00" stroke-width="1.5"/>
+<polyline points="675.00,155.00 790.00,92.00 905.00,218.00 1020.00,134.00 1135.00,365.00" fill="none" stroke="#cc79a7" stroke-width="1.5"/>
+<polyline points="675.00,281.00 790.00,260.00 905.00,239.00 1020.00,312.50 1135.00,113.00" fill="none" stroke="#0072b2" stroke-width="1.5"/>
+<polyline points="675.00,113.00 790.00,197.00 905.00,302.00 1020.00,281.00 1135.00,176.00" fill="none" stroke="#0072b2" stroke-width="1.5"/>
+<polyline points="675.00,134.00 790.00,71.00 905.00,260.00 1020.00,218.00 1135.00,323.00" fill="none" stroke="#b8860b" stroke-width="1.5"/>
+<polyline points="675.00,239.00 790.00,365.00 905.00,344.00 1020.00,249.50 1135.00,197.00" fill="none" stroke="#d55e00" stroke-width="4" stroke-dasharray="8 5"/>
+<polyline points="675.00,197.00 790.00,218.00 905.00,281.00 1020.00,249.50 1135.00,155.00" fill="none" stroke="#0072b2" stroke-width="4"/>
+<text x="915.00" y="55.00" text-anchor="middle" font-size="17">14/15 недоминируемых</text>
+<line x1="55.00" y1="414.00" x2="79.00" y2="414.00" stroke="#009e73" stroke-width="4"/>
+<text x="85.00" y="420.00" text-anchor="start" font-size="16">ADG</text>
+<line x1="220.00" y1="414.00" x2="244.00" y2="414.00" stroke="#9467bd" stroke-width="4"/>
+<text x="250.00" y="420.00" text-anchor="start" font-size="16">AC</text>
+<line x1="385.00" y1="414.00" x2="409.00" y2="414.00" stroke="#777777" stroke-width="4"/>
+<text x="415.00" y="420.00" text-anchor="start" font-size="16">Bins</text>
+<line x1="550.00" y1="414.00" x2="574.00" y2="414.00" stroke="#d55e00" stroke-width="4"/>
+<text x="580.00" y="420.00" text-anchor="start" font-size="16">DAIRstega</text>
+<line x1="715.00" y1="414.00" x2="739.00" y2="414.00" stroke="#cc79a7" stroke-width="4"/>
+<text x="745.00" y="420.00" text-anchor="start" font-size="16">Discop</text>
+<line x1="880.00" y1="414.00" x2="904.00" y2="414.00" stroke="#0072b2" stroke-width="4"/>
+<text x="910.00" y="420.00" text-anchor="start" font-size="16">Huffman</text>
+<line x1="1045.00" y1="414.00" x2="1069.00" y2="414.00" stroke="#b8860b" stroke-width="4"/>
+<text x="1075.00" y="420.00" text-anchor="start" font-size="16">RRC</text>
+</g></svg>

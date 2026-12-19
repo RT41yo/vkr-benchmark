@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><rect width="1200" height="440" fill="white"/><g font-family="DejaVu Sans, sans-serif" font-size="18" fill="#253447">
+<text x="100.00" y="65.00" text-anchor="start" font-size="23">Токены совпали: 1481</text>
+<rect x="100.00" y="80.00" width="1000.00" height="45.00" fill="#009e73"/>
+<rect x="1100.00" y="80.00" width="0.00" height="45.00" fill="#e69f00"/>
+<rect x="1100.00" y="80.00" width="0.00" height="45.00" fill="#d55e00"/>
+<text x="600.00" y="160.00" text-anchor="middle" font-size="22">Точно: 1481     Ошибки извлечения: 0     Отказы: 0</text>
+<text x="100.00" y="235.00" text-anchor="start" font-size="23">Токены не совпали: 319</text>
+<rect x="100.00" y="250.00" width="3.13" height="45.00" fill="#009e73"/>
+<rect x="103.13" y="250.00" width="692.79" height="45.00" fill="#e69f00"/>
+<rect x="795.92" y="250.00" width="304.08" height="45.00" fill="#d55e00"/>
+<text x="600.00" y="330.00" text-anchor="middle" font-size="22">Точно: 1     Ошибки извлечения: 221     Отказы: 97</text>
+</g></svg>
