@@ -1,0 +1,117 @@
+{
+  "generative_models": [
+    {
+      "asset_hash_origin": "stage9_local_baseline",
+      "assets": {
+        "config.json": {
+          "sha256": "35f063e9f381e8678eea34bc56c3ecef3c6d10149f6b2cbdf27b8ee1bad3073d",
+          "size_bytes": 844
+        },
+        "generation_config.json": {
+          "sha256": "da81b0dd4001a8e19fb5840d2b524f6957f44ddde6f5c3fe32b1f36cef5205bf",
+          "size_bytes": 185
+        },
+        "model-00001-of-00002.safetensors": {
+          "sha256": "584d8d3e3f82f7964955174dfe5e3b1cf117a9d859f022cfdf7fcb884856e002",
+          "size_bytes": 4965799096
+        },
+        "model-00002-of-00002.safetensors": {
+          "sha256": "4719a04514ec2f060240711b7c33ab21187cac730ecaba3040b7a0fd95a9cefb",
+          "size_bytes": 1459729952
+        },
+        "model.safetensors.index.json": {
+          "sha256": "0a57c30afc07c81610ae7fe013bea3b9d50365f9a8145ae98e8714220f3d7c7c",
+          "size_bytes": 20919
+        },
+        "special_tokens_map.json": {
+          "sha256": "cc2e013b7545f183ef03e079a3c91c6f364fa37e4068c512d7dd843e59024535",
+          "size_bytes": 301
+        },
+        "tokenizer.json": {
+          "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+          "size_bytes": 9085657
+        },
+        "tokenizer_config.json": {
+          "sha256": "8004530facf809ac432114de2a4dcc65fcb632da5ec16d666091aeb6a2ee444a",
+          "size_bytes": 50500
+        }
+      },
+      "dtype": "bfloat16",
+      "id": "meta-llama/Llama-3.2-3B",
+      "local_path": "models/llama-3.2-3b",
+      "prompt_add_special_tokens": true,
+      "revision": "13afe5124825b4f3751f836b40dafda64c1ed062",
+      "revision_source": "configs/models/llama-3.2-3b.local.json"
+    },
+    {
+      "asset_hash_origin": "stage9_local_baseline",
+      "assets": {
+        "config.json": {
+          "sha256": "304b2545a258d35620f1d4bf46940c0471d9baa00715ff8e77f84c2fca5057c1",
+          "size_bytes": 727
+        },
+        "generation_config.json": {
+          "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+          "size_bytes": 138
+        },
+        "merges.txt": {
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "size_bytes": 1671853
+        },
+        "model-00001-of-00003.safetensors": {
+          "sha256": "4c807e2503d68ae373d508689d00a41f4b33f33c2536da97ab81a20caddc1241",
+          "size_bytes": 3957900840
+        },
+        "model-00002-of-00003.safetensors": {
+          "sha256": "f4707585548b2fc75a6b1d732e8465c62040a8699903c32850781beeb9b27826",
+          "size_bytes": 3987450520
+        },
+        "model-00003-of-00003.safetensors": {
+          "sha256": "c7b1aa8fb672de2e00423c99876926022e50b18d4f0d140670788510a27f9965",
+          "size_bytes": 99630640
+        },
+        "model.safetensors.index.json": {
+          "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c",
+          "size_bytes": 32819
+        },
+        "tokenizer.json": {
+          "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+          "size_bytes": 7031645
+        },
+        "tokenizer_config.json": {
+          "sha256": "3c04ed3ca964ea2f6b2b5faf0dc4d31aec1cb1e8b4bcf63f402d295046b422b5",
+          "size_bytes": 9678
+        },
+        "vocab.json": {
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "size_bytes": 2776833
+        }
+      },
+      "dtype": "bfloat16",
+      "id": "Qwen/Qwen3-4B-Base",
+      "local_path": "models/qwen3-4b-base",
+      "prompt_add_special_tokens": true,
+      "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+      "revision_source": "configs/models/qwen3-4b-base.local.json"
+    }
+  ],
+  "roberta_base": {
+    "historical_manifest": {
+      "asset_sha256": {
+        "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+        "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+        "model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+        "pytorch_model.bin": "278b7a95739c4392fae9b818bb5343dde20be1b89318f37a6d939e1e1b9e461b",
+        "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+        "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+        "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+      },
+      "base_model": "FacebookAI/roberta-base",
+      "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+      "schema_version": "stage7.roberta_base_snapshot.v1",
+      "status": "pinned"
+    },
+    "source_manifest": "results/stage7/checkpoints/roberta_base_snapshot.json"
+  },
+  "schema_version": "stage9.model_assets_manifest.v1"
+}
