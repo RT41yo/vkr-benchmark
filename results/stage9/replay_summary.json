@@ -1,0 +1,901 @@
+{
+  "schema_version": "stage9.replay_comparison.v1",
+  "counts": {
+    "exact": 11
+  },
+  "runs": [
+    {
+      "run_id": "869cc2c136042b9e",
+      "model": "Llama",
+      "method": "bins",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 17.072014449013295,
+          "replay": 17.421823714414586,
+          "relative_delta": 0.02049021610460906,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 4370.435698947404,
+          "replay": 4459.986870890134,
+          "relative_delta": 0.02049021610460906,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3410.720550953556,
+          "replay": 3423.8973930187058,
+          "relative_delta": 0.0038633602103419922,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 18.822898015557143,
+          "replay": 17.434440719455324,
+          "relative_delta": -0.07376426812461387,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 4818.661891982629,
+          "replay": 4463.216824180563,
+          "relative_delta": -0.07376426812461387,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 5721.853709985226,
+          "replay": 5443.013463242096,
+          "relative_delta": -0.04873250189121834,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 1974.7843150562403,
+          "replay": 379.3566391977947,
+          "relative_delta": -0.8078997102086103,
+          "flagged": true
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 58.57539559766461,
+          "replay": 57.39927210792595,
+          "relative_delta": -0.020078797210642298,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 53.12678202758677,
+          "replay": 57.35773324142751,
+          "relative_delta": 0.07963876320692195,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 56.52332999125065,
+          "replay": 56.29283880989533,
+          "relative_delta": -0.004077806126974422,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "327f58e0ac2bb26e",
+      "model": "Llama",
+      "method": "huffman",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 17.277751554686915,
+          "replay": 17.20075832116663,
+          "relative_delta": -0.004456206774162,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 4423.10439799985,
+          "replay": 4403.394130218658,
+          "relative_delta": -0.004456206774162,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3434.419252032967,
+          "replay": 3381.997272997978,
+          "relative_delta": -0.015263709870004452,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 17.9518331875812,
+          "replay": 18.840184066675647,
+          "relative_delta": 0.04948524586942984,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 4595.669296020787,
+          "replay": 4823.087121068966,
+          "relative_delta": 0.04948524586942984,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 5536.34374500507,
+          "replay": 5799.687634178554,
+          "relative_delta": 0.04756639061855125,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 369.1646149800363,
+          "replay": 2119.3594837677665,
+          "relative_delta": 4.7409605302566105,
+          "flagged": true
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 163.68593975023433,
+          "replay": 164.41862313243547,
+          "relative_delta": 0.004476153439441009,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 157.5396211879048,
+          "replay": 150.11132534540164,
+          "relative_delta": -0.047151921443578236,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 48.010696982601075,
+          "replay": 44.79634411109146,
+          "relative_delta": -0.06695076459053467,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "23c184239176c761",
+      "model": "Llama",
+      "method": "arithmetic_coding",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 66.97077101961924,
+          "replay": 67.46188425279342,
+          "relative_delta": 0.007333247410729629,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 17144.517381022524,
+          "replay": 17270.242368715117,
+          "relative_delta": 0.007333247410729629,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3440.3683240252576,
+          "replay": 3373.6433247686364,
+          "relative_delta": -0.019394725498039833,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 74.5836241875466,
+          "replay": 73.38635133947946,
+          "relative_delta": -0.016052757707999056,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 19093.40779201193,
+          "replay": 18786.905942906742,
+          "relative_delta": -0.016052757707999056,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 8118.924752987368,
+          "replay": 8403.9077427733,
+          "relative_delta": 0.035101075383297646,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 13726.429520000238,
+          "replay": 13515.345009000157,
+          "relative_delta": -0.01537796195962818,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 53.71979738662496,
+          "replay": 53.32872465463385,
+          "relative_delta": -0.007279862378789935,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 48.23654373449861,
+          "replay": 49.023506201548656,
+          "relative_delta": 0.01631465287773537,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 24678.63209602183,
+          "replay": 24279.597244079923,
+          "relative_delta": -0.01616924513438611,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "0c72bd9eea6b6d05",
+      "model": "Llama",
+      "method": "adg",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 267.723495585912,
+          "replay": 269.0379667068896,
+          "relative_delta": 0.004909808599730422,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 68537.21486999348,
+          "replay": 68873.71947696374,
+          "relative_delta": 0.004909808599730422,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3400.6168540054205,
+          "replay": 3477.054653907544,
+          "relative_delta": 0.022477627790408426,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 311.3058683594687,
+          "replay": 329.3321892891754,
+          "relative_delta": 0.05790549668948569,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 79694.30230002399,
+          "replay": 84309.0404580289,
+          "relative_delta": 0.05790549668948569,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 21882.28539300144,
+          "replay": 23515.346400119597,
+          "relative_delta": 0.07462936241753142,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 778541.6025669605,
+          "replay": 806579.95877137,
+          "relative_delta": 0.03601394724695908,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 12.02266537330157,
+          "replay": 11.963924792468978,
+          "relative_delta": -0.00488582015790233,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 10.339509553617761,
+          "replay": 9.773566340257512,
+          "relative_delta": -0.05473598243953724,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 122948.61492301061,
+          "replay": 126190.3588809655,
+          "relative_delta": 0.02636665699719227,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "9da9c6edc6106b3b",
+      "model": "Llama",
+      "method": "discop",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "original_kl_ref_to_stego_bits_max": 5.893466722509944e-16,
+      "original_kl_stego_to_ref_bits_max": 6.269321288513226e-16,
+      "original_tvd_max": 2.2306219936096796e-16,
+      "replay_kl_ref_to_stego_bits_max": 5.893466722509944e-16,
+      "replay_kl_stego_to_ref_bits_max": 6.269321288513226e-16,
+      "replay_tvd_max": 2.2306219936096796e-16,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 297.8410455311149,
+          "replay": 320.8464454173736,
+          "relative_delta": 0.07724052890438629,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 76247.30765596541,
+          "replay": 82136.69002684765,
+          "relative_delta": 0.07724052890438629,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3447.1779259783943,
+          "replay": 3529.338688982534,
+          "relative_delta": 0.023834210118649626,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 290.0059773710595,
+          "replay": 307.74544793996483,
+          "relative_delta": 0.06116932736944207,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 74241.53020699123,
+          "replay": 78782.834672631,
+          "relative_delta": 0.06116932736944207,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 9388.65947598606,
+          "replay": 9473.95620169118,
+          "relative_delta": 0.009085080348615162,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 188537.2954730051,
+          "replay": 191380.5895351543,
+          "relative_delta": 0.015080804331131884,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 13.954591089312451,
+          "replay": 12.954016039022454,
+          "relative_delta": -0.07170221211686513,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 14.331601154144915,
+          "replay": 13.50548002520188,
+          "relative_delta": -0.057643324012272554,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 137653.0004609922,
+          "replay": 147916.22980880493,
+          "relative_delta": 0.0745587042305054,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "07824df336aebe74",
+      "model": "Llama",
+      "method": "dairstega",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 50.000574050677926,
+          "replay": 51.16088257392448,
+          "relative_delta": 0.023205904037632227,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 12800.14695697355,
+          "replay": 13097.185938924667,
+          "relative_delta": 0.023205904037632227,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3325.5437099887786,
+          "replay": 3514.402326080017,
+          "relative_delta": 0.056790297335131246,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 52.708087284962346,
+          "replay": 52.382701936210196,
+          "relative_delta": -0.006173347687480632,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 13493.27034495036,
+          "replay": 13409.97169566981,
+          "relative_delta": -0.006173347687480632,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 6208.014981963061,
+          "replay": 5909.078411888913,
+          "relative_delta": -0.04815332613447067,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 386.1041750260483,
+          "replay": 523.1103570113191,
+          "relative_delta": 0.3548425291594626,
+          "flagged": true
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 11.484243149248694,
+          "replay": 11.223785069975825,
+          "relative_delta": -0.022679603338937343,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 10.894319630601071,
+          "replay": 10.961991817437431,
+          "relative_delta": 0.006211694638210831,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 16759.85860997207,
+          "replay": 17083.676896625548,
+          "relative_delta": 0.0193210631538864,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "ad9dfefce41dead6",
+      "model": "Llama",
+      "method": "rrc",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "original_kl_ref_to_stego_bits_max": 1.1923946615162425e-15,
+      "original_kl_stego_to_ref_bits_max": 9.144821019157728e-16,
+      "original_tvd_max": 3.9375033916720475e-16,
+      "replay_kl_ref_to_stego_bits_max": 1.1923946615162425e-15,
+      "replay_kl_stego_to_ref_bits_max": 9.144821019157728e-16,
+      "replay_tvd_max": 3.9375033916720475e-16,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 109.91026831231322,
+          "replay": 113.14139752995975,
+          "relative_delta": 0.029397883084637536,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 31324.426469009268,
+          "replay": 32245.298296038527,
+          "relative_delta": 0.02939788308463752,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3766.9854189898615,
+          "replay": 3904.9887733126525,
+          "relative_delta": 0.036634958454338104,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 110.43011891917814,
+          "replay": 112.50053546667148,
+          "relative_delta": 0.018748658135636337,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 31472.58389196577,
+          "replay": 32062.652608001372,
+          "relative_delta": 0.018748658135636392,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 10349.399012980939,
+          "replay": 10747.634768602438,
+          "relative_delta": 0.0384791189442019,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 1011.260265011515,
+          "replay": 1115.0545909331413,
+          "relative_delta": 0.10263858821788514,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 32.690143617253185,
+          "replay": 31.75656775133021,
+          "relative_delta": -0.028558328677095603,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 32.536254522826255,
+          "replay": 31.93746981946392,
+          "relative_delta": -0.01840361504862978,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 48680.625929004236,
+          "replay": 49655.32736212481,
+          "relative_delta": 0.02002236854024998,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "174b2e8af78cc0f8",
+      "model": "Qwen",
+      "method": "arithmetic_coding",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 79.00233941836632,
+          "replay": 78.74461023851609,
+          "relative_delta": -0.003262298075572098,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 20224.598891101778,
+          "replay": 20158.62022106012,
+          "relative_delta": -0.003262298075572098,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3985.037992038997,
+          "replay": 4082.511915185023,
+          "relative_delta": 0.024459973365561917,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 85.82332885328015,
+          "replay": 85.25812696223056,
+          "relative_delta": -0.006585644003809586,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 21970.772186439717,
+          "replay": 21826.080502331024,
+          "relative_delta": -0.006585644003809586,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 10437.285888154292,
+          "replay": 9463.372456317302,
+          "relative_delta": -0.09331098546819776,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 15074.722764460603,
+          "replay": 15517.622338942601,
+          "relative_delta": 0.02938027991640125,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 49.34584885335305,
+          "replay": 49.50735660754049,
+          "relative_delta": 0.003272975497238112,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 45.42398380590201,
+          "replay": 45.72511312296377,
+          "relative_delta": 0.0066293022282786105,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 27773.047197348205,
+          "replay": 28438.816351888818,
+          "relative_delta": 0.02397177197769572,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "2f03242cb8d0150d",
+      "model": "Qwen",
+      "method": "rrc",
+      "expected_outcome": "exact",
+      "original_outcome": "exact",
+      "replay_outcome": "exact",
+      "original_ber": 0.0,
+      "replay_ber": 0.0,
+      "original_kl_ref_to_stego_bits_max": 1.0405076358338736e-15,
+      "original_kl_stego_to_ref_bits_max": 1.125532923943014e-15,
+      "original_tvd_max": 3.901234828315539e-16,
+      "replay_kl_ref_to_stego_bits_max": 1.0405076358338736e-15,
+      "replay_kl_stego_to_ref_bits_max": 1.125532923943014e-15,
+      "replay_tvd_max": 3.901234828315539e-16,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 133.0999952016561,
+          "replay": 132.9394949270988,
+          "relative_delta": -0.0012058623617088634,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 77730.39719776716,
+          "replay": 77636.6650374257,
+          "relative_delta": -0.00120586236170877,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 8505.082452844363,
+          "replay": 8761.904103012057,
+          "relative_delta": 0.03019625636689803,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 133.53566407744913,
+          "replay": 133.08272689897572,
+          "relative_delta": -0.003391881723901916,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 77984.82782123028,
+          "replay": 77720.31250900181,
+          "relative_delta": -0.0033918817239019104,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 27870.363838301273,
+          "replay": 25090.325193596072,
+          "relative_delta": -0.09974891827155447,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 2442.9724544170313,
+          "replay": 2554.198777579586,
+          "relative_delta": 0.04552909426442829,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 13.173739449634702,
+          "replay": 13.189644345315044,
+          "relative_delta": 0.001207318221310533,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 13.130759259318776,
+          "replay": 13.175448823387027,
+          "relative_delta": 0.00340342574147309,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 119339.77872785181,
+          "replay": 121504.74824981939,
+          "relative_delta": 0.018141222860021206,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "70478d780e951f44",
+      "model": "Qwen",
+      "method": "bins",
+      "expected_outcome": "soft_failure",
+      "original_outcome": "soft_failure",
+      "replay_outcome": "soft_failure",
+      "original_ber": 0.0032552083333333335,
+      "replay_ber": 0.0032552083333333335,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": [
+        {
+          "field": "result.decode_ms_per_token",
+          "reference": 21.522260324104536,
+          "replay": 22.119680017965493,
+          "relative_delta": 0.027758222643179235,
+          "flagged": false
+        },
+        {
+          "field": "result.decode_total_ms",
+          "reference": 5509.698642970761,
+          "replay": 5662.638084599166,
+          "relative_delta": 0.027758222643179235,
+          "flagged": false
+        },
+        {
+          "field": "result.distribution_processing_total_ms",
+          "reference": 3806.267727864906,
+          "replay": 3816.2719686806668,
+          "relative_delta": 0.0026283597295380908,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_ms_per_token",
+          "reference": 21.48096598898519,
+          "replay": 21.97227740305152,
+          "relative_delta": 0.022871942272906218,
+          "flagged": false
+        },
+        {
+          "field": "result.encode_total_ms",
+          "reference": 5499.127293180209,
+          "replay": 5624.903015181189,
+          "relative_delta": 0.022871942272906218,
+          "flagged": false
+        },
+        {
+          "field": "result.lm_forward_total_ms",
+          "reference": 7128.231666283682,
+          "replay": 7397.016009941581,
+          "relative_delta": 0.03770701574266174,
+          "flagged": false
+        },
+        {
+          "field": "result.metric_instrumentation_total_ms",
+          "reference": 373.80191369447857,
+          "replay": 439.92438215354923,
+          "relative_delta": 0.1768917333930903,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_decode",
+          "reference": 278.78112752312126,
+          "replay": 271.2516634565613,
+          "relative_delta": -0.027008514290249065,
+          "flagged": false
+        },
+        {
+          "field": "result.payload_bits_per_second_encode",
+          "reference": 279.31704761678895,
+          "replay": 273.07137489383405,
+          "relative_delta": -0.022360513890021146,
+          "flagged": false
+        },
+        {
+          "field": "result.stego_algorithm_total_ms",
+          "reference": 74.32654200238176,
+          "replay": 74.25312115810812,
+          "relative_delta": -0.0009878146123263607,
+          "flagged": false
+        }
+      ]
+    },
+    {
+      "run_id": "b21f4bcef3f3e340",
+      "model": "Llama",
+      "method": "huffman",
+      "expected_outcome": "hard_failure",
+      "original_outcome": "hard_failure",
+      "replay_outcome": "hard_failure",
+      "original_ber": null,
+      "replay_ber": null,
+      "classification": "exact",
+      "errors": [],
+      "unavailable": [],
+      "numerical_differences": [],
+      "timing": []
+    }
+  ]
+}
