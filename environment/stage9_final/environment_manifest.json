@@ -1,0 +1,72 @@
+{
+  "schema_version": "stage9.environment.v1",
+  "status": "clean_environment_verified",
+  "observed_local_date": "2026-12-24",
+  "source_commit": "a366447",
+  "python": {
+    "version": "3.12.14",
+    "build": "main, Aug 14 2026, 15:34:45",
+    "compiler": "Clang 22.1.3"
+  },
+  "platform": {
+    "os": "Manjaro Linux",
+    "kernel": "6.6.165-1-MANJARO",
+    "architecture": "x86_64",
+    "glibc": "2.44"
+  },
+  "hardware": {
+    "cpu": "Intel Core i7-14700K",
+    "physical_cores": 20,
+    "logical_cpus": 28,
+    "ram_reported_gib": 62,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "vram_reported_gib": 15.52,
+    "compute_capability": [
+      12,
+      0
+    ],
+    "bf16_supported": true
+  },
+  "runtime": {
+    "driver": "620.85.02",
+    "driver_cuda_reported": "13.5",
+    "torch": "2.7.1+cu128",
+    "torch_cuda": "12.8",
+    "cudnn": 90701,
+    "cuda_available": true,
+    "typst": "0.15.1 (9dfd3a08)"
+  },
+  "dependencies": {
+    "file": "requirements_final.txt",
+    "external_pin_count": 60,
+    "local_project": "vkr-benchmark==0.2.0.dev0",
+    "pip_check": "No broken requirements found.",
+    "pytest_observed": "9.1.1",
+    "pytest_optional_dev_constraint": ">=8.3,<9",
+    "installation_note": "Restore exact pins, do not install dev extra; install local project separately without dependency resolution if needed. PyTorch cu128 index https://download.pytorch.org/whl/cu128 is a proposed restoration source, not recorded historical provenance."
+  },
+  "limitations": [
+    "Current observation, not a complete historical environment attestation.",
+    "Package artifact hashes and historical installation sources not captured."
+  ],
+  "restoration": {
+    "date": "2026-12-24",
+    "source_commit": "a366447c08244c90ea924cf66982bf7474a34fbf",
+    "scope": "same_host_new_source_tree_and_venv",
+    "external_dependencies": "identical",
+    "pip_check": "No broken requirements found.",
+    "project_install": "local wheel, no deps; source editable",
+    "gpu_runtime": "verified",
+    "llm_assets_verified": 18,
+    "roberta_historical_assets_verified": 7,
+    "stage3_context_count": 80,
+    "stage6_prompt_count": 24,
+    "stage6_prompt_sha256": "3ef913dcf1cbffe2efdbf8aac2348aef245682235dab76ee4e4d1afc19c3c098",
+    "context_manifest_identical": true,
+    "prompt_manifest_identical": true,
+    "pytest_passed": 654,
+    "pytest_seconds": 8.38,
+    "correction": "nvidia-nvtx-cu12==12.8.55 (initial transcription typo 12.8.57 corrected before successful installation)",
+    "evidence_source": "user-reported local command outputs"
+  }
+}

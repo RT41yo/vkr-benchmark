@@ -1,0 +1,37 @@
+{
+  "accepted_steps": {
+    "9.1": "a366447",
+    "9.2": "def665e",
+    "9.3": "784cc70",
+    "9.4": "647f6b1"
+  },
+  "historical_hash_count": 109,
+  "release_tag_target": "v1.0",
+  "replay_classification": {
+    "exact": 11
+  },
+  "schema_version": "stage9.closeout.v1",
+  "scope": "portable_release_evidence",
+  "sha256": {
+    "README.md": "aac5ba2bb3440b515e1b1f020b06e8f11f0ac35c98eff10a35956ffcac6d0b6d",
+    "docs/stages/stage9/analytical_reproducibility_report.md": "8e98e7a17fd0d9a14b5cb106bec56b1dcd7d88b66a9247f927d1f9fb184b8360",
+    "docs/stages/stage9/environment_restoration_report.md": "3d262d7d6773a06dfeca7f1eaa8f23ad3e4e1d0affe18be885a1b714d90f6610",
+    "docs/stages/stage9/replay_report.md": "ced4292ff4e454bc504238cdf49f5872f712a047fdea04e30da70ff77e72eee3",
+    "docs/stages/stage9/reproducibility_protocol.md": "5ff270ea94abc8844821c0848da721ab6ad5a73f3d96e20aac902f7602d64f96",
+    "docs/stages/stage9/reproduction_guide.md": "fde9ccae928a420d31c79701eeef1498da99b7f323d2034d3af0685c497254d1",
+    "docs/stages/stage9/stage9_closeout.md": "c27677acb4516e9629d13c84c5320836a8e3a287d259e40aba9a63dd4e7b24a3",
+    "docs/stages/stage9/stage9_final_report.md": "d435b00757cd9cd612bcf556c8d053982a615d229f63a51f54ea382e79d6bbbc",
+    "docs/stages/stage9/stage_9.typ": "8c9320bee989fd16be3daa374773535265aba3cc9924993952a1034a15ceda3f",
+    "environment/stage9_final/environment_manifest.json": "ae607f472c7abcd2f324de46963d9eff56d033723002718403a0305b6d24ce88",
+    "environment/stage9_final/model_assets_manifest.json": "e5bc4a9f2281b22ed1b43103e412c14860139b08095039c27574792e804fb381",
+    "environment/stage9_final/requirements_final.txt": "16be10e1c814c41e7529ce2606cbe77a8fee40d304fef9b5f58cd70c85236c96",
+    "pyproject.toml": "baf9880811a14b3a207f900d3081c7e98b2cfce0b180ef73e6fa4ff9f3c46790",
+    "results/stage8/stage8_final_manifest.json": "1ca9e3c4a826cb02fb1ac3cf304d1a57e9f71b6c80eca7c211ac39fff947335c",
+    "results/stage9/replay_comparison.csv": "ca45f297df451038e1bde4a32c79c55e199173d6944119f4272bf264c791957b",
+    "results/stage9/replay_summary.json": "b195cba8a0ec980da3502be482b3d2a56dc827b91e89c64ad5fbcec29990344d",
+    "scripts/compare_stage9_replays.py": "ac7075b53565c58519003ea28bd1d7d29e3d1bd49bce22865003ba0626db0079",
+    "scripts/finalize_stage9_manifest.py": "348348376170c78ee358568336d3926a5f9c4b3a36ad776bfee54136fafc1b15",
+    "specification/benchmark_specification_v1.0.md": "e95d9933df670f4810bc319a8d69a94ca61375b9fd62586b71ff7cfec9d74975"
+  },
+  "status": "release_candidate_evidence_frozen"
+}

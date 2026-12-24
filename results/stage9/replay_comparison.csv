@@ -1,0 +1,12 @@
+run_id,model,method,expected_outcome,original_outcome,replay_outcome,original_ber,replay_ber,classification,errors,unavailable,numerical_differences,timing_flags
+869cc2c136042b9e,Llama,bins,exact,exact,exact,0.0,0.0,exact,0,0,0,1
+327f58e0ac2bb26e,Llama,huffman,exact,exact,exact,0.0,0.0,exact,0,0,0,1
+23c184239176c761,Llama,arithmetic_coding,exact,exact,exact,0.0,0.0,exact,0,0,0,0
+0c72bd9eea6b6d05,Llama,adg,exact,exact,exact,0.0,0.0,exact,0,0,0,0
+9da9c6edc6106b3b,Llama,discop,exact,exact,exact,0.0,0.0,exact,0,0,0,0
+07824df336aebe74,Llama,dairstega,exact,exact,exact,0.0,0.0,exact,0,0,0,1
+ad9dfefce41dead6,Llama,rrc,exact,exact,exact,0.0,0.0,exact,0,0,0,0
+174b2e8af78cc0f8,Qwen,arithmetic_coding,exact,exact,exact,0.0,0.0,exact,0,0,0,0
+2f03242cb8d0150d,Qwen,rrc,exact,exact,exact,0.0,0.0,exact,0,0,0,0
+70478d780e951f44,Qwen,bins,soft_failure,soft_failure,soft_failure,0.0032552083333333335,0.0032552083333333335,exact,0,0,0,0
+b21f4bcef3f3e340,Llama,huffman,hard_failure,hard_failure,hard_failure,,,exact,0,0,0,0
